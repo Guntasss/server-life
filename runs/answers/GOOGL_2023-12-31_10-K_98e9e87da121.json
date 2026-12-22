@@ -1,0 +1,164 @@
+{
+ "filing": "GOOGL_2023-12-31_10-K",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "time": "2026-12-22T19:25:46+00:00",
+ "usd": 0.055268,
+ "usage": {
+  "input_tokens": 8012,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 1161
+ },
+ "stop_reason": "end_turn",
+ "problems": [],
+ "answer": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "We depreciate information technology assets generally over a period of six years for servers and network equipment.",
+    "passage": 9
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "We depreciate information technology assets generally over a period of six years for servers and network equipment.",
+    "passage": 9
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2023-01-01",
+    "timing": "new",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 5.0,
+      "old_max_years": 5.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     }
+    ],
+    "only_some_of_the_assets": true,
+    "reason": null,
+    "quote": "In January 2023, we completed an assessment of the useful lives of our servers and network equipment and adjusted the estimated useful life of our servers from four years to six years and the estimated useful life of certain network equipment from five years to six years.",
+    "passage": 7,
+    "effects": [
+     {
+      "measure": "depreciation",
+      "direction": "decrease",
+      "amount_text": "$3.9 billion",
+      "amount": 3900000000.0,
+      "kind": "actual",
+      "period": "year ended December 31, 2023",
+      "quote": "Based on the carrying value of servers and certain network equipment as of December 31, 2022, and those placed in service during the year ended December 31, 2023, the effect of this change in estimate was a reduction in depreciation expense of $3.9 billion and an increase in net income of $3.0 billion, or $0.24 per basic and $0.24 per diluted share, for the year ended December 31, 2023.",
+      "passage": 7
+     },
+     {
+      "measure": "net income",
+      "direction": "increase",
+      "amount_text": "$3.0 billion",
+      "amount": 3000000000.0,
+      "kind": "actual",
+      "period": "year ended December 31, 2023",
+      "quote": "Based on the carrying value of servers and certain network equipment as of December 31, 2022, and those placed in service during the year ended December 31, 2023, the effect of this change in estimate was a reduction in depreciation expense of $3.9 billion and an increase in net income of $3.0 billion, or $0.24 per basic and $0.24 per diluted share, for the year ended December 31, 2023.",
+      "passage": 7
+     },
+     {
+      "measure": "basic earnings per share",
+      "direction": "increase",
+      "amount_text": "$0.24",
+      "amount": 0.24,
+      "kind": "actual",
+      "period": "year ended December 31, 2023",
+      "quote": "Based on the carrying value of servers and certain network equipment as of December 31, 2022, and those placed in service during the year ended December 31, 2023, the effect of this change in estimate was a reduction in depreciation expense of $3.9 billion and an increase in net income of $3.0 billion, or $0.24 per basic and $0.24 per diluted share, for the year ended December 31, 2023.",
+      "passage": 7
+     },
+     {
+      "measure": "diluted earnings per share",
+      "direction": "increase",
+      "amount_text": "$0.24",
+      "amount": 0.24,
+      "kind": "actual",
+      "period": "year ended December 31, 2023",
+      "quote": "Based on the carrying value of servers and certain network equipment as of December 31, 2022, and those placed in service during the year ended December 31, 2023, the effect of this change in estimate was a reduction in depreciation expense of $3.9 billion and an increase in net income of $3.0 billion, or $0.24 per basic and $0.24 per diluted share, for the year ended December 31, 2023.",
+      "passage": 7
+     }
+    ]
+   }
+  ]
+ },
+ "raw": "{\"stated_lives\":[{\"asset\":\"servers\",\"min_years\":6,\"max_years\":6,\"quote\":\"We depreciate information technology assets generally over a period of six years for servers and network equipment.\",\"passage\":9},{\"asset\":\"network equipment\",\"min_years\":6,\"max_years\":6,\"quote\":\"We depreciate information technology assets generally over a period of six years for servers and network equipment.\",\"passage\":9}],\"changes\":[{\"effective_date\":\"2023-01-01\",\"timing\":\"new\",\"assets\":[{\"asset\":\"servers\",\"old_min_years\":4,\"old_max_years\":4,\"new_min_years\":6,\"new_max_years\":6},{\"asset\":\"network equipment\",\"old_min_years\":5,\"old_max_years\":5,\"new_min_years\":6,\"new_max_years\":6}],\"only_some_of_the_assets\":true,\"reason\":null,\"quote\":\"In January 2023, we completed an assessment of the useful lives of our servers and network equipment and adjusted the estimated useful life of our servers from four years to six years and the estimated useful life of certain network equipment from five years to six years.\",\"passage\":7,\"effects\":[{\"measure\":\"depreciation\",\"direction\":\"decrease\",\"amount_text\":\"$3.9 billion\",\"amount\":3900000000,\"kind\":\"actual\",\"period\":\"year ended December 31, 2023\",\"quote\":\"Based on the carrying value of servers and certain network equipment as of December 31, 2022, and those placed in service during the year ended December 31, 2023, the effect of this change in estimate was a reduction in depreciation expense of $3.9 billion and an increase in net income of $3.0 billion, or $0.24 per basic and $0.24 per diluted share, for the year ended December 31, 2023.\",\"passage\":7},{\"measure\":\"net income\",\"direction\":\"increase\",\"amount_text\":\"$3.0 billion\",\"amount\":3000000000,\"kind\":\"actual\",\"period\":\"year ended December 31, 2023\",\"quote\":\"Based on the carrying value of servers and certain network equipment as of December 31, 2022, and those placed in service during the year ended December 31, 2023, the effect of this change in estimate was a reduction in depreciation expense of $3.9 billion and an increase in net income of $3.0 billion, or $0.24 per basic and $0.24 per diluted share, for the year ended December 31, 2023.\",\"passage\":7},{\"measure\":\"basic earnings per share\",\"direction\":\"increase\",\"amount_text\":\"$0.24\",\"amount\":0.24,\"kind\":\"actual\",\"period\":\"year ended December 31, 2023\",\"quote\":\"Based on the carrying value of servers and certain network equipment as of December 31, 2022, and those placed in service during the year ended December 31, 2023, the effect of this change in estimate was a reduction in depreciation expense of $3.9 billion and an increase in net income of $3.0 billion, or $0.24 per basic and $0.24 per diluted share, for the year ended December 31, 2023.\",\"passage\":7},{\"measure\":\"diluted earnings per share\",\"direction\":\"increase\",\"amount_text\":\"$0.24\",\"amount\":0.24,\"kind\":\"actual\",\"period\":\"year ended December 31, 2023\",\"quote\":\"Based on the carrying value of servers and certain network equipment as of December 31, 2022, and those placed in service during the year ended December 31, 2023, the effect of this change in estimate was a reduction in depreciation expense of $3.9 billion and an increase in net income of $3.0 billion, or $0.24 per basic and $0.24 per diluted share, for the year ended December 31, 2023.\",\"passage\":7}]}]}",
+ "passages": [
+  {
+   "id": 1,
+   "section": "ITEM 7.MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "•Total constant currency revenues, which exclude the effect of hedging, increased 10% year over year.\n•Cost of revenues was $133.3 billion, an increase of 6% year over year, primarily driven by increases in content acquisition costs, compensation expenses, and TAC. The increase in compensation expenses included charges related to employee severance associated with the reduction in our workforce. Additionally, cost of revenues benefited from a reduction in depreciation due to the change in estimated useful lives of our servers and network equipment.\n•Operating expenses were $89.8 billion, an increase of 10% year over year, primarily driven by an increase in compensation expenses and charges related to our office space optimization efforts. The increase in compensation expenses was largely the result of charges related to employee severance associated with the reduction in our workforce and an increase in SBC expense. Operating expenses benefited from the change in the estimated useful lives of our servers and certain network equipment.\nOther Information:\n•In January 2023, we announced a reduction of our workforce, and as a result we recorded employee severance and related charges of $2.1 billion for the year ended December 31, 2023. In addition, we are taking actions to optimize our global office space. As a result, exit charges recorded during the year ended December 31, 2023, were $1.8 billion. In addition to these exit charges, for the year ended December 31, 2023, we incurred $269 million in accelerated rent and accelerated depreciation. For additional information, see Note 8 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K.\n•In January 2023, we completed an assessment of the useful lives of our servers and network equipment, resulting in a change in the estimated useful life of our servers and certain network equipment to six years. The effect of this change was a reduction in depreciation expense of $3.9 billion for the year ended December 31, 2023, recognized primarily in cost of revenues and R&D expenses. For additional information, see Note 1 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K.\n34.\nTable of Contents | Alphabet Inc.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm"
+  },
+  {
+   "id": 2,
+   "section": "ITEM 7.MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "The increase in TAC from 2022 to 2023 was largely due to an increase in TAC paid to distribution partners, primarily driven by growth in revenues subject to TAC. The TAC rate decreased from 21.8% to 21.4% from 2022 to 2023 primarily due to a revenue mix shift from Google Network properties to Google Search & other properties. The TAC rate on Google Search & other revenues and the TAC rate on Google Network revenues were both substantially consistent from 2022 to 2023.\nThe increase in other cost of revenues from 2022 to 2023 was primarily due to increases in content acquisition costs, largely for YouTube, and compensation expenses, which included $479 million of charges related to employee severance associated with the reduction in our workforce. Additionally, other cost of revenues benefited from a reduction in depreciation expense due to the change in estimated useful lives of our servers and network equipment.\nThe increase in other cost of revenues of $11.9 billion from 2021 to 2022 was primarily due to increases in device costs, compensation expenses, depreciation, and equipment-related expenses.\nResearch and Development",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm"
+  },
+  {
+   "id": 3,
+   "section": "ITEM 7.MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "Research and development expenses as a percentage of revenues | 14 | % | | 15 | %\nR&D expenses increased $5.9 billion from 2022 to 2023 primarily driven by an increase in compensation expenses of $2.9 billion, $870 million in charges related to our office space optimization efforts, and an increase in depreciation expense of $722 million. The $2.9 billion increase in compensation expenses was largely the result of a 4% increase in average headcount, after adjusting for roles affected by the reduction in our workforce, and an increase in SBC expense. Additionally, the increase in compensation expenses included $848 million in employee severance charges associated with the reduction in our workforce. The $722 million increase in depreciation expense reflected an offsetting benefit of the change in the estimated useful lives of our servers and network equipment.\nSales and Marketing\nThe following table presents sales and marketing expenses (in millions, except percentages):",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm"
+  },
+  {
+   "id": 4,
+   "section": "ITEM 7.MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "Total income from operations | $ | 74,842 | | | $ | 84,293\n(1)In addition to the costs included in Alphabet-level activities, hedging gains (losses) related to revenue were $2.0 billion and $236 million in 2022 and 2023, respectively. For the year ended December 31, 2023, Alphabet-level activities include charges related to the reduction in force and our office space optimization efforts totaling $3.9 billion. In addition, for the year ended December 31, 2023, we incurred $269 million in accelerated rent and accelerated depreciation. For additional information relating to our workforce reduction and other initiatives, see Note 8 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K. For additional information relating to our segments, see Note 15 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K.\nGoogle Services\nGoogle Services operating income increased $13.2 billion from 2022 to 2023. The increase in operating income was primarily driven by an increase in revenues, partially offset by an increase in content acquisition costs and compensation expenses including an increase in SBC expense. Additionally, operating income benefited from a reduction in costs driven by the change in the estimated useful lives of our servers and certain network equipment.\nGoogle Cloud\nGoogle Cloud operating income of $1.7 billion for 2023 compared to an operating loss of $1.9 billion for 2022 represents an increase of $3.6 billion. The increase in operating income was primarily driven by an increase in revenues, partially offset by an increase in compensation expenses largely driven by headcount growth. Additionally, operating income benefited from a reduction in costs driven by the change in the estimated useful lives of our servers and certain network equipment.\nOther Bets\nOther Bets operating loss decreased $541 million from 2022 to 2023 primarily due to growth in revenues as well as a reduction in valuation-based compensation liabilities related to Other Bet companies.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm"
+  },
+  {
+   "id": 5,
+   "section": "ITEM 7.MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "Property and Equipment\nWe assess the reasonableness of the useful lives of our property and equipment periodically as well as when other changes occur, such as when there are changes to ongoing business operations, changes in the planned use and utilization of assets, or technological advancements, that could indicate a change in the period over which we expect to benefit from the assets.\nIncome Taxes\nWe are subject to income taxes in the U.S. and foreign jurisdictions. Significant judgment is required in evaluating our uncertain tax positions and determining our provision for income taxes.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm"
+  },
+  {
+   "id": 6,
+   "section": "ITEM 7.MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "We evaluate, on a regular basis, developments in our legal matters that could affect the amount of liability that has been previously accrued, and the matters and related reasonably possible losses disclosed, and make adjustments and changes to our disclosures. Significant judgment is required to determine both the likelihood and the estimated amount of a loss related to such matters. Until the final resolution of such matters, there may be an exposure to loss in excess of the amount recorded, and such amounts could be material.\nChange in Accounting Estimate\nIn January 2023, we completed an assessment of the useful lives of our servers and network equipment resulting in a change in the estimated useful life of our servers and certain network equipment to six years. This change in accounting estimate was effective beginning fiscal year 2023. For additional information, see Note 1 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K.\n44.\nTable of Contents | Alphabet Inc.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm"
+  },
+  {
+   "id": 7,
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "text": "Use of Estimates\nPreparation of consolidated financial statements in conformity with GAAP requires us to make estimates and assumptions that affect the amounts reported and disclosed in the financial statements and the accompanying notes. Actual results could differ materially from these estimates due to uncertainties. On an ongoing basis, we evaluate our estimates, including those related to the allowance for credit losses; content licenses; contingent liabilities; fair values of financial instruments and goodwill; income taxes; inventory; and useful lives of property and equipment, among others. We base our estimates on assumptions, both historical and forward looking, that are believed to be reasonable, and the results of which form the basis for making judgments about the carrying values of assets and liabilities.\nIn January 2023, we completed an assessment of the useful lives of our servers and network equipment and adjusted the estimated useful life of our servers from four years to six years and the estimated useful life of certain network equipment from five years to six years. This change in accounting estimate was effective beginning in fiscal year 2023. Based on the carrying value of servers and certain network equipment as of December 31, 2022, and those placed in service during the year ended December 31, 2023, the effect of this change in estimate was a reduction in depreciation expense of $3.9 billion and an increase in net income of $3.0 billion, or $0.24 per basic and $0.24 per diluted share, for the year ended December 31, 2023.\nRevenue Recognition\nRevenues are recognized when control of the promised goods or services is transferred to our customers, and the collectibility of an amount that we expect in exchange for those goods or services is probable. Sales and other similar taxes are excluded from revenues.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm"
+  },
+  {
+   "id": 8,
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "text": "Stock-based Compensation\nStock-based compensation (SBC) primarily consists of Alphabet restricted stock units (RSUs). RSUs are equity classified and measured at the fair market value of the underlying stock at the grant date. We recognize RSU expense using the straight-line attribution method over the requisite service period and account for forfeitures as they occur.\nFor RSUs, shares are issued on the vesting dates net of the applicable statutory income tax withholding to be paid by us on behalf of our employees. As a result, fewer shares are issued than the number of RSUs outstanding, and the income tax withholding is recorded as a reduction to additional paid-in capital.\nAdditionally, SBC includes other stock-based awards, such as performance stock units (PSUs) that include market conditions and awards that may be settled in cash or the stock of certain Other Bet companies. PSUs and certain awards granted by Other Bet companies are equity classified and expense is recognized over the requisite service period. Certain awards granted by Other Bet companies are liability classified and remeasured at fair value through settlement. The fair value of awards granted by Other Bet companies is based on the equity valuation of the respective Other Bet company.\nAdvertising and Promotional Expenses\nWe expense advertising and promotional costs in the period in which they are incurred. For the years ended December 31, 2021, 2022, and 2023, advertising and promotional expenses totaled approximately $7.9 billion, $9.2 billion, and $8.7 billion, respectively.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm"
+  },
+  {
+   "id": 9,
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "text": "Property and equipment includes the following categories: land and buildings, information technology assets, construction in progress, leasehold improvements, and furniture and fixtures. Land and buildings include land, offices, data centers, and related building improvements. Information technology assets include servers and network equipment. Construction in progress is the construction or development of property and equipment that have not yet been placed in service.\nProperty and equipment are stated at cost less accumulated depreciation. Depreciation is recorded using the straight-line method over the estimated useful lives of the assets, which we regularly evaluate. Land is not depreciated. We depreciate buildings over periods of seven to 25 years. We depreciate information technology assets generally over a period of six years for servers and network equipment. We depreciate leasehold improvements over the shorter of the remaining lease term or the estimated useful lives of the assets. Depreciation for buildings, information technology assets, leasehold improvements, and furniture and fixtures commences once they are ready for our intended use.\nGoodwill\nWe allocate goodwill to reporting units based on the expected benefit from the business combination. We evaluate our reporting units periodically, as well as when changes in our operating segments occur. For changes in reporting units, we reassign goodwill using a relative fair value allocation approach. We test our goodwill for impairment at least annually, or more frequently if events or changes in circumstances indicate that the asset may be impaired. Goodwill impairments were not material for the periods presented.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm"
+  },
+  {
+   "id": 10,
+   "section": "Note 8. Workforce Reduction and Other Initiatives",
+   "text": "We have a company-wide effort underway to re-engineer our cost base. As part of this program, in January 2023, we announced a reduction of our workforce. As a result, total employee severance and related charges recorded during the year ended December 31, 2023 were $2.1 billion. Substantially all of the employees affected were no longer included in our headcount as of December 31, 2023.\nIn addition, we are taking actions to optimize our global office space. As a result, exit charges recorded during the year ended December 31, 2023, were $1.8 billion as reflected in the table below. In addition to these exit charges, for the year ended December 31, 2023, we incurred $269 million in accelerated rent and accelerated depreciation, which are not included in the table below.\nSeverance and office space exit charges are included within our consolidated statements of income as follows (in millions):\nYear Ended December 31, 2023",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm"
+  }
+ ]
+}

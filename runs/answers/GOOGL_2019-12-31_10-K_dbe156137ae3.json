@@ -1,0 +1,80 @@
+{
+ "filing": "GOOGL_2019-12-31_10-K",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "time": "2026-12-22T19:25:36+00:00",
+ "usd": 0.030584,
+ "usage": {
+  "input_tokens": 6401,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 249
+ },
+ "stop_reason": "end_turn",
+ "problems": [],
+ "answer": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 3.0,
+    "max_years": 3.0,
+    "quote": "We depreciate information technology assets generally over periods of three to five years (specifically, three years for servers and three to five years for network equipment).",
+    "passage": 3
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 3.0,
+    "max_years": 5.0,
+    "quote": "We depreciate information technology assets generally over periods of three to five years (specifically, three years for servers and three to five years for network equipment).",
+    "passage": 3
+   },
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 3.0,
+    "max_years": 5.0,
+    "quote": "We depreciate information technology assets generally over periods of three to five years (specifically, three years for servers and three to five years for network equipment).",
+    "passage": 3
+   }
+  ],
+  "changes": []
+ },
+ "raw": "{\"stated_lives\":[{\"asset\":\"servers\",\"min_years\":3,\"max_years\":3,\"quote\":\"We depreciate information technology assets generally over periods of three to five years (specifically, three years for servers and three to five years for network equipment).\",\"passage\":3},{\"asset\":\"network equipment\",\"min_years\":3,\"max_years\":5,\"quote\":\"We depreciate information technology assets generally over periods of three to five years (specifically, three years for servers and three to five years for network equipment).\",\"passage\":3},{\"asset\":\"wider group that includes servers\",\"min_years\":3,\"max_years\":5,\"quote\":\"We depreciate information technology assets generally over periods of three to five years (specifically, three years for servers and three to five years for network equipment).\",\"passage\":3}],\"changes\":[]}",
+ "passages": [
+  {
+   "id": 1,
+   "section": "Note 1. Nature of Operations and Summary of Significant Accounting Policies",
+   "text": "Use of Estimates\nPreparation of consolidated financial statements in conformity with generally accepted accounting principles in the United States (GAAP) requires us to make estimates and assumptions that affect the amounts reported and disclosed in the financial statements and the accompanying notes. Actual results could differ materially from these estimates. On an ongoing basis, we evaluate our estimates, including those related to the bad debt allowance, sales allowances, fair values of financial instruments, intangible assets and goodwill, useful lives of intangible assets and property and equipment, income taxes, and contingent liabilities, among others. We base our estimates on assumptions, both historical and forward looking, that are believed to be reasonable, the results of which form the basis for making judgments about the carrying values of assets and liabilities.\nRevenue Recognition\nWe recognize revenues when we transfer control of promised goods or services to our customers in an amount that reflects the consideration to which we expect to be entitled to in exchange for those goods or services.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204420000008/goog10-k2019.htm"
+  },
+  {
+   "id": 2,
+   "section": "Note 1. Nature of Operations and Summary of Significant Accounting Policies",
+   "text": "Stock-based Compensation\nStock-based compensation primarily consists of Alphabet restricted stock units (RSUs). RSUs are equity classified and measured at the fair market value of the underlying stock at the grant date. We recognize RSU expense using the straight-line attribution method over the requisite service period and account for forfeitures as they occur.\nFor RSUs, shares are issued on the vesting dates net of the applicable statutory tax withholding to be paid by us on behalf of our employees. As a result, fewer shares are issued than the number of RSUs outstanding and the tax withholding is recorded as a reduction to additional paid-in capital.\nAdditionally, stock-based compensation includes stock-based awards, such as performance stock units (PSUs) and awards that may be settled in cash or the stock of certain of our Other Bets. PSUs are equity classified and expense is recognized over the requisite service period. Awards that are liability classified are remeasured at fair value through Table of Contents | Alphabet Inc.\nsettlement or maturity (six months and one day after vesting). The fair value of such awards is based on the equity valuation of the respective Other Bet.\nPerformance Fees\nWe have compensation arrangements with payouts based on realized investment returns. We recognize compensation expense based on the estimated payouts, which may result in expense recognized before investment returns are realized. Performance fees, which are primarily related to gains on equity securities, are recorded as a component of other income (expense), net.\nCertain Risks and Concentrations\nOur revenues are primarily derived from online advertising, the market for which is highly competitive and rapidly changing. In addition, our revenues are generated from a multitude of markets in countries around the world. Significant changes in this industry or changes in customer buying or advertiser spending behavior could adversely affect our operating results.\nNo individual customer or groups of affiliated customers represented more than 10% of our revenues in 2017, 2018, or 2019. In 2017, 2018, and 2019, we generated approximately 47%, 46%, and 46% of our revenues, respectively, from customers based in the U.S.\nWe are subject to concentrations of credit risk principally from cash and cash equivalents, marketable securities, foreign exchange contracts, and accounts receivable. We manage our credit risk exposure through timely assessment of our counterparty creditworthiness, credit limits and use of collateral management.\nCash equivalents and marketable securities consist primarily of time deposits, money market and other funds, highly liquid debt instruments of the U.S. government and its agencies, debt instruments issued by foreign governments, debt instruments issued by municipalities in the U.S., corporate debt securities, mortgage-backed securities, and asset-backed securities. Foreign exchange contracts are transacted with various financial institutions with high credit standing. Accounts receivable are typically unsecured and are derived from revenues earned from customers located around the world. We perform ongoing evaluations to determine customer credit and we limit the amount of credit we extend. We generally do not require collateral from our customers. We maintain reserves for estimated credit losses and these losses have generally been within our expectations.\nFair Value of Financial Instruments\nOur financial assets and liabilities that are measured at fair value on a recurring basis include cash equivalents, marketable securities, derivative contracts, and non-marketable debt securities. Our financial assets measured at fair value on a nonrecurring basis include non-marketable equity securities, which are adjusted to fair value when observable price changes are identified or when the non-marketable equity securities are impaired (referred to as the measurement alternative). Other financial assets and liabilities are carried at cost with fair value disclosed, if required.\nFair value is an exit price, representing the amount that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants. As such, fair value is a market-based measurement that is determined based on assumptions that market participants would use in pricing an asset or a liability. Assets and liabilities recorded at fair value are measured and classified in accordance with a three-tier fair value hierarchy based on the observability of the inputs available in the market used to measure fair value:\nLevel 1 - Observable inputs that reflect quoted prices (unadjusted) for identical assets or liabilities in active markets.\nLevel 2 - Inputs that are based upon quoted prices for similar instruments in active markets, quoted prices for identical or similar instruments in markets that are not active, and model-based valuation techniques for which all significant inputs are observable in the market or can be derived from observable market data. Where applicable, these models project future cash flows and discount the future amounts to a present value using market-based observable inputs including interest rate curves, foreign exchange rates, and credit ratings.\nLevel 3 - Unobservable inputs that are supported by little or no market activities.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204420000008/goog10-k2019.htm"
+  },
+  {
+   "id": 3,
+   "section": "Note 1. Nature of Operations and Summary of Significant Accounting Policies",
+   "text": "Property and Equipment\nProperty and equipment includes the following categories: land and buildings, information technology assets, construction in progress, leasehold improvements, and furniture and fixtures. Land and buildings include land, offices, data centers and related building improvements. Information technology assets include servers and network equipment. We account for property and equipment at cost less accumulated depreciation. We compute depreciation using the straight-line method over the estimated useful lives of the assets. We depreciate buildings over periods of seven to 25 years. We depreciate information technology assets generally over periods of three to five years (specifically, three years for servers and three to five years for network equipment).\nWe depreciate leasehold improvements over the shorter of the remaining lease term or the estimated useful lives of the assets. Construction in progress is the construction or development of property and equipment that have not yet been placed in service for our intended use. Depreciation for equipment, buildings, and leasehold improvements commences once they are ready for our intended use. Land is not depreciated.\nInventory\nInventory consists primarily of finished goods and is stated at the lower of cost and net realizable value. Cost is computed using the first-in, first-out method.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204420000008/goog10-k2019.htm"
+  },
+  {
+   "id": 4,
+   "section": "Note 1. Nature of Operations and Summary of Significant Accounting Policies",
+   "text": "We allocate goodwill to reporting units based on the expected benefit from the business combination. We evaluate our reporting units when changes in our operating structure occur, and if necessary, reassign goodwill using a relative fair value allocation approach. We test our goodwill for impairment at least annually, or more frequently if events or changes in circumstances indicate that the asset may be impaired. Goodwill impairments were not material for the periods presented.\nIntangible assets with definite lives are amortized over their estimated useful lives. We amortize intangible assets on a straight-line basis with definite lives generally over periods ranging from one to twelve years.\nIncome Taxes\nWe account for income taxes using the asset and liability method, under which we recognize the amount of taxes payable or refundable for the current year and deferred tax assets and liabilities for the future tax consequences of events that have been recognized in our financial statements or tax returns. We measure current and deferred tax assets and liabilities based on provisions of enacted tax law. We evaluate the realization of our deferred tax assets based on all available evidence and establish a valuation allowance to reduce deferred tax assets when it is more likely than not that they will not be realized.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204420000008/goog10-k2019.htm"
+  },
+  {
+   "id": 5,
+   "section": "Note 8. Acquisitions",
+   "text": "Pro forma results of operations for these acquisitions, including Looker, have not been presented because they are not material to the consolidated results of operations, either individually or in the aggregate.\nFor all intangible assets acquired and purchased during the year ended December 31, 2019, patents and developed technology have a weighted-average useful life of 3.5 years, customer relationships have a weighted-average useful life of 6.3 years, and trade names and other have a weighted-average useful life of 4.5 years.\nPending Acquisition of Fitbit\nIn November 2019, we entered into an agreement to acquire Fitbit, a leading wearables brand, for $7.35 per share, representing a total purchase price of approximately $2.1 billion as of the date of the agreement. The acquisition Table of Contents | Alphabet Inc.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204420000008/goog10-k2019.htm"
+  },
+  {
+   "id": 6,
+   "section": "Note 9. Goodwill and Other Intangible Assets",
+   "text": "Total | $ | 5,929 | | | $ | 3,950 | | | $ | 1,979\nPatents and developed technology, customer relationships, and trade names and other have weighted-average remaining useful lives of 2.3 years, 5.6 years, and 3.0 years, respectively.\nAmortization expense relating to purchased intangible assets was $796 million, $865 million, and $795 million for the years ended December 31, 2017, 2018, and 2019, respectively.\nTable of Contents | Alphabet Inc.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204420000008/goog10-k2019.htm"
+  }
+ ]
+}

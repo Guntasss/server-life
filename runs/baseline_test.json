@@ -1,0 +1,598 @@
+{
+ "META_2016-12-31_10-K": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "META_2017-12-31_10-K": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "META_2018-12-31_10-K": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "META_2019-12-31_10-K": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "META_2020-12-31_10-K": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "META_2021-12-31_10-K": {
+  "stated_lives": [],
+  "changes": [
+   {
+    "effective_date": null,
+    "timing": "new",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 3.0,
+      "old_max_years": 3.0,
+      "new_min_years": 4.0,
+      "new_max_years": 4.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 3.0,
+      "old_max_years": 3.0,
+      "new_min_years": 4.0,
+      "new_max_years": 4.0
+     }
+    ],
+    "effects": [
+     {
+      "measure": "depreciation",
+      "direction": "decrease",
+      "amount_text": "$620 million",
+      "amount": 620000000.0,
+      "kind": "actual"
+     },
+     {
+      "measure": "net income",
+      "direction": "increase",
+      "amount_text": "$516 million",
+      "amount": 516000000.0,
+      "kind": "actual"
+     },
+     {
+      "measure": "diluted earnings per share",
+      "direction": "increase",
+      "amount_text": "$0.18",
+      "amount": 0.18,
+      "kind": "actual"
+     }
+    ],
+    "quote": "In connection with our periodic reviews of the estimated useful lives of property and equipment, we extended the estimated average useful lives of selected cohorts of servers and network assets from three years to four years in prior years as well as in 2021 as a result of longer refresh cycles in our data centers.",
+    "passage": 4
+   }
+  ]
+ },
+ "META_2022-12-31_10-K": {
+  "stated_lives": [],
+  "changes": [
+   {
+    "effective_date": null,
+    "timing": "new",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 4.5,
+      "new_max_years": 4.5
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 4.5,
+      "new_max_years": 4.5
+     }
+    ],
+    "effects": [
+     {
+      "measure": "depreciation",
+      "direction": "decrease",
+      "amount_text": "$860 million",
+      "amount": 860000000.0,
+      "kind": "expected"
+     },
+     {
+      "measure": "net income",
+      "direction": "increase",
+      "amount_text": "$693 million",
+      "amount": 693000000.0,
+      "kind": "expected"
+     },
+     {
+      "measure": "diluted earnings per share",
+      "direction": "increase",
+      "amount_text": "$0.26",
+      "amount": 0.26,
+      "kind": "expected"
+     }
+    ],
+    "quote": "In connection with our periodic reviews of the estimated useful lives of property and equipment, we extended the estimated average useful lives of a majority of the servers and network assets from four years to 4.5 years, effective the second quarter of 2022, and further extended the useful lives to five years effective the fourth quarter of 2022.",
+    "passage": 4
+   }
+  ]
+ },
+ "META_2023-12-31_10-K": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "META_2024-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 5.5,
+    "max_years": 5.5,
+    "quote": "servers and network assets are extended to 5.5 years",
+    "passage": 4
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 5.5,
+    "max_years": 5.5,
+    "quote": "network assets are extended to 5.5 years",
+    "passage": 4
+   }
+  ],
+  "changes": []
+ },
+ "META_2025-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 5.5,
+    "max_years": 5.5,
+    "quote": "servers and network assets to 5.5 years",
+    "passage": 1
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 5.5,
+    "max_years": 5.5,
+    "quote": "network assets to 5.5 years",
+    "passage": 1
+   },
+   {
+    "asset": "servers",
+    "min_years": 5.5,
+    "max_years": 5.5,
+    "quote": "servers and network assets to 5.5 years",
+    "passage": 3
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 5.5,
+    "max_years": 5.5,
+    "quote": "network assets to 5.5 years",
+    "passage": 3
+   },
+   {
+    "asset": "servers",
+    "min_years": 5.5,
+    "max_years": 5.5,
+    "quote": "servers and network assets to 5.5 years",
+    "passage": 6
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 5.5,
+    "max_years": 5.5,
+    "quote": "network assets to 5.5 years",
+    "passage": 6
+   }
+  ],
+  "changes": []
+ },
+ "META_2026-09-30_10-Q": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "GOOGL_2016-12-31_10-K": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "GOOGL_2017-12-31_10-K": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "GOOGL_2018-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 3.0,
+    "max_years": 3.0,
+    "quote": "three years for servers",
+    "passage": 3
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 3.0,
+    "max_years": 5.0,
+    "quote": "three to five years for network",
+    "passage": 3
+   }
+  ],
+  "changes": []
+ },
+ "GOOGL_2019-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 3.0,
+    "max_years": 3.0,
+    "quote": "three years for servers",
+    "passage": 3
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 3.0,
+    "max_years": 5.0,
+    "quote": "three to five years for network",
+    "passage": 3
+   }
+  ],
+  "changes": []
+ },
+ "GOOGL_2020-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 3.0,
+    "max_years": 3.0,
+    "quote": "three years for servers",
+    "passage": 6
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 3.0,
+    "max_years": 5.0,
+    "quote": "three to five years for network",
+    "passage": 6
+   }
+  ],
+  "changes": []
+ },
+ "GOOGL_2021-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 4.0,
+    "max_years": 4.0,
+    "quote": "four years for servers",
+    "passage": 11
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 5.0,
+    "max_years": 5.0,
+    "quote": "five years for network",
+    "passage": 11
+   }
+  ],
+  "changes": []
+ },
+ "GOOGL_2022-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "servers and certain network equipment to six years",
+    "passage": 2
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "network equipment to six years",
+    "passage": 2
+   },
+   {
+    "asset": "servers",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "servers and certain network equipment to six years",
+    "passage": 4
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "network equipment to six years",
+    "passage": 4
+   },
+   {
+    "asset": "servers",
+    "min_years": 4.0,
+    "max_years": 4.0,
+    "quote": "four years for servers",
+    "passage": 8
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 5.0,
+    "max_years": 5.0,
+    "quote": "five years for network",
+    "passage": 8
+   }
+  ],
+  "changes": []
+ },
+ "GOOGL_2023-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "servers and certain network equipment to six years",
+    "passage": 1
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "network equipment to six years",
+    "passage": 1
+   },
+   {
+    "asset": "servers",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "servers and network equipment resulting in a change in the estimated useful life of our servers and certain network equipment to six years",
+    "passage": 6
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "network equipment resulting in a change in the estimated useful life of our servers and certain network equipment to six years",
+    "passage": 6
+   },
+   {
+    "asset": "servers",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "six years for servers",
+    "passage": 9
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "six years for servers and network",
+    "passage": 9
+   }
+  ],
+  "changes": []
+ },
+ "GOOGL_2024-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "servers and network equipment generally over a period of six years",
+    "passage": 6
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "network equipment generally over a period of six years",
+    "passage": 6
+   }
+  ],
+  "changes": []
+ },
+ "GOOGL_2025-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "servers and network equipment generally over a period of six years",
+    "passage": 7
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "network equipment generally over a period of six years",
+    "passage": 7
+   }
+  ],
+  "changes": []
+ },
+ "GOOGL_2026-09-30_10-Q": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "ORCL_2016-05-31_10-K": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "ORCL_2017-05-31_10-K": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "ORCL_2018-05-31_10-K": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "ORCL_2019-05-31_10-K": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "ORCL_2020-05-31_10-K": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "ORCL_2021-05-31_10-K": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "ORCL_2022-05-31_10-K": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "ORCL_2023-05-31_10-K": {
+  "stated_lives": [],
+  "changes": [
+   {
+    "effective_date": "2022-06-01",
+    "timing": "new",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 5.0,
+      "new_max_years": 5.0
+     }
+    ],
+    "effects": [],
+    "quote": "During the first quarter of fiscal 2023, we completed an assessment of the useful lives of our servers and increased the estimate of the useful lives from four years to five years effective at the beginning of fiscal 2023.",
+    "passage": 5
+   }
+  ]
+ },
+ "ORCL_2024-05-31_10-K": {
+  "stated_lives": [],
+  "changes": [
+   {
+    "effective_date": "2022-06-01",
+    "timing": "repeated",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 5.0,
+      "new_max_years": 5.0
+     }
+    ],
+    "effects": [],
+    "quote": "During the first quarter of fiscal 2023, we completed an assessment of the useful lives of our servers and increased the estimate of the useful lives from four years to five years effective at the beginning of fiscal 2023.",
+    "passage": 4
+   }
+  ]
+ },
+ "ORCL_2025-05-31_10-K": {
+  "stated_lives": [],
+  "changes": [
+   {
+    "effective_date": "2024-06-01",
+    "timing": "new",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 5.0,
+      "old_max_years": 5.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 5.0,
+      "old_max_years": 5.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     }
+    ],
+    "effects": [
+     {
+      "measure": "net income",
+      "direction": "increase",
+      "amount_text": "$573 million",
+      "amount": 573000000.0,
+      "kind": "actual"
+     },
+     {
+      "measure": "basic earnings per share",
+      "direction": "increase",
+      "amount_text": "$0.21",
+      "amount": 0.21,
+      "kind": "actual"
+     },
+     {
+      "measure": "diluted earnings per share",
+      "direction": "increase",
+      "amount_text": "$0.20",
+      "amount": 0.2,
+      "kind": "actual"
+     }
+    ],
+    "quote": "During the first quarter of fiscal 2025, we completed an assessment of the useful lives of our servers and networking equipment and increased the estimate of the useful lives from five years to six years, effective at the beginning of fiscal 2025.",
+    "passage": 4
+   },
+   {
+    "effective_date": "2022-06-01",
+    "timing": "repeated",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 5.0,
+      "new_max_years": 5.0
+     }
+    ],
+    "effects": [],
+    "quote": "During the first quarter of fiscal 2023, we completed an assessment of the useful lives of our servers and increased the estimate of the useful lives from four years to five years effective at the beginning of fiscal 2023.",
+    "passage": 4
+   }
+  ]
+ },
+ "ORCL_2026-05-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "servers and networking equipment with estimated useful life of six years",
+    "passage": 6
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "networking equipment with estimated useful life of six years",
+    "passage": 6
+   }
+  ],
+  "changes": []
+ },
+ "ORCL_2026-11-30_10-Q": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "servers and networking equipment deployed in data centers with an estimated useful life of six years",
+    "passage": 1
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "networking equipment deployed in data centers with an estimated useful life of six years",
+    "passage": 1
+   }
+  ],
+  "changes": []
+ },
+ "CRWV_2025-12-31_10-K": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "CRWV_2026-09-30_10-Q": {
+  "stated_lives": [],
+  "changes": []
+ }
+}

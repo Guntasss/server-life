@@ -1,0 +1,135 @@
+{
+ "filing": "GOOGL_2020-12-31_10-K",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "time": "2026-12-22T19:25:38+00:00",
+ "usd": 0.039212,
+ "usage": {
+  "input_tokens": 6783,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 604
+ },
+ "stop_reason": "end_turn",
+ "problems": [],
+ "answer": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 3.0,
+    "max_years": 3.0,
+    "quote": "We depreciate information technology assets generally over periods of three to five years (specifically, three years for servers and three to five years for network equipment).",
+    "passage": 6
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 3.0,
+    "max_years": 5.0,
+    "quote": "We depreciate information technology assets generally over periods of three to five years (specifically, three years for servers and three to five years for network equipment).",
+    "passage": 6
+   },
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 3.0,
+    "max_years": 5.0,
+    "quote": "We depreciate information technology assets generally over periods of three to five years (specifically, three years for servers and three to five years for network equipment).",
+    "passage": 6
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2021-01-01",
+    "timing": "announced early",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 3.0,
+      "old_max_years": 3.0,
+      "new_min_years": 4.0,
+      "new_max_years": 4.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 3.0,
+      "old_max_years": 3.0,
+      "new_min_years": 5.0,
+      "new_max_years": 5.0
+     }
+    ],
+    "only_some_of_the_assets": true,
+    "reason": null,
+    "quote": "In January 2021, we completed an assessment of the useful lives of our servers and network equipment and determined we should adjust the estimated useful life of our servers from three years to four years and the estimated useful life of certain network equipment from three years to five years.",
+    "passage": 2,
+    "effects": [
+     {
+      "measure": "operating income",
+      "direction": "increase",
+      "amount_text": "$2.1 billion",
+      "amount": 2100000000.0,
+      "kind": "expected",
+      "period": "fiscal year 2021",
+      "quote": "For assets that are in-service as of December 31, 2020, we expect operating results to be favorably impacted by approximately $2.1 billion for the full fiscal year 2021.",
+      "passage": 2
+     }
+    ]
+   }
+  ]
+ },
+ "raw": "{\"stated_lives\":[{\"asset\":\"servers\",\"min_years\":3,\"max_years\":3,\"quote\":\"We depreciate information technology assets generally over periods of three to five years (specifically, three years for servers and three to five years for network equipment).\",\"passage\":6},{\"asset\":\"network equipment\",\"min_years\":3,\"max_years\":5,\"quote\":\"We depreciate information technology assets generally over periods of three to five years (specifically, three years for servers and three to five years for network equipment).\",\"passage\":6},{\"asset\":\"wider group that includes servers\",\"min_years\":3,\"max_years\":5,\"quote\":\"We depreciate information technology assets generally over periods of three to five years (specifically, three years for servers and three to five years for network equipment).\",\"passage\":6}],\"changes\":[{\"effective_date\":\"2021-01-01\",\"timing\":\"announced early\",\"assets\":[{\"asset\":\"servers\",\"old_min_years\":3,\"old_max_years\":3,\"new_min_years\":4,\"new_max_years\":4},{\"asset\":\"network equipment\",\"old_min_years\":3,\"old_max_years\":3,\"new_min_years\":5,\"new_max_years\":5}],\"only_some_of_the_assets\":true,\"reason\":null,\"quote\":\"In January 2021, we completed an assessment of the useful lives of our servers and network equipment and determined we should adjust the estimated useful life of our servers from three years to four years and the estimated useful life of certain network equipment from three years to five years.\",\"passage\":2,\"effects\":[{\"measure\":\"operating income\",\"direction\":\"increase\",\"amount_text\":\"$2.1 billion\",\"amount\":2100000000,\"kind\":\"expected\",\"period\":\"fiscal year 2021\",\"quote\":\"For assets that are in-service as of December 31, 2020, we expect operating results to be favorably impacted by approximately $2.1 billion for the full fiscal year 2021.\",\"passage\":2}]}]}",
+ "passages": [
+  {
+   "id": 1,
+   "section": "Item 16. Form 10-K Summary 97",
+   "text": "•our long-term sustainability and diversity goals;\n•our expectation that the estimated useful life of servers and certain network equipment will have a favorable effect on our 2021 operating results;\nas well as other statements regarding our future operations, financial condition and prospects, and business strategies. Forward-looking statements may appear throughout this report and other documents we file with the Securities and Exchange Commission (\"SEC\"), including without limitation, the following sections: Item 1 \"Business,\" Item 1A \"Risk Factors,\" and Item 7 \"Management’s Discussion and Analysis of Financial Condition and Results of Operations.\" Forward-looking statements generally can be identified by words such as \"anticipates,\" \"believes,\" \"estimates,\" \"expects,\" \"intends,\" \"plans,\" \"predicts,\" \"projects,\" \"will be,\" \"will continue,\" \"may,\" \"could,\" \"will likely result,\" and similar expressions. These forward-looking statements are based on current expectations and assumptions that are subject to risks and uncertainties, which could cause our actual results to differ materially from those reflected in the forward-looking statements. Factors that could cause or contribute to such differences include, but are not limited to, those discussed in this Annual Report on Form 10-K, and in particular, the risks discussed in Item 1A, \"Risk Factors\" of this report and those discussed in other documents we file with the SEC. We undertake no obligation to revise or publicly release the results of any revision to these forward-looking statements, except as required by law. Given these risks and uncertainties, readers are cautioned not to place undue reliance on such forward-looking statements.\nAs used herein, \"Alphabet,\" \"the company,\" \"we,\" \"us,\" \"our,\" and similar terms include Alphabet Inc. and its subsidiaries, unless the context indicates otherwise.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204421000010/goog-20201231.htm"
+  },
+  {
+   "id": 2,
+   "section": "ITEM 7.MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "Non-marketable equity securities are also subject to periodic impairment reviews. Our quarterly impairment analysis considers both qualitative and quantitative factors that may have a significant effect on the investment's fair value. Qualitative factors considered include the companies' financial and liquidity position, access to capital resources and the time since the last adjustment to fair value, among others. When indicators of impairment exist, we prepare quantitative assessments of the fair value of our equity investments using both the market and income approaches which require judgment and the use of estimates, including discount rates, investee revenues and costs, and comparable market data of private and public companies, among others. When our assessment indicates that an impairment exists, we write down the investment to its fair value.\nChange in Accounting Estimate\nIn January 2021, we completed an assessment of the useful lives of our servers and network equipment and determined we should adjust the estimated useful life of our servers from three years to four years and the estimated useful life of certain network equipment from three years to five years. This change in accounting estimate will be effective beginning fiscal year 2021. For assets that are in-service as of December 31, 2020, we expect operating results to be favorably impacted by approximately $2.1 billion for the full fiscal year 2021. The effect of the change may be different due to our capital investments during the fiscal year 2021.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204421000010/goog-20201231.htm"
+  },
+  {
+   "id": 3,
+   "section": "ITEM 7A.QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK",
+   "text": "ITEM 7A.QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK\nWe are exposed to financial market risks, including changes in foreign currency exchange rates, interest rates, and equity investment risks.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204421000010/goog-20201231.htm"
+  },
+  {
+   "id": 4,
+   "section": "Note 1. Nature of Operations and Summary of Significant Accounting Policies",
+   "text": "Use of Estimates\nPreparation of consolidated financial statements in conformity with generally accepted accounting principles in the United States (\"GAAP\") requires us to make estimates and assumptions that affect the amounts reported and disclosed in the financial statements and the accompanying notes. Actual results could differ materially from these estimates. On an ongoing basis, we evaluate our estimates, including those related to the allowance for credit losses, fair values of financial instruments (including non-marketable equity securities), intangible assets and goodwill, useful lives of intangible assets and property and equipment, income taxes, and contingent liabilities, among others. We base our estimates on assumptions, both historical and forward looking, that are believed to be reasonable, the results of which form the basis for making judgments about the carrying values of assets and liabilities.\nAs of December 31, 2020 the impact of COVID-19 continues to unfold and the extent of the impact will depend on a number of factors, including the duration and severity of the pandemic; the uneven impact to certain industries; advances in testing, treatment and prevention; and the macroeconomic impact of government measures to contain the spread of the virus and related government stimulus measures. As a result, certain of our estimates and assumptions, including the allowance for credit losses for accounts receivable, the credit worthiness of customers entering into revenue arrangements, the valuation of non-marketable equity securities, including our impairment assessment, and the fair values of our financial instruments require increased judgment and carry a higher degree of variability and volatility that could result in material changes to our estimates in future periods.\nIn January 2021, we completed an assessment of the useful lives of our servers and network equipment and determined we should adjust the estimated useful life of our servers from three years to four years and the estimated useful life of certain network equipment from three years to five years. This change in accounting estimate will be effective beginning fiscal year 2021.\nRevenue Recognition\nRevenues are recognized when control of the promised goods or services is transferred to our customers and the collectibility of an amount that we expect in exchange for those goods or services is probable. Sales and other similar taxes are excluded from revenues.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204421000010/goog-20201231.htm"
+  },
+  {
+   "id": 5,
+   "section": "Note 1. Nature of Operations and Summary of Significant Accounting Policies",
+   "text": "Stock-based Compensation\nStock-based compensation primarily consists of Alphabet restricted stock units (\"RSUs\"). RSUs are equity classified and measured at the fair market value of the underlying stock at the grant date. We recognize RSU expense using the straight-line attribution method over the requisite service period and account for forfeitures as they occur.\nFor RSUs, shares are issued on the vesting dates net of the applicable statutory tax withholding to be paid by us on behalf of our employees. As a result, fewer shares are issued than the number of RSUs outstanding and the tax withholding is recorded as a reduction to additional paid-in capital.\nAdditionally, stock-based compensation also includes other stock-based awards, such as performance stock units (\"PSUs\") and awards that may be settled in cash or the stock of certain Other Bets. PSUs and certain Other Bet awards are equity classified and expense is recognized over the requisite service period. Certain Other Bet awards are liability classified and remeasured at fair value through settlement. The fair value of Other Bet awards is based on the equity valuation of the respective Other Bet.\nAdvertising and Promotional Expenses\nWe expense advertising and promotional costs in the period in which they are incurred. For the years ended December 31, 2018, 2019 and 2020, advertising and promotional expenses totaled approximately $6.4 billion, $6.8 billion, and $5.4 billion, respectively.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204421000010/goog-20201231.htm"
+  },
+  {
+   "id": 6,
+   "section": "Note 1. Nature of Operations and Summary of Significant Accounting Policies",
+   "text": "Property and Equipment\nProperty and equipment includes the following categories: land and buildings, information technology assets, construction in progress, leasehold improvements, and furniture and fixtures. Land and buildings include land, offices, data centers and related building improvements. Information technology assets include servers and network equipment. We account for property and equipment at cost less accumulated depreciation. We compute depreciation using the straight-line method over the estimated useful lives of the assets, which we regularly evaluate. We depreciate buildings over periods of seven to 25 years. We depreciate information technology assets generally over periods of three to five years (specifically, three years for servers and three to five years for network equipment).\nWe depreciate leasehold improvements over the shorter of the remaining lease term or the estimated useful lives of the assets. Construction in progress is the construction or development of property and equipment that have not yet been placed in service for our intended use. Depreciation for equipment, buildings, and leasehold improvements commences once they are ready for our intended use. Land is not depreciated.\nLeases\nWe determine if an arrangement is a lease at inception. Our lease agreements generally contain lease and non-lease components. Payments under our lease arrangements are primarily fixed. Non-lease components primarily include payments for maintenance and utilities. We combine fixed payments for non-lease components with lease payments and account for them together as a single lease component which increases the amount of our lease assets and liabilities.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204421000010/goog-20201231.htm"
+  },
+  {
+   "id": 7,
+   "section": "Note 1. Nature of Operations and Summary of Significant Accounting Policies",
+   "text": "We allocate goodwill to reporting units based on the expected benefit from the business combination. We evaluate our reporting units periodically, as well as when changes in our operating segments occur. For changes in reporting units, we reassign goodwill using a relative fair value allocation approach. We test our goodwill for impairment at least annually, or more frequently if events or changes in circumstances indicate that the asset may be impaired. Goodwill impairments were not material for the periods presented.\nIntangible assets with definite lives are amortized over their estimated useful lives. We amortize intangible assets on a straight-line basis with definite lives generally over periods ranging from one to twelve years.\nTable of Contents | Alphabet Inc.\nIncome Taxes",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204421000010/goog-20201231.htm"
+  },
+  {
+   "id": 8,
+   "section": "Note 8. Acquisitions",
+   "text": "Pro forma results of operations for these acquisitions have not been presented because they are not material to the consolidated results of operations, either individually or in the aggregate.\nFor all intangible assets acquired and purchased during the year ended December 31, 2020, patents and developed technology have a weighted-average useful life of 4.1 years, customer relationships have a weighted-average useful life of 4.7 years, and trade names and other have a weighted-average useful life of 4.6 years.\nAcquisition of Fitbit\nIn January 2021, we closed the acquisition of Fitbit, a leading wearables brand for $2.1 billion.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204421000010/goog-20201231.htm"
+  },
+  {
+   "id": 9,
+   "section": "Note 9. Goodwill and Other Intangible Assets",
+   "text": "Total | $ | 5,604 | | | $ | 4,159 | | | $ | 1,445\nPatents and developed technology, customer relationships, and trade names and other have weighted-average remaining useful lives of 1.6 years, 4.9 years, and 2.1 years, respectively.\nAmortization expense relating to purchased intangible assets was $865 million, $795 million, and $774 million for the years ended December 31, 2018, 2019, and 2020, respectively.\nTable of Contents | Alphabet Inc.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204421000010/goog-20201231.htm"
+  }
+ ]
+}

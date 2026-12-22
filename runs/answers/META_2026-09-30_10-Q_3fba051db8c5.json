@@ -1,0 +1,28 @@
+{
+ "filing": "META_2026-09-30_10-Q",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "time": "2026-12-22T19:25:31+00:00",
+ "usd": 0.014464,
+ "usage": {
+  "input_tokens": 3526,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 18
+ },
+ "stop_reason": "end_turn",
+ "problems": [],
+ "answer": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "raw": "{\"stated_lives\": [], \"changes\": []}",
+ "passages": [
+  {
+   "id": 1,
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "text": "Use of Estimates\nPreparation of condensed consolidated financial statements in conformity with GAAP requires the use of estimates and judgments that affect the reported amounts in the condensed consolidated financial statements and accompanying notes. These estimates form the basis for judgments we make about the carrying values of our assets and liabilities, which are not readily apparent from other sources. We base our estimates and judgments on historical information and on various other assumptions that we believe are reasonable under the circumstances. GAAP requires us to make estimates and judgments in several areas, including, but not limited to, those related to loss contingencies, income taxes, valuation of non-marketable equity investments, valuation of long-lived assets and their associated estimated useful lives, revenue recognition, valuation of goodwill, credit losses of available-for-sale debt securities, accounts receivable, and fair value of financial instruments and leases. These estimates are based on management's knowledge about current events, interpretation of regulations, and expectations about actions we may undertake in the future. Actual results could differ materially from those estimates.\nSignificant Accounting Policies\nThere have been no material changes to our significant accounting policies from our Annual Report on Form 10-K for the year ended December 31, 2025.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
+  }
+ ]
+}

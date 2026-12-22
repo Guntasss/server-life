@@ -1,0 +1,329 @@
+{
+ "summary": {
+  "tags only": {
+   "finding": [
+    5,
+    14
+   ],
+   "false alarm": [
+    0,
+    2
+   ],
+   "stated life": [
+    7,
+    13
+   ]
+  },
+  "all references": {
+   "finding": [
+    7,
+    16
+   ],
+   "false alarm": [
+    0,
+    2
+   ],
+   "stated life": [
+    7,
+    13
+   ],
+   "detail": [
+    9,
+    9
+   ],
+   "repeated mention": [
+    1,
+    1
+   ]
+  }
+ },
+ "items": [
+  {
+   "filing": "META_2021-12-31_10-K",
+   "kind": "finding",
+   "right": false,
+   "tags": true,
+   "what": "META-2021 (new)"
+  },
+  {
+   "filing": "META_2021-12-31_10-K",
+   "kind": "false alarm",
+   "right": false,
+   "tags": true,
+   "what": "reports a change effective None that the reference does not have"
+  },
+  {
+   "filing": "META_2021-12-31_10-K",
+   "kind": "stated life",
+   "right": false,
+   "tags": true,
+   "what": "lives now in use: [], tagged [4.0]"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "finding",
+   "right": false,
+   "tags": true,
+   "what": "META-2022-Q2 (new)"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "finding",
+   "right": false,
+   "tags": true,
+   "what": "META-2022-Q4 (new)"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "false alarm",
+   "right": false,
+   "tags": true,
+   "what": "reports a change effective None that the reference does not have"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "stated life",
+   "right": false,
+   "tags": true,
+   "what": "lives now in use: [], tagged [4.0, 5.0]"
+  },
+  {
+   "filing": "META_2023-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "no new change"
+  },
+  {
+   "filing": "META_2023-12-31_10-K",
+   "kind": "stated life",
+   "right": false,
+   "tags": true,
+   "what": "lives now in use: [], tagged [4.0, 5.0]"
+  },
+  {
+   "filing": "META_2024-12-31_10-K",
+   "kind": "finding",
+   "right": false,
+   "tags": true,
+   "what": "META-2025 (announced early)"
+  },
+  {
+   "filing": "META_2024-12-31_10-K",
+   "kind": "stated life",
+   "right": false,
+   "tags": true,
+   "what": "lives now in use: [5.5], tagged [4.0, 5.0]"
+  },
+  {
+   "filing": "META_2025-12-31_10-K",
+   "kind": "finding",
+   "right": false,
+   "tags": true,
+   "what": "META-2025 (new)"
+  },
+  {
+   "filing": "META_2025-12-31_10-K",
+   "kind": "stated life",
+   "right": false,
+   "tags": true,
+   "what": "lives now in use: [5.5], tagged [5.0, 5.5]"
+  },
+  {
+   "filing": "GOOGL_2019-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "no new change"
+  },
+  {
+   "filing": "GOOGL_2019-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [3.0, 5.0], tagged [3.0, 5.0]"
+  },
+  {
+   "filing": "GOOGL_2020-12-31_10-K",
+   "kind": "finding",
+   "right": false,
+   "tags": true,
+   "what": "GOOGL-2021 (announced early)"
+  },
+  {
+   "filing": "GOOGL_2020-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [3.0, 5.0], tagged [3.0, 5.0]"
+  },
+  {
+   "filing": "GOOGL_2021-12-31_10-K",
+   "kind": "finding",
+   "right": false,
+   "tags": true,
+   "what": "GOOGL-2021 (new)"
+  },
+  {
+   "filing": "GOOGL_2021-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [4.0, 5.0], tagged [4.0, 5.0]"
+  },
+  {
+   "filing": "GOOGL_2022-12-31_10-K",
+   "kind": "finding",
+   "right": false,
+   "tags": true,
+   "what": "GOOGL-2023 (announced early)"
+  },
+  {
+   "filing": "GOOGL_2022-12-31_10-K",
+   "kind": "stated life",
+   "right": false,
+   "tags": true,
+   "what": "lives now in use: [4.0, 5.0, 6.0], tagged [4.0, 5.0]"
+  },
+  {
+   "filing": "GOOGL_2023-12-31_10-K",
+   "kind": "finding",
+   "right": false,
+   "tags": true,
+   "what": "GOOGL-2023 (new)"
+  },
+  {
+   "filing": "GOOGL_2023-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [6.0], tagged [6.0]"
+  },
+  {
+   "filing": "GOOGL_2024-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "no new change"
+  },
+  {
+   "filing": "GOOGL_2024-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [6.0], tagged [6.0]"
+  },
+  {
+   "filing": "GOOGL_2025-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "no new change"
+  },
+  {
+   "filing": "GOOGL_2025-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [6.0], tagged [6.0]"
+  },
+  {
+   "filing": "ORCL_2023-05-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2022 (new)"
+  },
+  {
+   "filing": "ORCL_2023-05-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2022 timing: new, expected new"
+  },
+  {
+   "filing": "ORCL_2023-05-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2022 servers old life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "ORCL_2023-05-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2022 servers new life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "ORCL_2025-05-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2024 (new)"
+  },
+  {
+   "filing": "ORCL_2025-05-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2024 timing: new, expected new"
+  },
+  {
+   "filing": "ORCL_2025-05-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2024 servers old life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "ORCL_2025-05-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2024 servers new life: (6.0, 6.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "ORCL_2025-05-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2024 network equipment old life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "ORCL_2025-05-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2024 network equipment new life: (6.0, 6.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "ORCL_2025-05-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2024 actual net income: ['increase $573 million'], expected 573,000,000.0"
+  },
+  {
+   "filing": "ORCL_2025-05-31_10-K",
+   "kind": "repeated mention",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2022 mentioned again"
+  },
+  {
+   "filing": "ORCL_2026-11-30_10-Q",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "no new change"
+  },
+  {
+   "filing": "ORCL_2026-11-30_10-Q",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [6.0], tagged [6.0]"
+  }
+ ]
+}

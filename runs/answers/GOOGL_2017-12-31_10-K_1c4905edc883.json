@@ -1,0 +1,72 @@
+{
+ "filing": "GOOGL_2017-12-31_10-K",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "time": "2026-12-22T19:25:34+00:00",
+ "usd": 0.026832,
+ "usage": {
+  "input_tokens": 5858,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 170
+ },
+ "stop_reason": "end_turn",
+ "problems": [],
+ "answer": {
+  "stated_lives": [
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 7.0,
+    "max_years": 7.0,
+    "quote": "We generally depreciate information technology assets over periods up to 7 years.",
+    "passage": 3
+   }
+  ],
+  "changes": []
+ },
+ "raw": "{\"stated_lives\":[{\"asset\":\"wider group that includes servers\",\"min_years\":7,\"max_years\":7,\"quote\":\"We generally depreciate information technology assets over periods up to 7 years.\",\"passage\":3}],\"changes\":[]}",
+ "passages": [
+  {
+   "id": 1,
+   "section": "Note 1. Nature of Operations and Summary of Significant Accounting Policies",
+   "text": "Use of Estimates\nPreparation of consolidated financial statements in conformity with generally accepted accounting principles in the United States (GAAP) requires us to make estimates and assumptions that affect the amounts reported and disclosed in the financial statements and the accompanying notes. Actual results could differ materially from these estimates. On an ongoing basis, we evaluate our estimates, including those related to the accounts receivable and sales allowances, fair values of financial instruments, intangible assets and goodwill, useful lives of intangible assets and property and equipment, income taxes, and contingent liabilities, among others. We base our estimates on assumptions, both historical and forward looking, that are believed to be reasonable, the results of which form the basis for making judgments about the carrying values of assets and liabilities.\nRevenue Recognition\nWe recognize revenues when we transfer control of promised goods or services to our customers in an amount that reflects the consideration to which we expect to be entitled to in exchange for those goods or services.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm"
+  },
+  {
+   "id": 2,
+   "section": "Note 1. Nature of Operations and Summary of Significant Accounting Policies",
+   "text": "Stock-based Compensation\nStock-based compensation primarily consists of Alphabet restricted stock units (RSUs). RSUs are equity classified and measured at the fair market value of the underlying stock at the grant date. We recognize RSU expense using the straight-line attribution method over the requisite service period and account for forfeitures as they occur.\nFor RSUs, shares are issued on the vesting dates net of the applicable statutory tax withholding to be paid by us on behalf of our employees. As a result, fewer shares are issued than the number of RSUs outstanding. We record a liability for the tax withholding to be paid by us as a reduction to additional paid-in capital.\nAdditionally, stock-based compensation includes other types of stock-based awards that may be settled in the stock of our subsidiaries or in cash. Certain awards are liability classified and are remeasured at fair value through settlement.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm"
+  },
+  {
+   "id": 3,
+   "section": "Note 1. Nature of Operations and Summary of Significant Accounting Policies",
+   "text": "Property and Equipment\nWe account for property and equipment at cost less accumulated depreciation. We compute depreciation using the straight-line method over the estimated useful lives of the assets. We depreciate buildings over periods up to 25 years. We generally depreciate information technology assets over periods up to 7 years. We depreciate leasehold improvements over the shorter of the remaining lease term or the estimated useful lives of the assets. Construction in progress is the construction or development of property and equipment that have not yet been placed in service for Table of Contents | Alphabet Inc.\nour intended use. Depreciation for equipment, buildings, and leasehold improvements commences once they are ready for our intended use. Land is not depreciated.\nInventory\nInventory consists primarily of finished goods and is stated at the lower of cost and net realizable value. Cost is computed using the first-in, first-out method.\nSoftware Development Costs\nWe expense software development costs, including costs to develop software products or the software component of products to be sold, leased, or marketed to external users, before technological feasibility is reached. Technological feasibility is typically reached shortly before the release of such products and as a result, development costs that meet the criteria for capitalization were not material for the periods presented.\nSoftware development costs also include costs to develop software to be used solely to meet internal needs and cloud based applications used to deliver our services. We capitalize development costs related to these software applications once the preliminary project stage is complete and it is probable that the project will be completed and the software will be used to perform the function intended. Costs capitalized for developing such software applications were not material for the periods presented.\nBusiness Combinations\nWe include the results of operations of the businesses that we acquire as of the acquisition date. We allocate the purchase price of our acquisitions to the assets acquired and liabilities assumed based on their estimated fair values. The excess of the purchase price over the fair values of these identifiable assets and liabilities is recorded as goodwill. Acquisition-related expenses are recognized separately from the business combination and are expensed as incurred.\nLong-Lived Assets, Goodwill and Other Acquired Intangible Assets\nWe review property and equipment, long-term prepayments and intangible assets, excluding goodwill, for impairment when events or changes in circumstances indicate the carrying amount may not be recoverable. We measure recoverability of these assets by comparing the carrying amounts to the future undiscounted cash flows that the assets or the asset group are expected to generate. If the carrying value of the assets are not recoverable, the impairment recognized is measured as the amount by which the carrying value of the asset exceeds its fair value. Intangible asset impairments were not material in 2015, 2016, or 2017.\nWe allocate goodwill to reporting units based on the expected benefit from the business combination. We evaluate our reporting units when changes in our operating structure occur, and if necessary, reassign goodwill using a relative fair value allocation approach. We test our goodwill for impairment at least annually, or more frequently if events or changes in circumstances indicate that the asset may be impaired. No goodwill impairment occurred in 2015, 2016, or 2017.\nIntangible assets with definite lives are amortized over their estimated useful lives. We amortize intangible assets on a straight-line basis with definite lives over periods ranging from one to twelve years.\nIncome Taxes\nWe account for income taxes using the asset and liability method, under which we recognize the amount of taxes payable or refundable for the current year and deferred tax assets and liabilities for the future tax consequences of events that have been recognized in our financial statements or tax returns. We measure current and deferred tax assets and liabilities based on provisions of enacted tax law. We evaluate the realization of our deferred tax assets based on all available evidence and establish a valuation allowance to reduce deferred tax assets when it is more likely than not that they will not be realized.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm"
+  },
+  {
+   "id": 4,
+   "section": "Note 8. Acquisitions",
+   "text": "Pro forma results of operations for these acquisitions have not been presented because they are not material to the consolidated results of operations, either individually or in aggregate.\nFor all intangible assets acquired and purchased during the year ended December 31, 2017, patents and developed technology have a weighted-average useful life of 3.7 years, customer relationships have a weighted-average useful life of 2.0 years, and trade names and other have a weighted-average useful life of 8.8 years.\nAgreement with HTC Corporation (HTC)\nIn January 2018, we completed the acquisition of a team of engineers and a non-exclusive license of intellectual property from HTC for $1.1 billion in cash. The transaction will be accounted for as a business combination. We expect this transaction to accelerate Google’s ongoing hardware efforts. We are currently in the process of valuing the assets acquired and liabilities assumed in the transaction. We will provide all required disclosures upon the completion of the valuation in the first quarter of 2018.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm"
+  },
+  {
+   "id": 5,
+   "section": "Note 8. Acquisitions",
+   "text": "Pro forma results of operations for these acquisitions have not been presented because they are not material to the consolidated results of operations, either individually or in aggregate.\nFor all intangible assets acquired and purchased during the year ended December 31, 2016, patents and developed technology have a weighted-average useful life of 4.5 years, customer relationships have a weighted-average useful life of 3.4 years, and trade names and other have a weighted-average useful life of 6.2 years.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm"
+  },
+  {
+   "id": 6,
+   "section": "Note 9. Goodwill and Other Intangible Assets",
+   "text": "Note 9. Goodwill and Other Intangible Assets\nGoodwill",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm"
+  },
+  {
+   "id": 7,
+   "section": "Note 9. Goodwill and Other Intangible Assets",
+   "text": "Total | $ | 6,163 | | | $ | 3,471 | | | $ | 2,692\nPatents and developed technology, customer relationships, and trade names and other have weighted-average remaining useful lives of 3.8 years, 1.4 years, and 4.6 years, respectively.\nAmortization expense relating to purchased intangible assets was $892 million, $833 million, and $796 million for the years ended December 31, 2015, 2016, and 2017, respectively.\nTable of Contents | Alphabet Inc.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm"
+  }
+ ]
+}

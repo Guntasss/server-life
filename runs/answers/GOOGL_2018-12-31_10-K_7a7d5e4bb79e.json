@@ -1,0 +1,86 @@
+{
+ "filing": "GOOGL_2018-12-31_10-K",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "time": "2026-12-22T19:25:36+00:00",
+ "usd": 0.026688,
+ "usage": {
+  "input_tokens": 5427,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 249
+ },
+ "stop_reason": "end_turn",
+ "problems": [],
+ "answer": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 3.0,
+    "max_years": 3.0,
+    "quote": "We generally depreciate information technology assets over periods of three to five years (specifically, three years for servers and three to five years for network equipment).",
+    "passage": 3
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 3.0,
+    "max_years": 5.0,
+    "quote": "We generally depreciate information technology assets over periods of three to five years (specifically, three years for servers and three to five years for network equipment).",
+    "passage": 3
+   },
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 3.0,
+    "max_years": 5.0,
+    "quote": "We generally depreciate information technology assets over periods of three to five years (specifically, three years for servers and three to five years for network equipment).",
+    "passage": 3
+   }
+  ],
+  "changes": []
+ },
+ "raw": "{\"stated_lives\":[{\"asset\":\"servers\",\"min_years\":3,\"max_years\":3,\"quote\":\"We generally depreciate information technology assets over periods of three to five years (specifically, three years for servers and three to five years for network equipment).\",\"passage\":3},{\"asset\":\"network equipment\",\"min_years\":3,\"max_years\":5,\"quote\":\"We generally depreciate information technology assets over periods of three to five years (specifically, three years for servers and three to five years for network equipment).\",\"passage\":3},{\"asset\":\"wider group that includes servers\",\"min_years\":3,\"max_years\":5,\"quote\":\"We generally depreciate information technology assets over periods of three to five years (specifically, three years for servers and three to five years for network equipment).\",\"passage\":3}],\"changes\":[]}",
+ "passages": [
+  {
+   "id": 1,
+   "section": "Note 1. Nature of Operations and Summary of Significant Accounting Policies",
+   "text": "Use of Estimates\nPreparation of consolidated financial statements in conformity with generally accepted accounting principles in the United States (GAAP) requires us to make estimates and assumptions that affect the amounts reported and disclosed in the financial statements and the accompanying notes. Actual results could differ materially from these estimates. On an ongoing basis, we evaluate our estimates, including those related to the bad debt allowance, sales allowances, fair values of financial instruments, intangible assets and goodwill, useful lives of intangible assets and property and equipment, income taxes, and contingent liabilities, among others. We base our estimates on assumptions, both historical and forward looking, that are believed to be reasonable, the results of which form the basis for making judgments about the carrying values of assets and liabilities.\nRevenue Recognition\nWe recognize revenues when we transfer control of promised goods or services to our customers in an amount that reflects the consideration to which we expect to be entitled to in exchange for those goods or services.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204419000004/goog10-kq42018.htm"
+  },
+  {
+   "id": 2,
+   "section": "Note 1. Nature of Operations and Summary of Significant Accounting Policies",
+   "text": "Stock-based Compensation\nStock-based compensation primarily consists of Alphabet restricted stock units (RSUs). RSUs are equity classified and measured at the fair market value of the underlying stock at the grant date. We recognize RSU expense using the straight-line attribution method over the requisite service period and account for forfeitures as they occur.\nFor RSUs, shares are issued on the vesting dates net of the applicable statutory tax withholding to be paid by us on behalf of our employees. As a result, fewer shares are issued than the number of RSUs outstanding. We record a liability for the tax withholding to be paid by us as a reduction to additional paid-in capital.\nAdditionally, stock-based compensation includes other types of stock-based awards that may be settled in the stock of certain of our Other Bets or in cash. Awards that are liability classified are remeasured at fair value through settlement or maturity. The fair value of such awards is based on the valuation of equity of the respective Other Bet.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204419000004/goog10-kq42018.htm"
+  },
+  {
+   "id": 3,
+   "section": "Note 1. Nature of Operations and Summary of Significant Accounting Policies",
+   "text": "Property and Equipment\nProperty and equipment includes the following categories: land and buildings, information technology assets, construction in progress, leasehold improvements, and furniture and fixtures. Land and buildings include land, offices, data centers and related building improvements. Information technology assets include servers and network equipment. We account for property and equipment at cost less accumulated depreciation. We compute depreciation using the straight-line method over the estimated useful lives of the assets. We depreciate buildings over periods of seven to 25 years. We generally depreciate information technology assets over periods of three to five years (specifically, three years for servers and three to five years for network equipment).\nWe depreciate leasehold improvements over the shorter of the remaining lease term or the estimated useful lives of the assets. Construction in progress is the construction or development of property and equipment that have not yet been placed in service for our intended use. Depreciation for equipment, buildings, and leasehold improvements commences once they are ready for our intended use. Land is not depreciated.\nTable of Contents | Alphabet Inc.\nInventory",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204419000004/goog10-kq42018.htm"
+  },
+  {
+   "id": 4,
+   "section": "Note 1. Nature of Operations and Summary of Significant Accounting Policies",
+   "text": "We allocate goodwill to reporting units based on the expected benefit from the business combination. We evaluate our reporting units when changes in our operating structure occur, and if necessary, reassign goodwill using a relative fair value allocation approach. We test our goodwill for impairment at least annually, or more frequently if events or changes in circumstances indicate that the asset may be impaired. Goodwill impairments were not material for the periods presented.\nIntangible assets with definite lives are amortized over their estimated useful lives. We amortize intangible assets on a straight-line basis with definite lives over periods ranging from one to twelve years.\nIncome Taxes\nWe account for income taxes using the asset and liability method, under which we recognize the amount of taxes payable or refundable for the current year and deferred tax assets and liabilities for the future tax consequences of events that have been recognized in our financial statements or tax returns. We measure current and deferred tax assets and liabilities based on provisions of enacted tax law. We evaluate the realization of our deferred tax assets based on all available evidence and establish a valuation allowance to reduce deferred tax assets when it is more likely than not that they will not be realized.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204419000004/goog10-kq42018.htm"
+  },
+  {
+   "id": 5,
+   "section": "Note 7. Acquisitions",
+   "text": "Pro forma results of operations for these acquisitions, including HTC, have not been presented because they are not material to the consolidated results of operations, either individually or in the aggregate.\nFor all intangible assets acquired and purchased during the year ended December 31, 2018, patents and developed technology have a weighted-average useful life of 3.7 years, customer relationships have a weighted-average useful life of 2.3 years, and trade names and other have a weighted-average useful life of 3.7 years.\n2017 Acquisitions\nDuring the year ended December 31, 2017, we completed various acquisitions and purchases of intangible assets for total consideration of approximately $322 million. In aggregate, $12 million was cash acquired, $117 million was attributed to intangible assets, $221 million was attributed to goodwill, and $28 million was attributed to net liabilities assumed. These acquisitions generally enhance the breadth and depth of our offerings and expand our expertise in engineering and other functional areas. The amount of goodwill expected to be deductible for tax purposes is approximately $60 million.\nPro forma results of operations for these acquisitions have not been presented because they are not material to the consolidated results of operations, either individually or in aggregate.\nFor all intangible assets acquired and purchased during the year ended December 31, 2017, patents and developed technology have a weighted-average useful life of 3.7 years, customer relationships have a weighted-average useful life of 2.0 years, and trade names and other have a weighted-average useful life of 8.8 years.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204419000004/goog10-kq42018.htm"
+  },
+  {
+   "id": 6,
+   "section": "Note 8. Goodwill and Other Intangible Assets",
+   "text": "Note 8. Goodwill and Other Intangible Assets\nGoodwill",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204419000004/goog10-kq42018.htm"
+  },
+  {
+   "id": 7,
+   "section": "Note 8. Goodwill and Other Intangible Assets",
+   "text": "Total | $ | 6,177 | | | $ | 3,957 | | | $ | 2,220\nPatents and developed technology, customer relationships, and trade names and other have weighted-average remaining useful lives of 3.0 years, 0.5 years, and 3.8 years, respectively.\nAmortization expense relating to purchased intangible assets was $833 million, $796 million, and $865 million for the years ended December 31, 2016, 2017, and 2018, respectively.\nAs of December 31, 2018, expected amortization expense relating to purchased intangible assets for each of the next five years and thereafter is as follows (in millions):",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204419000004/goog10-kq42018.htm"
+  }
+ ]
+}

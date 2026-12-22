@@ -1,0 +1,68 @@
+{
+ "filing": "ORCL_2026-11-30_10-Q",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "time": "2026-12-22T19:25:51+00:00",
+ "usd": 0.023632,
+ "usage": {
+  "input_tokens": 4708,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 240
+ },
+ "stop_reason": "end_turn",
+ "problems": [],
+ "answer": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "Comprised primarily of servers and networking equipment deployed in data centers with an estimated useful life of six years.",
+    "passage": 1
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "Comprised primarily of servers and networking equipment deployed in data centers with an estimated useful life of six years.",
+    "passage": 1
+   },
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 1.0,
+    "max_years": 6.0,
+    "quote": "Computer, network, machinery and equipment(1) | | 1-6 years | | $ | 101,461 | | | $ | 59,634",
+    "passage": 1
+   }
+  ],
+  "changes": []
+ },
+ "raw": "{\"stated_lives\":[{\"asset\":\"servers\",\"min_years\":6,\"max_years\":6,\"quote\":\"Comprised primarily of servers and networking equipment deployed in data centers with an estimated useful life of six years.\",\"passage\":1},{\"asset\":\"network equipment\",\"min_years\":6,\"max_years\":6,\"quote\":\"Comprised primarily of servers and networking equipment deployed in data centers with an estimated useful life of six years.\",\"passage\":1},{\"asset\":\"wider group that includes servers\",\"min_years\":1,\"max_years\":6,\"quote\":\"Computer, network, machinery and equipment(1) | | 1-6 years | | $ | 101,461 | | | $ | 59,634\",\"passage\":1}],\"changes\":[]}",
+ "passages": [
+  {
+   "id": 1,
+   "section": "Item 1. Financial Statements (Unaudited)",
+   "text": "Property, plant and equipment, net consisted of the following:\n(Dollars in millions) | | Estimated Useful Life | | November 30, 2026 | | | May 31, 2026\nComputer, network, machinery and equipment(1) | | 1-6 years | | $ | 101,461 | | | $ | 59,634\nBuildings and improvements(2) | | 1-40 years | | | 30,363 | | | | 21,263\nFurniture, fixtures and other | | 5-15 years | | | 422 | | | | 452\nLand | | — | | | 1,326 | | | | 1,329\nConstruction in progress(3) | | — | | | 48,796 | | | | 39,973\nTotal property, plant and equipment | | 1-40 years | | | 182,368 | | | | 122,651\nAccumulated depreciation | | | | | (29,581 | ) | | | (22,694 | )\nTotal property, plant and equipment, net | | | | $ | 152,787 | | | $ | 99,957\n(1)\nComprised primarily of servers and networking equipment deployed in data centers with an estimated useful life of six years.\n(2)\nComprised primarily of finance lease right-of-use (ROU) assets for data centers and leasehold improvements to data center leases.\n(3)\nComprised primarily of servers, networking equipment and leasehold improvements to be deployed at our data centers.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+  },
+  {
+   "id": 2,
+   "section": "Item 1. Financial Statements (Unaudited)",
+   "text": "(4)\nAll plan adjustments were changes in estimates whereby increases and decreases in costs were generally recorded to operating expenses in the period of adjustments.\n(5)\nRepresents foreign currency translation and certain other non-cash adjustments.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+  },
+  {
+   "id": 3,
+   "section": "Item 2. Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+   "text": "Total general and administrative expenses increased by $16 million and $15 million in reported currency in the second quarter and the first half of fiscal 2027, respectively, relative to the corresponding prior year periods. Excluding the favorable effects of currency rate fluctuations of 1% in each of the second quarter and the first half of fiscal 2027, the increase in general and administrative expenses was driven by various factors, none of which were significant individually or in the aggregate.\nAmortization of Intangible Assets: Substantially all our intangible assets were acquired through our business combinations. We amortize our intangible assets over, and monitor the appropriateness of, the estimated useful lives of these assets. We also periodically review these intangible assets for potential impairment based upon relevant facts and circumstances. Refer to Note 5 of Notes to Consolidated Financial Statements included in our Annual Report on Form 10-K for the fiscal year ended May 31, 2026 for additional information regarding our intangible assets and related amortization.\nThree Months Ended November 30, | | | Six Months Ended November 30,\nPercent Change | | | | | | | | Percent Change",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+  },
+  {
+   "id": 4,
+   "section": "Item 2. Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+   "text": "Restructuring and other expenses increased by $161 million and decreased by $161 million in reported currency in the second quarter and the first half of fiscal 2027, respectively, relative to the corresponding prior year periods. The increase in restructuring and other expenses in reported currency in the second quarter of fiscal 2027, relative to the corresponding prior year period, was primarily due to a $146 million increase in restructuring expenses, which primarily consisted of employee severance costs. The decrease in restructuring and other expenses in reported currency in the first half of fiscal 2027, relative to the corresponding prior year period, was due to a $91 million decrease in restructuring expenses and a $70 million decrease in other operating expenses, net, which was primarily related to insurance receipts related to a legal matter.\nRestructuring activities in each of the fiscal 2027 and 2026 periods presented primarily related to the 2026 Restructuring Plan that our management approved, committed to and initiated during fiscal 2026 to implement certain strategic measures and further improve operational efficiencies, including through the adoption and integration of AI technologies across certain functions and other operational activities. Certain of the cost savings realized pursuant to the 2026 Restructuring Plan initiatives were offset by investments in resources and geographies that we believe better address the development, marketing, sale and delivery of our cloud-based offerings, including investments in the development and delivery of our second-generation cloud infrastructure. We expect to incur additional restructuring expenses in future periods due to the initiation of new restructuring plans or from changes in estimated costs associated with existing restructuring plans.\nInterest Expense:\nThree Months Ended November 30, | | | Six Months Ended November 30,",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "filing": "GOOGL_2022-12-31_10-K",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "time": "2026-12-22T19:25:41+00:00",
+ "usd": 0.04702,
+ "usage": {
+  "input_tokens": 8290,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 693
+ },
+ "stop_reason": "end_turn",
+ "problems": [],
+ "answer": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 4.0,
+    "max_years": 4.0,
+    "quote": "We depreciate information technology assets generally over periods of four to five years (generally, four years for servers and five years for network equipment).",
+    "passage": 8
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 5.0,
+    "max_years": 5.0,
+    "quote": "We depreciate information technology assets generally over periods of four to five years (generally, four years for servers and five years for network equipment).",
+    "passage": 8
+   },
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 4.0,
+    "max_years": 5.0,
+    "quote": "We depreciate information technology assets generally over periods of four to five years (generally, four years for servers and five years for network equipment).",
+    "passage": 8
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2023-01-01",
+    "timing": "announced early",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 5.0,
+      "old_max_years": 5.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     }
+    ],
+    "only_some_of_the_assets": true,
+    "reason": "completed an assessment of the useful lives of our servers and network equipment",
+    "quote": "In January 2023, we completed an assessment of the useful lives of our servers and network equipment and adjusted the estimated useful life of our servers from four years to six years and the estimated useful life of certain network equipment from five years to six years.",
+    "passage": 6,
+    "effects": [
+     {
+      "measure": "depreciation",
+      "direction": "decrease",
+      "amount_text": "$3.4 billion",
+      "amount": 3400000000.0,
+      "kind": "expected",
+      "period": "full fiscal year 2023",
+      "quote": "In January 2023, we completed an assessment of the useful lives of our servers and network equipment, resulting in a change in the estimated useful life of our servers and certain network equipment to six years, which we expect to result in a reduction of depreciation of approximately $3.4 billion for the full fiscal year 2023 for assets in service as of December 31, 2022, recorded primarily in cost of revenues and R&D expenses.",
+      "passage": 4
+     }
+    ]
+   }
+  ]
+ },
+ "raw": "{\"stated_lives\":[{\"asset\":\"servers\",\"min_years\":4,\"max_years\":4,\"quote\":\"We depreciate information technology assets generally over periods of four to five years (generally, four years for servers and five years for network equipment).\",\"passage\":8},{\"asset\":\"network equipment\",\"min_years\":5,\"max_years\":5,\"quote\":\"We depreciate information technology assets generally over periods of four to five years (generally, four years for servers and five years for network equipment).\",\"passage\":8},{\"asset\":\"wider group that includes servers\",\"min_years\":4,\"max_years\":5,\"quote\":\"We depreciate information technology assets generally over periods of four to five years (generally, four years for servers and five years for network equipment).\",\"passage\":8}],\"changes\":[{\"effective_date\":\"2023-01-01\",\"timing\":\"announced early\",\"assets\":[{\"asset\":\"servers\",\"old_min_years\":4,\"old_max_years\":4,\"new_min_years\":6,\"new_max_years\":6},{\"asset\":\"network equipment\",\"old_min_years\":5,\"old_max_years\":5,\"new_min_years\":6,\"new_max_years\":6}],\"only_some_of_the_assets\":true,\"reason\":\"completed an assessment of the useful lives of our servers and network equipment\",\"quote\":\"In January 2023, we completed an assessment of the useful lives of our servers and network equipment and adjusted the estimated useful life of our servers from four years to six years and the estimated useful life of certain network equipment from five years to six years.\",\"passage\":6,\"effects\":[{\"measure\":\"depreciation\",\"direction\":\"decrease\",\"amount_text\":\"$3.4 billion\",\"amount\":3400000000,\"kind\":\"expected\",\"period\":\"full fiscal year 2023\",\"quote\":\"In January 2023, we completed an assessment of the useful lives of our servers and network equipment, resulting in a change in the estimated useful life of our servers and certain network equipment to six years, which we expect to result in a reduction of depreciation of approximately $3.4 billion for the full fiscal year 2023 for assets in service as of December 31, 2022, recorded primarily in cost of revenues and R&D expenses.\",\"passage\":4}]}]}",
+ "passages": [
+  {
+   "id": 1,
+   "section": "Item 16. Form 10-K Summary 89",
+   "text": "•the expected financial effect of our announced workforce reduction and office space optimization;\n•our expectation that the change in estimated useful life of servers and certain network equipment will have a favorable effect on our 2023 operating results;\nas well as other statements regarding our future operations, financial condition and prospects, and business strategies. Forward-looking statements may appear throughout this report and other documents we file with the Securities and Exchange Commission (SEC), including without limitation, the following sections: Part I, Item 1 \"Business;\" Part I, Item 1A \"Risk Factors;\" and Part II, Item 7 \"Management’s Discussion and Analysis of Financial Condition and Results of Operations.\" Forward-looking statements generally can be identified by words such as \"anticipates,\" \"believes,\" \"estimates,\" \"expects,\" \"intends,\" \"plans,\" \"predicts,\" \"projects,\" \"will be,\" \"will continue,\" \"may,\" \"could,\" \"will likely result,\" and similar expressions. These forward-looking statements are based on current expectations and assumptions that are subject to risks and uncertainties, which could cause our actual results to differ materially from those reflected in the forward-looking statements. Factors that could cause or contribute to such differences include, but are not limited to, those discussed in this Annual Report on Form 10-K, and in particular, the risks discussed in Part I, Item 1A, \"Risk Factors\" of this report and those discussed in other documents we file with the SEC. We undertake no obligation to revise or publicly release the results of any revision to these forward-looking statements, except as required by law. Given these risks and uncertainties, readers are cautioned not to place undue reliance on such forward-looking statements.\nAs used herein, \"Alphabet,\" \"the company,\" \"we,\" \"us,\" \"our,\" and similar terms include Alphabet Inc. and its subsidiaries, unless the context indicates otherwise.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm"
+  },
+  {
+   "id": 2,
+   "section": "ITEM 7.MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "In addition, we are taking actions to optimize our global office space. As a result we expect to incur exit costs relating to office space reductions of approximately $0.5 billion in the first quarter of 2023. We may incur additional charges in the future as we further evaluate our real estate needs.\n•In January 2023, we completed an assessment of the useful lives of our servers and network equipment, resulting in a change in the estimated useful life of our servers and certain network equipment to six years, which we expect to result in a reduction of depreciation of approximately $3.4 billion for the full fiscal year 2023 for assets in service as of December 31, 2022, recorded primarily in cost of revenues and R&D expenses.\n•As AI is critical to delivering our mission of bringing our breakthrough innovations into the real world, beginning in January 2023, we will update our segment reporting relating to certain of Alphabet's AI activities. DeepMind, previously reported within Other Bets, will be reported as part of Alphabet's corporate costs, reflecting its increasing collaboration with Google Services, Google Cloud, and Other Bets. Prior periods will be recast to conform to the revised presentation. See Note 15 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K for information relating to our segments.\nTable of Contents | Alphabet Inc.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm"
+  },
+  {
+   "id": 3,
+   "section": "ITEM 7.MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "Property and Equipment\nWe assess the reasonableness of the useful lives of our property and equipment periodically as well as when other changes occur, such as when there are changes to ongoing business operations, changes in the planned use and utilization of assets, or technological advancements, that could indicate a change in the period over which we expect to benefit from the assets.\nTable of Contents | Alphabet Inc.\nIncome Taxes",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm"
+  },
+  {
+   "id": 4,
+   "section": "ITEM 7.MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "We evaluate, on a regular basis, developments in our legal matters that could affect the amount of liability that has been previously accrued, and the matters and related reasonably possible losses disclosed, and make adjustments and changes to our disclosures as appropriate. Significant judgment is required to determine both the likelihood and the estimated amount of a loss related to such matters. Until the final resolution of such matters, there may be an exposure to loss in excess of the amount recorded, and such amounts could be material.\nChange in Accounting Estimate\nIn January 2023, we completed an assessment of the useful lives of our servers and network equipment, resulting in a change in the estimated useful life of our servers and certain network equipment to six years, which we expect to result in a reduction of depreciation of approximately $3.4 billion for the full fiscal year 2023 for assets in service as of December 31, 2022, recorded primarily in cost of revenues and R&D expenses. See Note 1 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K for information relating to the useful lives of our servers and network equipment.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm"
+  },
+  {
+   "id": 5,
+   "section": "ITEM 7A.QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK",
+   "text": "ITEM 7A.QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK\nWe are exposed to financial market risks, including changes in foreign currency exchange rates, interest rates, and equity investment risks.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm"
+  },
+  {
+   "id": 6,
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "text": "Use of Estimates\nPreparation of consolidated financial statements in conformity with GAAP requires us to make estimates and assumptions that affect the amounts reported and disclosed in the financial statements and the accompanying notes. Actual results could differ materially from these estimates due to uncertainties. On an ongoing basis, we evaluate our estimates, including those related to the allowance for credit losses; fair values of financial instruments, intangible assets, and goodwill; inventory; useful lives of intangible assets and property and equipment; income taxes; and contingent liabilities, among others. We base our estimates on assumptions, both historical and forward looking, that are believed to be reasonable, and the results of which form the basis for making judgments about the carrying values of assets and liabilities.\nIn January 2023, we completed an assessment of the useful lives of our servers and network equipment and adjusted the estimated useful life of our servers from four years to six years and the estimated useful life of certain network equipment from five years to six years. This change in accounting estimate is effective beginning in fiscal year 2023.\nStock Split Effected in the Form of a Stock Dividend (“Stock Split”)\nOn February 1, 2022, the company announced that the Board of Directors had approved and declared a 20-for-one stock split in the form of a one-time special stock dividend on each share of the company’s Class A, Class B, and Class C stock. The Stock Split had a record date of July 1, 2022 and an effective date of July 15, 2022. The par value per share of our Class A, Class B, and Class C stock remains unchanged at $0.001 per share after the Stock Split. All prior period references made to share or per share amounts in the accompanying consolidated financial statements and applicable disclosures prior to the effective date have been retroactively adjusted to reflect the effects of the Stock Split.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm"
+  },
+  {
+   "id": 7,
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "text": "Stock-based Compensation\nStock-based compensation primarily consists of Alphabet restricted stock units (RSUs). RSUs are equity classified and measured at the fair market value of the underlying stock at the grant date. We recognize RSU expense using the straight-line attribution method over the requisite service period and account for forfeitures as they occur.\nFor RSUs, shares are issued on the vesting dates net of the applicable statutory income tax withholding to be paid by us on behalf of our employees. As a result, fewer shares are issued than the number of RSUs outstanding, and the income tax withholding is recorded as a reduction to additional paid-in capital.\nAdditionally, stock-based compensation includes other stock-based awards, such as performance stock units (PSUs) that include market conditions and awards that may be settled in cash or the stock of certain Other Bets. PSUs and certain Other Bet awards are equity classified and expense is recognized over the requisite service period. Certain Other Bet awards are liability classified and remeasured at fair value through settlement. The fair value of Other Bet awards is based on the equity valuation of the respective Other Bet.\nAdvertising and Promotional Expenses\nWe expense advertising and promotional costs in the period in which they are incurred. For the years ended December 31, 2020, 2021, and 2022, advertising and promotional expenses totaled approximately $5.4 billion, $7.9 billion, and $9.2 billion, respectively.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm"
+  },
+  {
+   "id": 8,
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "text": "Property and equipment includes the following categories: land and buildings, information technology assets, construction in progress, leasehold improvements, and furniture and fixtures. Land and buildings include land, offices, data centers, and related building improvements. Information technology assets include servers and network equipment. Construction in progress is the construction or development of property and equipment that have not yet been placed in service.\nWe account for property and equipment at cost less accumulated depreciation. We compute depreciation using the straight-line method over the estimated useful lives of the assets, which we regularly evaluate. Land is not depreciated. We depreciate buildings over periods of seven to 25 years. We depreciate information technology assets generally over periods of four to five years (generally, four years for servers and five years for network equipment). We depreciate leasehold improvements over the shorter of the remaining lease term or the estimated useful lives of the assets. Depreciation for buildings, information technology assets, leasehold improvements, and furniture and fixtures commences once they are ready for our intended use.\nLeases\nWe determine if an arrangement is a lease at inception. Our lease agreements generally contain lease and non-lease components. Payments under our lease arrangements are primarily fixed. Non-lease components primarily include payments for maintenance and utilities. We combine fixed payments for non-lease components with lease payments and account for them together as a single lease component which increases the amount of our lease assets and liabilities.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm"
+  },
+  {
+   "id": 9,
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "text": "We allocate goodwill to reporting units based on the expected benefit from the business combination. We evaluate our reporting units periodically, as well as when changes in our operating segments occur. For changes in reporting units, we reassign goodwill using a relative fair value allocation approach. We test our goodwill for impairment at least annually, or more frequently if events or changes in circumstances indicate that the asset may be impaired. Goodwill impairments were not material for the periods presented.\nIntangible assets with definite lives are amortized over their estimated useful lives on a straight-line basis generally over periods ranging from one to twelve years, and are subsequently removed from the presentation of gross intangible assets and accumulated amortization once they are fully amortized.\nIncome Taxes\nWe account for income taxes using the asset and liability method, under which we recognize the amount of taxes payable or refundable for the current year and deferred tax assets and liabilities for the future tax consequences of events that have been recognized in our financial statements or tax returns. We measure current and deferred tax assets and liabilities based on provisions of enacted tax law. We evaluate the realization of our deferred tax assets based on all available evidence and establish a valuation allowance to reduce deferred tax assets when it is more likely than not that they will not be realized. We have elected to account for the tax effects of the global intangible low tax Income provision as a current period expense.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm"
+  },
+  {
+   "id": 10,
+   "section": "Note 8. Acquisitions",
+   "text": "Intangible assets acquired as of the acquisition date were as follows:\nAmount (in millions) | | Weighted-Average Useful Life (in years)\nPatents and developed technology | $ | 349 | | | 4.8\nCustomer relationships | 366 | | | 8.0\nTrade names and other | 125 | | | 5.9\nTotal intangible assets | $ | 840\nTable of Contents | Alphabet Inc.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm"
+  },
+  {
+   "id": 11,
+   "section": "Note 9. Goodwill and Other Intangible Assets",
+   "text": "Note 9. Goodwill and Other Intangible Assets\nGoodwill\nChanges in the carrying amount of goodwill for the years ended December 31, 2021 and 2022 were as follows (in millions):\nGoogle Services | | Google Cloud | | Other Bets | | Total\nBalance as of December 31, 2020 | $ | 18,517 | | | $ | 1,957 | | | $ | 701 | | | $ | 21,175\nAcquisitions | 1,325 | | | 382 | | | 103 | | | 1,810\nForeign currency translation and other adjustments | (16) | | | (2) | | | (11) | | | (29)\nBalance as of December 31, 2021 | 19,826 | | | 2,337 | | | 793 | | | 22,956\nAcquisitions | 1,176 | | | 4,876 | | | 119 | | | 6,171",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm"
+  },
+  {
+   "id": 12,
+   "section": "Note 9. Goodwill and Other Intangible Assets",
+   "text": "As of December 31, 2021 | | As of December 31, 2022\nGross Carrying Amount | | Accumulated Amortization | | Net Carrying Amount | | Gross Carrying Amount | | Accumulated Amortization | | Net Carrying Value | | Weighted-Average Remaining Useful Life (in years)\nPatents and developed technology | $ | 4,786 | | | $ | 4,112 | | | $ | 674 | | | $ | 1,164 | | | $ | 354 | | | $ | 810 | | | 3.2\nCustomer relationships | 506 | | | 140 | | | 366 | | | 862 | | | 235 | | | 627 | | | 5.0\nTrade names and other | 534 | | | 295 | | | 239 | | | 527 | | | 120 | | | 407 | | | 6.3\nTotal definite-lived intangible assets | 5,826 | | | 4,547 | | | 1,279 | | | 2,553 | | | 709 | | | 1,844\nIndefinite-lived intangible assets | 138 | | | 0 | | | 138 | | | 240 | | | 0 | | | 240\nTotal intangible assets | $ | 5,964 | | | $ | 4,547 | | | $ | 1,417 | | | $ | 2,793 | | | $ | 709 | | | $ | 2,084\nFor the year ended December 31, 2022, $4.5 billion of intangible assets that were fully amortized have been removed from gross intangible assets and accumulated amortization.\nAmortization expense relating to intangible assets was $774 million, $875 million, and $642 million for the years ended December 31, 2020, 2021, and 2022, respectively.\nExpected amortization expense of definite-lived intangible assets held as of December 31, 2022 was as follows (in millions):\n2023 | $ | 463\n2024 | 444\n2025 | 314\n2026 | 235\n2027 | 152",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm"
+  }
+ ]
+}

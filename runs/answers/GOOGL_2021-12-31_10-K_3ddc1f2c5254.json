@@ -1,0 +1,189 @@
+{
+ "filing": "GOOGL_2021-12-31_10-K",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "time": "2026-12-22T19:25:44+00:00",
+ "usd": 0.056276,
+ "usage": {
+  "input_tokens": 7769,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 1260
+ },
+ "stop_reason": "end_turn",
+ "problems": [],
+ "answer": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 4.0,
+    "max_years": 4.0,
+    "quote": "We depreciate information technology assets generally over periods of four to five years (generally, four years for servers and five years for network equipment).",
+    "passage": 11
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 5.0,
+    "max_years": 5.0,
+    "quote": "We depreciate information technology assets generally over periods of four to five years (generally, four years for servers and five years for network equipment).",
+    "passage": 11
+   },
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 4.0,
+    "max_years": 5.0,
+    "quote": "We depreciate information technology assets generally over periods of four to five years (generally, four years for servers and five years for network equipment).",
+    "passage": 11
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2021-01-01",
+    "timing": "new",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 3.0,
+      "old_max_years": 3.0,
+      "new_min_years": 4.0,
+      "new_max_years": 4.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 3.0,
+      "old_max_years": 3.0,
+      "new_min_years": 5.0,
+      "new_max_years": 5.0
+     }
+    ],
+    "only_some_of_the_assets": true,
+    "reason": null,
+    "quote": "In January 2021, we completed an assessment of the useful lives of our servers and network equipment and adjusted the estimated useful life of our servers from three years to four years and the estimated useful life of certain network equipment from three years to five years.",
+    "passage": 9,
+    "effects": [
+     {
+      "measure": "depreciation",
+      "direction": "decrease",
+      "amount_text": "$2.6 billion",
+      "amount": 2600000000.0,
+      "kind": "actual",
+      "period": "year ended December 31, 2021",
+      "quote": "Based on the carrying value of servers and certain network equipment as of December 31, 2020 and those acquired during the year ended December 31, 2021, the effect of this change in estimate was a reduction in depreciation expense of $2.6 billion and an increase in net income of $2.0 billion, or $3.02 per basic share and $2.98 per diluted share, for the year ended December 31, 2021.",
+      "passage": 9
+     },
+     {
+      "measure": "net income",
+      "direction": "increase",
+      "amount_text": "$2.0 billion",
+      "amount": 2000000000.0,
+      "kind": "actual",
+      "period": "year ended December 31, 2021",
+      "quote": "Based on the carrying value of servers and certain network equipment as of December 31, 2020 and those acquired during the year ended December 31, 2021, the effect of this change in estimate was a reduction in depreciation expense of $2.6 billion and an increase in net income of $2.0 billion, or $3.02 per basic share and $2.98 per diluted share, for the year ended December 31, 2021.",
+      "passage": 9
+     },
+     {
+      "measure": "basic earnings per share",
+      "direction": "increase",
+      "amount_text": "$3.02",
+      "amount": 3.02,
+      "kind": "actual",
+      "period": "year ended December 31, 2021",
+      "quote": "Based on the carrying value of servers and certain network equipment as of December 31, 2020 and those acquired during the year ended December 31, 2021, the effect of this change in estimate was a reduction in depreciation expense of $2.6 billion and an increase in net income of $2.0 billion, or $3.02 per basic share and $2.98 per diluted share, for the year ended December 31, 2021.",
+      "passage": 9
+     },
+     {
+      "measure": "diluted earnings per share",
+      "direction": "increase",
+      "amount_text": "$2.98",
+      "amount": 2.98,
+      "kind": "actual",
+      "period": "year ended December 31, 2021",
+      "quote": "Based on the carrying value of servers and certain network equipment as of December 31, 2020 and those acquired during the year ended December 31, 2021, the effect of this change in estimate was a reduction in depreciation expense of $2.6 billion and an increase in net income of $2.0 billion, or $3.02 per basic share and $2.98 per diluted share, for the year ended December 31, 2021.",
+      "passage": 9
+     }
+    ]
+   }
+  ]
+ },
+ "raw": "{\"stated_lives\":[{\"asset\":\"servers\",\"min_years\":4,\"max_years\":4,\"quote\":\"We depreciate information technology assets generally over periods of four to five years (generally, four years for servers and five years for network equipment).\",\"passage\":11},{\"asset\":\"network equipment\",\"min_years\":5,\"max_years\":5,\"quote\":\"We depreciate information technology assets generally over periods of four to five years (generally, four years for servers and five years for network equipment).\",\"passage\":11},{\"asset\":\"wider group that includes servers\",\"min_years\":4,\"max_years\":5,\"quote\":\"We depreciate information technology assets generally over periods of four to five years (generally, four years for servers and five years for network equipment).\",\"passage\":11}],\"changes\":[{\"effective_date\":\"2021-01-01\",\"timing\":\"new\",\"assets\":[{\"asset\":\"servers\",\"old_min_years\":3,\"old_max_years\":3,\"new_min_years\":4,\"new_max_years\":4},{\"asset\":\"network equipment\",\"old_min_years\":3,\"old_max_years\":3,\"new_min_years\":5,\"new_max_years\":5}],\"only_some_of_the_assets\":true,\"reason\":null,\"quote\":\"In January 2021, we completed an assessment of the useful lives of our servers and network equipment and adjusted the estimated useful life of our servers from three years to four years and the estimated useful life of certain network equipment from three years to five years.\",\"passage\":9,\"effects\":[{\"measure\":\"depreciation\",\"direction\":\"decrease\",\"amount_text\":\"$2.6 billion\",\"amount\":2600000000,\"kind\":\"actual\",\"period\":\"year ended December 31, 2021\",\"quote\":\"Based on the carrying value of servers and certain network equipment as of December 31, 2020 and those acquired during the year ended December 31, 2021, the effect of this change in estimate was a reduction in depreciation expense of $2.6 billion and an increase in net income of $2.0 billion, or $3.02 per basic share and $2.98 per diluted share, for the year ended December 31, 2021.\",\"passage\":9},{\"measure\":\"net income\",\"direction\":\"increase\",\"amount_text\":\"$2.0 billion\",\"amount\":2000000000,\"kind\":\"actual\",\"period\":\"year ended December 31, 2021\",\"quote\":\"Based on the carrying value of servers and certain network equipment as of December 31, 2020 and those acquired during the year ended December 31, 2021, the effect of this change in estimate was a reduction in depreciation expense of $2.6 billion and an increase in net income of $2.0 billion, or $3.02 per basic share and $2.98 per diluted share, for the year ended December 31, 2021.\",\"passage\":9},{\"measure\":\"basic earnings per share\",\"direction\":\"increase\",\"amount_text\":\"$3.02\",\"amount\":3.02,\"kind\":\"actual\",\"period\":\"year ended December 31, 2021\",\"quote\":\"Based on the carrying value of servers and certain network equipment as of December 31, 2020 and those acquired during the year ended December 31, 2021, the effect of this change in estimate was a reduction in depreciation expense of $2.6 billion and an increase in net income of $2.0 billion, or $3.02 per basic share and $2.98 per diluted share, for the year ended December 31, 2021.\",\"passage\":9},{\"measure\":\"diluted earnings per share\",\"direction\":\"increase\",\"amount_text\":\"$2.98\",\"amount\":2.98,\"kind\":\"actual\",\"period\":\"year ended December 31, 2021\",\"quote\":\"Based on the carrying value of servers and certain network equipment as of December 31, 2020 and those acquired during the year ended December 31, 2021, the effect of this change in estimate was a reduction in depreciation expense of $2.6 billion and an increase in net income of $2.0 billion, or $3.02 per basic share and $2.98 per diluted share, for the year ended December 31, 2021.\",\"passage\":9}]}]}",
+ "passages": [
+  {
+   "id": 1,
+   "section": "ITEM 7.MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "•Revenues were $257.6 billion, an increase of 41%. The increase in revenues was primarily driven by Google Services and Google Cloud. The adverse effect of COVID-19 on 2020 advertising revenues also contributed to the year-over-year growth.\n•Cost of revenues was $110.9 billion, an increase of 31%, primarily driven by increases in TAC and content acquisition costs. An overall increase in data centers and other operations costs was partially offset by a reduction in depreciation expense due to the change in the estimated useful life of our servers and certain network equipment.\n•Operating expenses were $68.0 billion, an increase of 20%, primarily driven by headcount growth, increases in advertising and promotional expenses and charges related to legal matters.\nOther information:",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/goog-20211231.htm"
+  },
+  {
+   "id": 2,
+   "section": "ITEM 7.MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "•Capital expenditures, which primarily reflected investments in technical infrastructure, were $24.6 billion.\n•In January 2021, we updated the useful lives of certain of our servers and network equipment, resulting in a reduction in depreciation expense of $2.6 billion recorded primarily in cost of revenues and R&D. See Note 1 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K for further information.\n•Our acquisition of Fitbit closed in early January 2021, and the related revenues are included in Google other. See Note 8 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K for further information.\n•On February 1, 2022, the Company announced that the Board of Directors had approved and declared a 20-for-one stock split in the form of a one-time special stock dividend on each share of the Company’s Class A, Class B, and Class C stock. See Note 11 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K for additional information.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/goog-20211231.htm"
+  },
+  {
+   "id": 3,
+   "section": "ITEM 7.MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "The increase in other cost of revenues from 2020 to 2021 was driven by increases in content acquisition costs primarily for YouTube, data center and other operations costs, and hardware costs. The increase in data center and Table of Contents | Alphabet Inc.\nother operations costs was partially offset by a reduction in depreciation expense due to the change in the estimated useful life of our servers and certain network equipment beginning in the first quarter of 2021.\nResearch and Development\nThe following table presents R&D expenses (in millions, except percentages):",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/goog-20211231.htm"
+  },
+  {
+   "id": 4,
+   "section": "ITEM 7.MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "Research and development expenses as a percentage of revenues | 15.1 | % | | 12.3 | %\nR&D expenses increased $4.0 billion from 2020 to 2021. The increase was primarily due to an increase in compensation expenses of $3.5 billion, largely resulting from an 11% increase in headcount, and an increase in professional service fees of $516 million. This increase was partially offset by a reduction in depreciation expense of $450 million including the effect of our change in the estimated useful life of our servers and certain network equipment.\nSales and Marketing\nThe following table presents sales and marketing expenses (in millions, except percentages):",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/goog-20211231.htm"
+  },
+  {
+   "id": 5,
+   "section": "ITEM 7.MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "Google Services\nGoogle services operating income increased $37.2 billion from 2020 to 2021. The increase was due to growth in revenues partially offset by increases in TAC, content acquisition costs, compensation expenses, advertising and promotional expenses, and charges related to certain legal matters. The increase in expenses was partially offset by a reduction in costs driven by the change in the estimated useful life of our servers and certain network equipment. The effect of COVID-19 on 2020 results affected the year-over-year increase in operating income.\nGoogle Cloud\nGoogle Cloud operating loss decreased $2.5 billion from 2020 to 2021. The decrease in operating loss was primarily driven by growth in revenues, partially offset by an increase in expenses, primarily driven by compensation expenses. The increase in expenses was partially offset by a reduction in costs driven by the change in the estimated useful life of our servers and certain network equipment.\nOther Bets\nOther Bets operating loss increased $805 million from 2020 to 2021. The increase in operating loss was primarily driven by increases in compensation expenses, including an increase in valuation-based compensation charges during the second quarter of 2021.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/goog-20211231.htm"
+  },
+  {
+   "id": 6,
+   "section": "ITEM 7.MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "Property and Equipment\nWe assess the reasonableness of the useful lives of our property and equipment periodically as well as when other changes occur, such as when there are changes to ongoing business operations, changes in the planned use and utilization of assets, or technological advancements, that could indicate a change in the period over which we expect to benefit from the assets.\nIncome Taxes\nWe are subject to income taxes in the U.S. and foreign jurisdictions. Significant judgment is required in evaluating our uncertain tax positions and determining our provision for income taxes.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/goog-20211231.htm"
+  },
+  {
+   "id": 7,
+   "section": "ITEM 7.MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "We evaluate, on a regular basis, developments in our legal matters that could affect the amount of liability that has been previously accrued, and the matters and related reasonably possible losses disclosed, and make adjustments and changes to our disclosures as appropriate. Significant judgment is required to determine both the likelihood and the estimated amount of a loss related to such matters. Until the final resolution of such matters, there may be an exposure to loss in excess of the amount recorded, and such amounts could be material.\nChange in Accounting Estimate\nIn January 2021, we completed an assessment of the useful lives of our servers and certain network equipment. In doing so, we determined we should adjust the estimated useful life. This change in accounting estimate was effective beginning fiscal year 2021 and is detailed further in Note 1 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/goog-20211231.htm"
+  },
+  {
+   "id": 8,
+   "section": "ITEM 7A.QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK",
+   "text": "ITEM 7A.QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK\nWe are exposed to financial market risks, including changes in foreign currency exchange rates, interest rates, and equity investment risks.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/goog-20211231.htm"
+  },
+  {
+   "id": 9,
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "text": "Use of Estimates\nPreparation of consolidated financial statements in conformity with GAAP requires us to make estimates and assumptions that affect the amounts reported and disclosed in the financial statements and the accompanying notes. Actual results could differ materially from these estimates due to uncertainties, including the effects of COVID-19. On an ongoing basis, we evaluate our estimates, including those related to the allowance for credit losses; fair values of financial instruments, intangible assets, and goodwill; useful lives of intangible assets and property and equipment; income taxes; and contingent liabilities, among others. We base our estimates on assumptions, both historical and forward looking, that are believed to be reasonable, and the results of which form the basis for making judgments about the carrying values of assets and liabilities.\nIn January 2021, we completed an assessment of the useful lives of our servers and network equipment and adjusted the estimated useful life of our servers from three years to four years and the estimated useful life of certain network equipment from three years to five years. This change in accounting estimate was effective beginning in fiscal year 2021. Based on the carrying value of servers and certain network equipment as of December 31, 2020 and those acquired during the year ended December 31, 2021, the effect of this change in estimate was a reduction in depreciation expense of $2.6 billion and an increase in net income of $2.0 billion, or $3.02 per basic share and $2.98 per diluted share, for the year ended December 31, 2021.\nRevenue Recognition\nRevenues are recognized when control of the promised goods or services is transferred to our customers, and the collectibility of an amount that we expect in exchange for those goods or services is probable. Sales and other similar taxes are excluded from revenues.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/goog-20211231.htm"
+  },
+  {
+   "id": 10,
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "text": "Stock-based Compensation\nStock-based compensation primarily consists of Alphabet restricted stock units (RSUs). RSUs are equity classified and measured at the fair market value of the underlying stock at the grant date. We recognize RSU expense using the straight-line attribution method over the requisite service period and account for forfeitures as they occur.\nFor RSUs, shares are issued on the vesting dates net of the applicable statutory income tax withholding to be paid by us on behalf of our employees. As a result, fewer shares are issued than the number of RSUs outstanding, and the income tax withholding is recorded as a reduction to additional paid-in capital.\nAdditionally, stock-based compensation also includes other stock-based awards, such as performance stock units (PSUs) that include market conditions and awards that may be settled in cash or the stock of certain Other Bets. PSUs and certain Other Bet awards are equity classified and expense is recognized over the requisite service period. Certain Other Bet awards are liability classified and remeasured at fair value through settlement. The fair value of Other Bet awards is based on the equity valuation of the respective Other Bet.\nAdvertising and Promotional Expenses\nWe expense advertising and promotional costs in the period in which they are incurred. For the years ended December 31, 2019, 2020 and 2021, advertising and promotional expenses totaled approximately $6.8 billion, $5.4 billion, and $7.9 billion, respectively.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/goog-20211231.htm"
+  },
+  {
+   "id": 11,
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "text": "Property and Equipment\nProperty and equipment includes the following categories: land and buildings, information technology assets, construction in progress, leasehold improvements, and furniture and fixtures. Land and buildings include land, offices, data centers, and related building improvements. Information technology assets include servers and network equipment. We account for property and equipment at cost less accumulated depreciation. We compute depreciation using the straight-line method over the estimated useful lives of the assets, which we regularly evaluate. We depreciate buildings over periods of seven to 25 years. We depreciate information technology assets generally over periods of four to five years (generally, four years for servers and five years for network equipment).\nWe depreciate leasehold improvements over the shorter of the remaining lease term or the estimated useful lives of the assets. Construction in progress is the construction or development of property and equipment that have not yet been placed in service for our intended use. Depreciation for equipment, buildings, and leasehold improvements commences once they are ready for our intended use. Land is not depreciated.\nLeases\nWe determine if an arrangement is a lease at inception. Our lease agreements generally contain lease and non-lease components. Payments under our lease arrangements are primarily fixed. Non-lease components primarily include payments for maintenance and utilities. We combine fixed payments for non-lease components with lease payments and account for them together as a single lease component which increases the amount of our lease assets and liabilities.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/goog-20211231.htm"
+  },
+  {
+   "id": 12,
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "text": "We allocate goodwill to reporting units based on the expected benefit from the business combination. We evaluate our reporting units periodically, as well as when changes in our operating segments occur. For changes in reporting units, we reassign goodwill using a relative fair value allocation approach. We test our goodwill for impairment at least annually, or more frequently if events or changes in circumstances indicate that the asset may be impaired. Goodwill impairments were not material for the periods presented.\nIntangible assets with definite lives are amortized over their estimated useful lives on a straight-line basis generally over periods ranging from one to twelve years.\nTable of Contents | Alphabet Inc.\nIncome Taxes",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/goog-20211231.htm"
+  },
+  {
+   "id": 13,
+   "section": "Note 9. Goodwill and Other Intangible Assets",
+   "text": "Total intangible assets | $ | 5,964 | | | $ | 4,547 | | | $ | 1,417\nPatents and developed technology, customer relationships, and trade names and other have weighted-average remaining useful lives of 0.7 years, 3.5 years, and 4.5 years, respectively.\nFor all intangible assets acquired and purchased during the year ended December 31, 2021, patents and developed technology have a weighted-average useful life of 4.1 years, customer relationships have a weighted-average useful life of 4.3 years, and trade names and other have a weighted-average useful life of 9.9 years.\nAmortization expense relating to purchased intangible assets was $795 million, $774 million, and $875 million for the years ended December 31, 2019, 2020, and 2021, respectively.\nTable of Contents | Alphabet Inc.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/goog-20211231.htm"
+  }
+ ]
+}

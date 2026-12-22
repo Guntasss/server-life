@@ -1,0 +1,766 @@
+{
+ "summary": {
+  "tags only": {
+   "finding": [
+    14,
+    14
+   ],
+   "detail": [
+    60,
+    64
+   ],
+   "stated life": [
+    12,
+    13
+   ]
+  },
+  "all references": {
+   "finding": [
+    16,
+    16
+   ],
+   "detail": [
+    70,
+    74
+   ],
+   "stated life": [
+    12,
+    13
+   ],
+   "repeated mention": [
+    1,
+    1
+   ]
+  }
+ },
+ "items": [
+  {
+   "filing": "META_2021-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "META-2021 (new)"
+  },
+  {
+   "filing": "META_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "META-2021 timing: new, expected new"
+  },
+  {
+   "filing": "META_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2021 servers old life: (3.0, 3.0), expected (3.0, 3.0)"
+  },
+  {
+   "filing": "META_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2021 servers new life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "META_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2021 network equipment old life: (3.0, 3.0), expected (3.0, 3.0)"
+  },
+  {
+   "filing": "META_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2021 network equipment new life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "META_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2021 actual depreciation: ['decrease $620 million'], expected -620,000,000.0"
+  },
+  {
+   "filing": "META_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2021 actual net income: ['increase $516 million'], expected 516,000,000.0"
+  },
+  {
+   "filing": "META_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2021 actual diluted earnings per share: ['increase $0.18'], expected 0.18"
+  },
+  {
+   "filing": "META_2021-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [4.0], tagged [4.0]"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "META-2022-Q2 (new)"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2022-Q2 timing: new, expected new"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2022-Q2 servers old life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2022-Q2 servers new life: (4.5, 4.5), expected (4.5, 4.5)"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2022-Q2 network equipment old life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2022-Q2 network equipment new life: (4.5, 4.5), expected (4.5, 4.5)"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2022-Q2 actual depreciation: ['decrease $860 million'], expected -860,000,000.0"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2022-Q2 actual net income: ['increase $693 million'], expected 693,000,000.0"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2022-Q2 actual diluted earnings per share: ['increase $0.26'], expected 0.26"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "META-2022-Q4 (new)"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2022-Q4 timing: new, expected new"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2022-Q4 servers old life: (4.5, 4.5), expected (4.5, 4.5)"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2022-Q4 servers new life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2022-Q4 network equipment old life: (4.5, 4.5), expected (4.5, 4.5)"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2022-Q4 network equipment new life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2022-Q4 actual depreciation: ['decrease $860 million'], expected -860,000,000.0"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2022-Q4 actual net income: ['increase $693 million'], expected 693,000,000.0"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2022-Q4 actual diluted earnings per share: ['increase $0.26'], expected 0.26"
+  },
+  {
+   "filing": "META_2022-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [4.0, 5.0], tagged [4.0, 5.0]"
+  },
+  {
+   "filing": "META_2023-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "no new change"
+  },
+  {
+   "filing": "META_2023-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [4.0, 5.0], tagged [4.0, 5.0]"
+  },
+  {
+   "filing": "META_2024-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "META-2025 (announced early)"
+  },
+  {
+   "filing": "META_2024-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2025 timing: announced early, expected announced early"
+  },
+  {
+   "filing": "META_2024-12-31_10-K",
+   "kind": "detail",
+   "right": false,
+   "tags": true,
+   "what": "META-2025 servers old life: (None, None), expected (4.0, 5.0)"
+  },
+  {
+   "filing": "META_2024-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2025 servers new life: (5.5, 5.5), expected (5.5, 5.5)"
+  },
+  {
+   "filing": "META_2024-12-31_10-K",
+   "kind": "detail",
+   "right": false,
+   "tags": true,
+   "what": "META-2025 network equipment old life: (None, None), expected (4.0, 5.0)"
+  },
+  {
+   "filing": "META_2024-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2025 network equipment new life: (5.5, 5.5), expected (5.5, 5.5)"
+  },
+  {
+   "filing": "META_2024-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [4.0, 5.0], tagged [4.0, 5.0]"
+  },
+  {
+   "filing": "META_2025-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "META-2025 (new)"
+  },
+  {
+   "filing": "META_2025-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2025 timing: new, expected new"
+  },
+  {
+   "filing": "META_2025-12-31_10-K",
+   "kind": "detail",
+   "right": false,
+   "tags": true,
+   "what": "META-2025 servers old life: (None, None), expected (4.0, 5.0)"
+  },
+  {
+   "filing": "META_2025-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2025 servers new life: (5.5, 5.5), expected (5.5, 5.5)"
+  },
+  {
+   "filing": "META_2025-12-31_10-K",
+   "kind": "detail",
+   "right": false,
+   "tags": true,
+   "what": "META-2025 network equipment old life: (None, None), expected (4.0, 5.0)"
+  },
+  {
+   "filing": "META_2025-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2025 network equipment new life: (5.5, 5.5), expected (5.5, 5.5)"
+  },
+  {
+   "filing": "META_2025-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2025 actual depreciation: ['decrease $2.92 billion'], expected -2,920,000,000.0"
+  },
+  {
+   "filing": "META_2025-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2025 actual net income: ['increase $2.59 billion'], expected 2,590,000,000.0"
+  },
+  {
+   "filing": "META_2025-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "META-2025 actual diluted earnings per share: ['increase $1.00'], expected 1.0"
+  },
+  {
+   "filing": "META_2025-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [5.0, 5.5], tagged [5.0, 5.5]"
+  },
+  {
+   "filing": "GOOGL_2019-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "no new change"
+  },
+  {
+   "filing": "GOOGL_2019-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [3.0, 5.0], tagged [3.0, 5.0]"
+  },
+  {
+   "filing": "GOOGL_2020-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2021 (announced early)"
+  },
+  {
+   "filing": "GOOGL_2020-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2021 timing: announced early, expected announced early"
+  },
+  {
+   "filing": "GOOGL_2020-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2021 servers old life: (3.0, 3.0), expected (3.0, 3.0)"
+  },
+  {
+   "filing": "GOOGL_2020-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2021 servers new life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "GOOGL_2020-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2021 network equipment old life: (3.0, 3.0), expected (3.0, 3.0)"
+  },
+  {
+   "filing": "GOOGL_2020-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2021 network equipment new life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "GOOGL_2020-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [3.0, 5.0], tagged [3.0, 5.0]"
+  },
+  {
+   "filing": "GOOGL_2021-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2021 (new)"
+  },
+  {
+   "filing": "GOOGL_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2021 timing: new, expected new"
+  },
+  {
+   "filing": "GOOGL_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2021 servers old life: (3.0, 3.0), expected (3.0, 3.0)"
+  },
+  {
+   "filing": "GOOGL_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2021 servers new life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "GOOGL_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2021 network equipment old life: (3.0, 3.0), expected (3.0, 3.0)"
+  },
+  {
+   "filing": "GOOGL_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2021 network equipment new life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "GOOGL_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2021 actual depreciation: ['decrease $2.6 billion'], expected -2,600,000,000.0"
+  },
+  {
+   "filing": "GOOGL_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2021 actual net income: ['increase $2.0 billion'], expected 2,000,000,000.0"
+  },
+  {
+   "filing": "GOOGL_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2021 actual basic earnings per share: ['increase $3.02'], expected 3.02"
+  },
+  {
+   "filing": "GOOGL_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2021 actual diluted earnings per share: ['increase $2.98'], expected 2.98"
+  },
+  {
+   "filing": "GOOGL_2021-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [4.0, 5.0], tagged [4.0, 5.0]"
+  },
+  {
+   "filing": "GOOGL_2022-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2023 (announced early)"
+  },
+  {
+   "filing": "GOOGL_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2023 timing: announced early, expected announced early"
+  },
+  {
+   "filing": "GOOGL_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2023 servers old life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "GOOGL_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2023 servers new life: (6.0, 6.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "GOOGL_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2023 network equipment old life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "GOOGL_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2023 network equipment new life: (6.0, 6.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "GOOGL_2022-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [4.0, 5.0], tagged [4.0, 5.0]"
+  },
+  {
+   "filing": "GOOGL_2023-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2023 (new)"
+  },
+  {
+   "filing": "GOOGL_2023-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2023 timing: new, expected new"
+  },
+  {
+   "filing": "GOOGL_2023-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2023 servers old life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "GOOGL_2023-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2023 servers new life: (6.0, 6.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "GOOGL_2023-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2023 network equipment old life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "GOOGL_2023-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2023 network equipment new life: (6.0, 6.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "GOOGL_2023-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2023 actual depreciation: ['decrease $3.9 billion'], expected -3,900,000,000.0"
+  },
+  {
+   "filing": "GOOGL_2023-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2023 actual net income: ['increase $3.0 billion'], expected 3,000,000,000.0"
+  },
+  {
+   "filing": "GOOGL_2023-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2023 actual basic earnings per share: ['increase $0.24'], expected 0.24"
+  },
+  {
+   "filing": "GOOGL_2023-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "GOOGL-2023 actual diluted earnings per share: ['increase $0.24'], expected 0.24"
+  },
+  {
+   "filing": "GOOGL_2023-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [6.0], tagged [6.0]"
+  },
+  {
+   "filing": "GOOGL_2024-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "no new change"
+  },
+  {
+   "filing": "GOOGL_2024-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [6.0], tagged [6.0]"
+  },
+  {
+   "filing": "GOOGL_2025-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "no new change"
+  },
+  {
+   "filing": "GOOGL_2025-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [6.0], tagged [6.0]"
+  },
+  {
+   "filing": "ORCL_2023-05-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2022 (new)"
+  },
+  {
+   "filing": "ORCL_2023-05-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2022 timing: new, expected new"
+  },
+  {
+   "filing": "ORCL_2023-05-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2022 servers old life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "ORCL_2023-05-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2022 servers new life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "ORCL_2025-05-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2024 (new)"
+  },
+  {
+   "filing": "ORCL_2025-05-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2024 timing: new, expected new"
+  },
+  {
+   "filing": "ORCL_2025-05-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2024 servers old life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "ORCL_2025-05-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2024 servers new life: (6.0, 6.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "ORCL_2025-05-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2024 network equipment old life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "ORCL_2025-05-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2024 network equipment new life: (6.0, 6.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "ORCL_2025-05-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2024 actual net income: ['increase $573 million'], expected 573,000,000.0"
+  },
+  {
+   "filing": "ORCL_2025-05-31_10-K",
+   "kind": "repeated mention",
+   "right": true,
+   "tags": false,
+   "what": "ORCL-2022 mentioned again"
+  },
+  {
+   "filing": "ORCL_2026-11-30_10-Q",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "no new change"
+  },
+  {
+   "filing": "ORCL_2026-11-30_10-Q",
+   "kind": "stated life",
+   "right": false,
+   "tags": true,
+   "what": "lives now in use: [1.0, 6.0], tagged [6.0]"
+  }
+ ]
+}

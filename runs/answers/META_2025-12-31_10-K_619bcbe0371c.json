@@ -1,0 +1,142 @@
+{
+ "filing": "META_2025-12-31_10-K",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "time": "2026-12-22T19:25:33+00:00",
+ "usd": 0.054792,
+ "usage": {
+  "input_tokens": 9378,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 864
+ },
+ "stop_reason": "end_turn",
+ "problems": [],
+ "answer": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 5.0,
+    "max_years": 5.5,
+    "quote": "Servers and network assets | | Five to 5.5 years",
+    "passage": 5
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 5.0,
+    "max_years": 5.5,
+    "quote": "Servers and network assets | | Five to 5.5 years",
+    "passage": 5
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2025-01-01",
+    "timing": "new",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": null,
+      "old_max_years": null,
+      "new_min_years": 5.5,
+      "new_max_years": 5.5
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": null,
+      "old_max_years": null,
+      "new_min_years": 5.5,
+      "new_max_years": 5.5
+     }
+    ],
+    "only_some_of_the_assets": true,
+    "reason": null,
+    "quote": "In January 2025, we completed an assessment of the useful lives of property and equipment, which resulted in an increase in the estimated useful lives of most servers and network assets to 5.5 years, effective January 1, 2025.",
+    "passage": 3,
+    "effects": [
+     {
+      "measure": "depreciation",
+      "direction": "decrease",
+      "amount_text": "$2.92 billion",
+      "amount": 2920000000.0,
+      "kind": "actual",
+      "period": "year ended December 31, 2025",
+      "quote": "Based on the servers and network assets placed in service as of December 31, 2024, the financial impact of this change in estimate included a reduction in depreciation expense of $2.92 billion and an increase in net income of $2.59 billion, or $1.00 per diluted share, for the year ended December 31, 2025.",
+      "passage": 3
+     },
+     {
+      "measure": "net income",
+      "direction": "increase",
+      "amount_text": "$2.59 billion",
+      "amount": 2590000000.0,
+      "kind": "actual",
+      "period": "year ended December 31, 2025",
+      "quote": "Based on the servers and network assets placed in service as of December 31, 2024, the financial impact of this change in estimate included a reduction in depreciation expense of $2.92 billion and an increase in net income of $2.59 billion, or $1.00 per diluted share, for the year ended December 31, 2025.",
+      "passage": 3
+     },
+     {
+      "measure": "diluted earnings per share",
+      "direction": "increase",
+      "amount_text": "$1.00",
+      "amount": 1.0,
+      "kind": "actual",
+      "period": "year ended December 31, 2025",
+      "quote": "Based on the servers and network assets placed in service as of December 31, 2024, the financial impact of this change in estimate included a reduction in depreciation expense of $2.92 billion and an increase in net income of $2.59 billion, or $1.00 per diluted share, for the year ended December 31, 2025.",
+      "passage": 3
+     }
+    ]
+   }
+  ]
+ },
+ "raw": "{\"stated_lives\":[{\"asset\":\"servers\",\"min_years\":5,\"max_years\":5.5,\"quote\":\"Servers and network assets | | Five to 5.5 years\",\"passage\":5},{\"asset\":\"network equipment\",\"min_years\":5,\"max_years\":5.5,\"quote\":\"Servers and network assets | | Five to 5.5 years\",\"passage\":5}],\"changes\":[{\"effective_date\":\"2025-01-01\",\"timing\":\"new\",\"assets\":[{\"asset\":\"servers\",\"old_min_years\":null,\"old_max_years\":null,\"new_min_years\":5.5,\"new_max_years\":5.5},{\"asset\":\"network equipment\",\"old_min_years\":null,\"old_max_years\":null,\"new_min_years\":5.5,\"new_max_years\":5.5}],\"only_some_of_the_assets\":true,\"reason\":null,\"quote\":\"In January 2025, we completed an assessment of the useful lives of property and equipment, which resulted in an increase in the estimated useful lives of most servers and network assets to 5.5 years, effective January 1, 2025.\",\"passage\":3,\"effects\":[{\"measure\":\"depreciation\",\"direction\":\"decrease\",\"amount_text\":\"$2.92 billion\",\"amount\":2920000000,\"kind\":\"actual\",\"period\":\"year ended December 31, 2025\",\"quote\":\"Based on the servers and network assets placed in service as of December 31, 2024, the financial impact of this change in estimate included a reduction in depreciation expense of $2.92 billion and an increase in net income of $2.59 billion, or $1.00 per diluted share, for the year ended December 31, 2025.\",\"passage\":3},{\"measure\":\"net income\",\"direction\":\"increase\",\"amount_text\":\"$2.59 billion\",\"amount\":2590000000,\"kind\":\"actual\",\"period\":\"year ended December 31, 2025\",\"quote\":\"Based on the servers and network assets placed in service as of December 31, 2024, the financial impact of this change in estimate included a reduction in depreciation expense of $2.92 billion and an increase in net income of $2.59 billion, or $1.00 per diluted share, for the year ended December 31, 2025.\",\"passage\":3},{\"measure\":\"diluted earnings per share\",\"direction\":\"increase\",\"amount_text\":\"$1.00\",\"amount\":1.00,\"kind\":\"actual\",\"period\":\"year ended December 31, 2025\",\"quote\":\"Based on the servers and network assets placed in service as of December 31, 2024, the financial impact of this change in estimate included a reduction in depreciation expense of $2.92 billion and an increase in net income of $2.59 billion, or $1.00 per diluted share, for the year ended December 31, 2025.\",\"passage\":3}]}]}",
+ "passages": [
+  {
+   "id": 1,
+   "section": "Item 7.Management's Discussion and Analysis of Financial Condition and Results of Operations",
+   "text": "In addition, under the measurement alternative, determining whether another non-marketable equity investment of the same issuer is similar to the non-marketable equity investment we hold may require judgment in (a) assessment of differences in rights and obligations associated with the instruments such as voting rights, distribution rights and preferences, and conversion features, and (b) adjustments to the observable price for differences such as, but not limited to, rights and obligations, control premium, liquidity, or principal or most advantageous markets. The identification of observable transactions will depend on the timely reporting of these transactions from our investee companies, which may occur in a period subsequent to when the transactions take place. Therefore, our fair value adjustment for these observable transactions may occur in a period subsequent to when the transaction actually occurred. For additional information, see Note 5 — Non-Marketable Equity Investments of the accompanying notes to the consolidated financial statements included in Part II, Item 8, \"Financial Statements and Supplementary Data\" of this Annual Report on Form 10-K.\nChange in Accounting Estimate\nIn January 2025, we completed an assessment of the useful lives of property and equipment, which resulted in an increase in the estimated useful lives of most servers and network assets to 5.5 years, effective January 1, 2025. For additional information regarding the change in useful lives of our servers and network assets, see Note 1 — Summary of Significant Accounting Policies in the accompanying notes to the consolidated financial statements included in Part II, Item 8, \"Financial Statements and Supplementary Data\" of this Annual Report on Form 10-K.\nComponents of Results of Operations\nRevenue",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
+  },
+  {
+   "id": 2,
+   "section": "Item 7.Management's Discussion and Analysis of Financial Condition and Results of Operations",
+   "text": "Percentage of revenue | 18 | % | | 18 | % | | 19 | %\nCost of revenue in 2025 increased $6.01 billion, or 20%, compared to 2024. The increase was mainly due to higher operational expenses related to our data centers and technical infrastructure, which included decreases in the depreciation growth rate due to an extension in the useful lives of servers and network assets, effective January 1, 2025. To a lesser extent, higher costs associated with partner arrangements also contributed to the increase.\nSee Note 1 — Summary of Significant Accounting Policies in the notes to the consolidated financial statements included in Part II, Item 8, \"Financial Statements and Supplementary Data\" of this Annual Report on Form 10-K for additional information regarding changes in the estimated useful life of our servers and network assets.\nResearch and development\nYear Ended December 31,",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
+  },
+  {
+   "id": 3,
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "text": "Use of Estimates\nPreparation of consolidated financial statements in conformity with GAAP requires the use of estimates and judgments that affect the reported amounts in the consolidated financial statements and accompanying notes. These estimates form the basis for judgments we make about the carrying values of our assets and liabilities, which are not readily apparent from other sources. We base our estimates and judgments on historical information and on various other assumptions that we believe are reasonable under the circumstances. GAAP requires us to make estimates and judgments in several areas, including, but not limited to, those related to loss contingencies, income taxes, valuation of non-marketable equity investments, valuation of long-lived assets and their associated estimated useful lives, revenue recognition, valuation of goodwill, credit losses of available-for-sale debt securities, accounts receivable, and fair value of financial instruments and leases. These estimates are based on management's knowledge about current events, interpretation of regulations, and expectations about actions we may undertake in the future. Actual results could differ materially from those estimates.\nIn January 2025, we completed an assessment of the useful lives of property and equipment, which resulted in an increase in the estimated useful lives of most servers and network assets to 5.5 years, effective January 1, 2025. Based on the servers and network assets placed in service as of December 31, 2024, the financial impact of this change in estimate included a reduction in depreciation expense of $2.92 billion and an increase in net income of $2.59 billion, or $1.00 per diluted share, for the year ended December 31, 2025.\nRevenue Recognition\nWe recognize revenue under Accounting Standards Codification (ASC) 606 Revenue from Contracts with Customers. Revenue is recognized when control of the promised goods or services is transferred to our customers, in an amount that reflects the consideration we expect to be entitled to in exchange for those goods or services.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
+  },
+  {
+   "id": 4,
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "text": "Share-based Compensation\nShare-based compensation expense consists of our restricted stock units (RSUs) expense. RSUs granted to employees are measured based on the grant-date fair value. In general, our RSUs vest over a service period of four years. Share-based compensation expense is generally recognized on the straight-line basis over the requisite service period and forfeitures are accounted for as they occur.\nIncome Taxes\nWe are subject to income taxes in the United States and numerous foreign jurisdictions. Significant judgment is required in determining our provision for income taxes and income tax assets and liabilities, including evaluating uncertainties in the application of accounting principles and complex tax laws.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
+  },
+  {
+   "id": 5,
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "text": "Property and Equipment\nProperty and equipment, including finance leases, are depreciated and stated at cost less accumulated depreciation. Depreciation is computed using the straight-line method over the estimated useful lives of the assets or the remaining lease term, whichever is shorter.\nThe estimated useful lives of property and equipment and amortization periods of finance lease right-of-use (ROU) assets as of December 31, 2025 are described below:\nProperty and Equipment | | Useful Life/ Amortization period\nServers and network assets | | Five to 5.5 years\nBuildings | | 25 to 30 years\nEquipment and other | | One to 25 years\nFinance lease right-of-use assets | | Five to 20 years\nLeasehold improvements | | Lesser of estimated useful life or remaining lease term\nWe evaluate at least annually the recoverability of property and equipment for possible impairment whenever events or circumstances indicate that the carrying amount of such assets may not be recoverable. If such review indicates that the carrying amount of property and equipment assets is not recoverable, and the asset's fair value is less than the carrying amount, an impairment loss is recognized in income from operations.\nThe useful lives of our property and equipment are management's estimates when the assets are initially recognized and are routinely reviewed for the remaining estimated useful lives. Our estimate of useful lives represents the best estimate of the useful lives based on current facts and circumstances, but may differ from the actual useful lives due to changes to our business operations, changes in the planned use of assets, and technological advancements. When we change the estimated useful life assumption for any asset, the remaining carrying amount of the asset is accounted for prospectively and depreciated or amortized over the revised estimated useful life.\nServers and network assets include equipment mostly in our data centers, which are used to support our core business and AI efforts. Land and assets held within construction in progress (CIP) are not depreciated. CIP assets are related to the construction or development of property and equipment that have not yet been placed in service for their intended use. We also capitalize interest on our debt related to certain eligible CIP assets and depreciate the capitalized interest over the useful life of the related assets.\nThe cost of maintenance and repairs is expensed as incurred. When assets are retired or otherwise disposed of, the cost and related accumulated depreciation are removed from their respective accounts, and gain or loss on such sale or disposal is reflected in income from operations.\nLease Obligations\nOur operating leases mostly comprise of certain data centers, offices, and colocations. We also have finance leases for certain network infrastructure. We determine if an arrangement is a lease at inception and most of our leases contain lease and non-lease components. Non-lease components include fixed payments for maintenance, utilities, real estate taxes, and management fees. We combine fixed lease and non-lease components and account for them as a single lease component. Our lease agreements may contain variable costs such as contingent rent escalations, common area maintenance, insurance, real estate taxes, or other costs. These amounts are affected by the Consumer Price Index, payments contingent on energy production for renewable energy purchase arrangements, and maintenance and utilities. Such variable lease costs are expensed as incurred on our consolidated statements of income. For certain colocation and equipment leases, we apply a portfolio approach to effectively account for the operating lease ROU assets and lease liabilities.\nFor leases with a lease term greater than 12 months, ROU assets and lease liabilities are recognized on our consolidated balance sheets at the commencement date based on the present value of the remaining fixed lease payments and includes only payments that are fixed and determinable at the time of commencement.\nOur lease terms may include options to extend or terminate the lease when it is reasonably certain that we will exercise such options. When determining the probability of exercising such options, we consider contract-based, asset-based, entity-based, and market-based factors. We do not assume renewals in our determination of the lease term unless the renewals are deemed to be reasonably assured. Our lease agreements generally do not contain any material restrictive covenants.\nAs most of our leases do not provide an implicit rate, we use our incremental borrowing rate based on the information available at the commencement date in determining the present value of lease payments. Our incremental borrowing rate is based on our understanding of what our credit rating would be in a similar economic environment.\nOperating leases are included in operating lease ROU assets, operating lease liabilities, current, and operating lease liabilities, non-current on our consolidated balance sheets. Finance leases are included in property and equipment, net, accrued expenses and other current liabilities, and other liabilities on our consolidated balance sheets.\nOperating lease costs are recognized on a straight-line basis over the lease terms. Finance lease assets are amortized on a straight-line basis over the shorter of the estimated useful lives of the assets or the lease terms.\nLoss Contingencies\nWe are involved in legal proceedings, claims, and regulatory, tax or government inquiries and investigations that arise in the ordinary course of business. Certain of these matters include speculative claims for substantial or indeterminate amounts of damages. Additionally, we are required to comply with various legal and regulatory obligations around the world, and we regularly become subject to new laws and regulations in the jurisdictions in which we operate. The requirements for complying with these obligations may be uncertain and subject to interpretation and enforcement by regulatory and other authorities, and any failure or perceived failure to comply with such obligations could eventually lead to asserted legal or regulatory action. With respect to these matters, asserted and unasserted, we evaluate the associated developments on a regular basis and accrue a liability when we believe that it is both probable that a loss has been incurred and the amount can be reasonably estimated. We record such losses as general and administrative expenses on our consolidated statements of income.\nIf we determine that a loss is probable or reasonably possible and the loss or range of loss can be reasonably estimated, we disclose the possible loss in the accompanying notes to the consolidated financial statements to the extent material.\nBusiness Combinations\nWe allocate the fair value of purchase consideration to the tangible assets acquired, liabilities assumed and intangible assets acquired based on their estimated fair values as of the acquisition date. The excess of the fair value of purchase consideration over the fair values of these identifiable assets and liabilities is recorded as goodwill to reporting units based on the expected benefit from the business combination. Allocation of purchase consideration to identifiable assets and liabilities affects the amortization expense, as acquired finite-lived intangible assets are amortized over the useful life, whereas any indefinite-lived intangible assets, including goodwill, are not amortized. During the measurement period, which is not to exceed one year from the acquisition date, we record adjustments to the assets acquired and liabilities assumed, with the corresponding offset to goodwill. Upon the conclusion of the measurement period, any subsequent adjustments are recorded to earnings. Acquisition-related expenses are recognized separately from business combinations and are expensed as incurred. For more information, see Note 8 —Acquisitions, Goodwill, and Intangible Assets.\nGoodwill and Intangibles Assets\nWe allocate goodwill to reporting units based on the expected benefit from business combinations. We evaluate our reporting units annually, as well as when changes in our operating segments occur. For changes in reporting units, we reassign goodwill using a relative fair value allocation approach. Goodwill is tested for impairment at the reporting unit level annually or more frequently if events or changes in circumstances would more likely than not reduce the fair value of a reporting unit below its carrying value. We have two reporting units, Family of Apps (FoA) and Reality Labs (RL), subject to goodwill impairment testing. As of December 31, 2025, no impairment of goodwill has been identified.\nWe evaluate the recoverability of finite-lived intangible assets for possible impairment whenever events or circumstances indicate that the carrying amount of such assets may not be recoverable. The evaluation of these intangible assets is performed at the lowest level for which identifiable cash flows are largely independent of the cash flows of other assets and liabilities. Recoverability of these assets is measured by a comparison of the carrying amounts to the future undiscounted cash flows the assets are expected to generate from the use and eventual disposition. If such review indicates that the carrying amount of a finite-lived intangible asset is not recoverable and the asset's fair value is less than the carrying amount, an impairment loss is recognized. The impairment losses of finite-lived intangible assets were not material during the reporting periods presented.\nOur finite-lived intangible assets are amortized on a straight-line basis over the estimated useful lives of the assets. Indefinite-lived intangible assets are not amortized. If an indefinite-lived intangible asset is subsequently determined to have a finite useful life, the asset will be tested for impairment and accounted for as a finite-lived intangible asset prospectively over its estimated remaining useful life. We routinely review the remaining estimated useful lives of finite-lived intangible assets. If we change the estimated useful life assumption for any asset, the remaining unamortized balance is amortized over the revised estimated useful life. Intangible assets are included within other assets on our consolidated balance sheet.\nForeign Currency\nGenerally, the functional currency of our international subsidiaries is the local currency. We translate the financial statements of these subsidiaries to U.S. dollars using month-end rates of exchange for assets and liabilities, and average rates of exchange for revenue, costs, and expenses. Translation gains and losses are recorded in accumulated other comprehensive income (loss) as a component of stockholders' equity. As of December 31, 2025, cumulative translation gains, net of tax was not material. As of December 31, 2024, cumulative translation losses, net of tax was $2.66 billion.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
+  },
+  {
+   "id": 6,
+   "section": "Note 6. Property and Equipment",
+   "text": "Construction in progress (CIP) includes costs mostly related to construction of data centers, network infrastructure and servers. Interest expense capitalized for the eligible CIP assets was $535 million and $384 million during the years ended December 31, 2025 and 2024, respectively.\nDepreciation expense on property and equipment was $18.00 billion, $15.29 billion, and $11.02 billion for the years ended December 31, 2025, 2024, and 2023, respectively. Within property and equipment, servers and network assets depreciation expenses were $13.36 billion, $11.34 billion, and $7.32 billion for the years ended December 31, 2025, 2024, and 2023, respectively. We extended the estimated useful lives of most servers and network assets to 5.5 years, effective January 1, 2025. See Note 1 — Summary of Significant Accounting Policies - Use of Estimates.\nDuring the years ended December 31, 2025, 2024, and 2023, total impairment losses for property and equipment were $237 million, $288 million and $738 million, respectively.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
+  },
+  {
+   "id": 7,
+   "section": "Note 7. Leases",
+   "text": "Note 7. Leases",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
+  },
+  {
+   "id": 8,
+   "section": "Note 8. Acquisitions, Goodwill, and Intangible Assets",
+   "text": "December 31, 2025 | $ | 23,028 | | | $ | 1,506 | | | $ | 24,534\nThe following table sets forth the major categories of the intangible assets and their weighted-average remaining useful lives (in millions):\nDecember 31, 2025 | | December 31, 2024\nWeighted-Average Remaining Useful Lives (in years) | | Gross Carrying Amount | | Accumulated Amortization | | Net Carrying Amount | | Gross Carrying Amount | | Accumulated Amortization | | Net Carrying Amount\nAcquired software | 2.6 | | $ | 2,601 | | | $ | (400) | | | $ | 2,201 | | | $ | 250 | | | $ | (58) | | | $ | 192\nAcquired technology | 3.0 | | 1,151 | | | (235) | | | 916 | | | 442 | | | (247) | | | 195\nAcquired patents | 6.4 | | 224 | | | (143) | | | 81 | | | 252 | | | (165) | | | 87\nOther | 3.4 | | 113 | | | (16) | | | 97 | | | 24 | | | (8) | | | 16\nTotal finite-lived assets | | | 4,089 | | | (794) | | | 3,295 | | | 968 | | | (478) | | | 490\nTotal indefinite-lived assets | N/A | | 397 | | | — | | | 397 | | | 425 | | | — | | | 425\nTotal | | | $ | 4,486 | | | $ | (794) | | | $ | 3,692 | | | $ | 1,393 | | | $ | (478) | | | $ | 915\nDuring the year ended December 31, 2025, we also purchased software licenses of $2.40 billion which are classified as acquired software within the intangible assets. Amortization expense of intangible assets for the years ended December 31, 2025, 2024, and 2023 was $615 million, $211 million, and $161 million, respectively.\nAs of December 31, 2025, expected amortization expense for finite-lived intangible assets for the next five years and thereafter is as follows (in millions):\n2026 | $ | 1,259\n2027 | 1,162\n2028 | 771\n2029 | 39\n2030 | 27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
+  }
+ ]
+}
