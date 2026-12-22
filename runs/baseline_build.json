@@ -1,0 +1,870 @@
+{
+ "AMZN_2016-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 3.0,
+    "max_years": 3.0,
+    "quote": "three years for our servers",
+    "passage": 5
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 5.0,
+    "max_years": 5.0,
+    "quote": "five years for networking",
+    "passage": 5
+   }
+  ],
+  "changes": []
+ },
+ "AMZN_2017-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 3.0,
+    "max_years": 3.0,
+    "quote": "three years for our servers",
+    "passage": 5
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 5.0,
+    "max_years": 5.0,
+    "quote": "five years for networking",
+    "passage": 5
+   }
+  ],
+  "changes": []
+ },
+ "AMZN_2018-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 3.0,
+    "max_years": 3.0,
+    "quote": "three years for our servers",
+    "passage": 4
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 5.0,
+    "max_years": 5.0,
+    "quote": "five years for networking",
+    "passage": 4
+   }
+  ],
+  "changes": []
+ },
+ "AMZN_2019-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 3.0,
+    "max_years": 3.0,
+    "quote": "three years for our servers",
+    "passage": 8
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 5.0,
+    "max_years": 5.0,
+    "quote": "five years for networking",
+    "passage": 8
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2020-01",
+    "timing": "announced early",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 3.0,
+      "old_max_years": 3.0,
+      "new_min_years": 4.0,
+      "new_max_years": 4.0
+     }
+    ],
+    "effects": [
+     {
+      "measure": "operating income",
+      "direction": "increase",
+      "amount_text": "$2.3 billion",
+      "amount": 2300000000.0,
+      "kind": "expected"
+     }
+    ],
+    "quote": "For example, in Q4 2019 we completed a useful life study for our servers and are increasing the useful life from three years to four years for servers in January 2020, which, based on servers that are included in “Property and equipment, net” as of December 31, 2019, will have an anticipated impact to our 2020 operating income of $2.3 billion.",
+    "passage": 6
+   }
+  ]
+ },
+ "AMZN_2020-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 5.0,
+    "max_years": 5.0,
+    "quote": "servers, five years",
+    "passage": 6
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 5.0,
+    "max_years": 5.0,
+    "quote": "five years for networking",
+    "passage": 6
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2020-01-01",
+    "timing": "new",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 3.0,
+      "old_max_years": 3.0,
+      "new_min_years": 4.0,
+      "new_max_years": 4.0
+     }
+    ],
+    "effects": [
+     {
+      "measure": "depreciation",
+      "direction": "decrease",
+      "amount_text": "$2.7 billion",
+      "amount": 2700000000.0,
+      "kind": "actual"
+     },
+     {
+      "measure": "net income",
+      "direction": "increase",
+      "amount_text": "$2.0 billion",
+      "amount": 2000000000.0,
+      "kind": "actual"
+     },
+     {
+      "measure": "basic earnings per share",
+      "direction": "increase",
+      "amount_text": "$4.06",
+      "amount": 4.06,
+      "kind": "actual"
+     },
+     {
+      "measure": "diluted earnings per share",
+      "direction": "increase",
+      "amount_text": "$3.98",
+      "amount": 3.98,
+      "kind": "actual"
+     }
+    ],
+    "quote": "We review the useful lives of equipment on an ongoing basis, and effective January 1, 2020 we changed our estimate of the useful life for our servers from three years to four years.",
+    "passage": 4
+   }
+  ]
+ },
+ "AMZN_2021-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 5.0,
+    "max_years": 5.0,
+    "quote": "servers, five years",
+    "passage": 7
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 5.0,
+    "max_years": 5.0,
+    "quote": "five years for networking",
+    "passage": 7
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2022-01",
+    "timing": "announced early",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 5.0,
+      "new_max_years": 5.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 5.0,
+      "new_max_years": 5.0
+     }
+    ],
+    "effects": [
+     {
+      "measure": "operating income",
+      "direction": "increase",
+      "amount_text": "$3.1 billion",
+      "amount": 3100000000.0,
+      "kind": "expected"
+     }
+    ],
+    "quote": "For example, in Q4 2021 we completed a useful life study for our servers and networking equipment and are increasing the useful lives from four years to five years for servers and from five years to six years for networking equipment in January 2022, which, based on servers and networking equipment that are included in “Property and equipment, net” as of December 31, 2021, will have an anticipated impact to our 2022 operating income of $3.1 billion.",
+    "passage": 5
+   },
+   {
+    "effective_date": "2020-01",
+    "timing": "repeated",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 3.0,
+      "old_max_years": 3.0,
+      "new_min_years": 4.0,
+      "new_max_years": 4.0
+     }
+    ],
+    "effects": [],
+    "quote": "We had previously increased the useful life of our servers from three years to four years in January 2020.",
+    "passage": 5
+   }
+  ]
+ },
+ "AMZN_2022-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 5.0,
+    "max_years": 5.0,
+    "quote": "servers, five years",
+    "passage": 6
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 10.0,
+    "max_years": 10.0,
+    "quote": "networking equipment, ten years",
+    "passage": 6
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2022-01-01",
+    "timing": "new",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 5.0,
+      "new_max_years": 5.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 5.0,
+      "new_max_years": 5.0
+     }
+    ],
+    "effects": [
+     {
+      "measure": "depreciation",
+      "direction": "decrease",
+      "amount_text": "$3.6 billion",
+      "amount": 3600000000.0,
+      "kind": "actual"
+     },
+     {
+      "measure": "net income",
+      "direction": "increase",
+      "amount_text": "$2.8 billion",
+      "amount": 2800000000.0,
+      "kind": "actual"
+     },
+     {
+      "measure": "basic earnings per share",
+      "direction": "increase",
+      "amount_text": "$0.28",
+      "amount": 0.28,
+      "kind": "actual"
+     },
+     {
+      "measure": "diluted earnings per share",
+      "direction": "increase",
+      "amount_text": "$0.28",
+      "amount": 0.28,
+      "kind": "actual"
+     }
+    ],
+    "quote": "We review the useful lives of equipment on an ongoing basis, and effective January 1, 2022 we changed our estimate of the useful lives for our servers from four years to five years and for our networking equipment from five years to six years.",
+    "passage": 4
+   }
+  ]
+ },
+ "AMZN_2023-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 5.0,
+    "max_years": 5.0,
+    "quote": "servers, five years",
+    "passage": 6
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 10.0,
+    "max_years": 10.0,
+    "quote": "networking equipment, ten years",
+    "passage": 6
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2024-01",
+    "timing": "announced early",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 5.0,
+      "old_max_years": 5.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     }
+    ],
+    "effects": [
+     {
+      "measure": "operating income",
+      "direction": "increase",
+      "amount_text": "$3.1 billion",
+      "amount": 3100000000.0,
+      "kind": "expected"
+     }
+    ],
+    "quote": "For example, in Q4 2023 we completed a useful life study for our servers and are increasing the useful life from five years to six years in January 2024, which, based on servers that are included in “Property and equipment, net” as of December 31, 2023, will have an anticipated impact to our 2024 operating income of $3.1 billion.",
+    "passage": 4
+   },
+   {
+    "effective_date": "2022-01",
+    "timing": "repeated",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 5.0,
+      "new_max_years": 5.0
+     }
+    ],
+    "effects": [],
+    "quote": "We had previously increased the useful life of our servers from four years to five years in January 2022.",
+    "passage": 4
+   }
+  ]
+ },
+ "AMZN_2024-12-31_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "servers, six years",
+    "passage": 6
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "six years for our networking",
+    "passage": 6
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2025-01-01",
+    "timing": "announced early",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 6.0,
+      "old_max_years": 6.0,
+      "new_min_years": 5.0,
+      "new_max_years": 5.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 6.0,
+      "old_max_years": 6.0,
+      "new_min_years": 5.0,
+      "new_max_years": 5.0
+     }
+    ],
+    "effects": [
+     {
+      "measure": "operating income",
+      "direction": "decrease",
+      "amount_text": "$0.7 billion",
+      "amount": 700000000.0,
+      "kind": "expected"
+     }
+    ],
+    "quote": "We completed our most recent servers and networking equipment useful life study in Q4 2024, and are changing the useful lives of a subset of our servers and networking equipment, effective January 1, 2025, from six years to five years.",
+    "passage": 4
+   },
+   {
+    "effective_date": "2024-01-01",
+    "timing": "new",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 5.0,
+      "old_max_years": 5.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     }
+    ],
+    "effects": [
+     {
+      "measure": "depreciation",
+      "direction": "decrease",
+      "amount_text": "$3.2 billion",
+      "amount": 3200000000.0,
+      "kind": "actual"
+     },
+     {
+      "measure": "net income",
+      "direction": "increase",
+      "amount_text": "$2.5 billion",
+      "amount": 2500000000.0,
+      "kind": "actual"
+     },
+     {
+      "measure": "basic earnings per share",
+      "direction": "increase",
+      "amount_text": "$0.23",
+      "amount": 0.23,
+      "kind": "actual"
+     },
+     {
+      "measure": "diluted earnings per share",
+      "direction": "increase",
+      "amount_text": "$0.23",
+      "amount": 0.23,
+      "kind": "actual"
+     }
+    ],
+    "quote": "We had previously increased the useful life of our servers from five years to six years effective January 1, 2024.",
+    "passage": 4
+   }
+  ]
+ },
+ "AMZN_2025-12-31_10-K": {
+  "stated_lives": [],
+  "changes": [
+   {
+    "effective_date": "2025-01-01",
+    "timing": "new",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 6.0,
+      "old_max_years": 6.0,
+      "new_min_years": 5.0,
+      "new_max_years": 5.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 6.0,
+      "old_max_years": 6.0,
+      "new_min_years": 5.0,
+      "new_max_years": 5.0
+     }
+    ],
+    "effects": [
+     {
+      "measure": "depreciation",
+      "direction": "increase",
+      "amount_text": "$1.4 billion",
+      "amount": 1400000000.0,
+      "kind": "actual"
+     },
+     {
+      "measure": "net income",
+      "direction": "decrease",
+      "amount_text": "$1.0 billion",
+      "amount": 1000000000.0,
+      "kind": "actual"
+     },
+     {
+      "measure": "basic earnings per share",
+      "direction": "increase",
+      "amount_text": "$0.10",
+      "amount": 0.1,
+      "kind": "actual"
+     },
+     {
+      "measure": "diluted earnings per share",
+      "direction": "increase",
+      "amount_text": "$0.10",
+      "amount": 0.1,
+      "kind": "actual"
+     }
+    ],
+    "quote": "Effective January 1, 2025 we changed our estimate of the useful lives of a subset of our servers and networking equipment from six years to five years.",
+    "passage": 2
+   },
+   {
+    "effective_date": "2024-01-01",
+    "timing": "repeated",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 5.0,
+      "old_max_years": 5.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 5.0,
+      "old_max_years": 5.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     }
+    ],
+    "effects": [],
+    "quote": "(1)Effective January 1, 2024, we changed our estimate of the useful lives for our servers from five to six years, and effective January 1, 2025, we changed our estimate of the useful lives of a subset of our servers and networking equipment from six to five years.",
+    "passage": 4
+   }
+  ]
+ },
+ "AMZN_2026-09-30_10-Q": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "MSFT_2016-06-30_10-K": {
+  "stated_lives": [
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 2.0,
+    "max_years": 3.0,
+    "quote": "computer equipment, two to three years",
+    "passage": 4
+   }
+  ],
+  "changes": []
+ },
+ "MSFT_2017-06-30_10-K": {
+  "stated_lives": [
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 2.0,
+    "max_years": 3.0,
+    "quote": "computer equipment, two to three years",
+    "passage": 3
+   }
+  ],
+  "changes": []
+ },
+ "MSFT_2018-06-30_10-K": {
+  "stated_lives": [
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 2.0,
+    "max_years": 3.0,
+    "quote": "computer equipment, two to three years",
+    "passage": 3
+   }
+  ],
+  "changes": []
+ },
+ "MSFT_2019-06-30_10-K": {
+  "stated_lives": [
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 2.0,
+    "max_years": 3.0,
+    "quote": "computer equipment, two to three years",
+    "passage": 3
+   }
+  ],
+  "changes": []
+ },
+ "MSFT_2020-06-30_10-K": {
+  "stated_lives": [
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 2.0,
+    "max_years": 3.0,
+    "quote": "computer equipment, two to three years",
+    "passage": 4
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2020-07-01",
+    "timing": "announced early",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 3.0,
+      "old_max_years": 3.0,
+      "new_min_years": 4.0,
+      "new_max_years": 4.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 3.0,
+      "old_max_years": 3.0,
+      "new_min_years": 4.0,
+      "new_max_years": 4.0
+     }
+    ],
+    "effects": [
+     {
+      "measure": "operating income",
+      "direction": "increase",
+      "amount_text": "$2.7 billion",
+      "amount": 2700000000.0,
+      "kind": "expected"
+     }
+    ],
+    "quote": "In July 2020, we completed an assessment of the useful lives of our server and network equipment and determined we should increase the estimated useful life of server equipment from three years to four years and increase the estimated useful life of network equipment from two years to four years.",
+    "passage": 2
+   }
+  ]
+ },
+ "MSFT_2021-06-30_10-K": {
+  "stated_lives": [
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 2.0,
+    "max_years": 4.0,
+    "quote": "computer equipment, two to four years",
+    "passage": 7
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2020-07-01",
+    "timing": "new",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 3.0,
+      "old_max_years": 3.0,
+      "new_min_years": 4.0,
+      "new_max_years": 4.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 3.0,
+      "old_max_years": 3.0,
+      "new_min_years": 4.0,
+      "new_max_years": 4.0
+     }
+    ],
+    "effects": [
+     {
+      "measure": "operating income",
+      "direction": "increase",
+      "amount_text": "$2.7 billion",
+      "amount": 2700000000.0,
+      "kind": "actual"
+     },
+     {
+      "measure": "net income",
+      "direction": "increase",
+      "amount_text": "$2.3 billion",
+      "amount": 2300000000.0,
+      "kind": "actual"
+     },
+     {
+      "measure": "basic earnings per share",
+      "direction": "increase",
+      "amount_text": "$0.30",
+      "amount": 0.3,
+      "kind": "actual"
+     }
+    ],
+    "quote": "In July 2020, we completed an assessment of the useful lives of our server and network equipment and determined we should increase the estimated useful life of server equipment from three years to four years and increase the estimated useful life of network equipment from two years to four years.",
+    "passage": 1
+   }
+  ]
+ },
+ "MSFT_2022-06-30_10-K": {
+  "stated_lives": [
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 2.0,
+    "max_years": 4.0,
+    "quote": "computer equipment, two to four years",
+    "passage": 6
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2022-07-01",
+    "timing": "announced early",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     }
+    ],
+    "effects": [
+     {
+      "measure": "operating income",
+      "direction": "increase",
+      "amount_text": "$3.7 billion",
+      "amount": 3700000000.0,
+      "kind": "expected"
+     }
+    ],
+    "quote": "Due to investments in software that increased efficiencies in how we operate our server and network equipment, as well as advances in technology, we determined we should increase the estimated useful lives of both server and network equipment from four years to six years.",
+    "passage": 4
+   }
+  ]
+ },
+ "MSFT_2023-06-30_10-K": {
+  "stated_lives": [
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 2.0,
+    "max_years": 6.0,
+    "quote": "computer equipment, two to six years",
+    "passage": 7
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2022-07-01",
+    "timing": "new",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     }
+    ],
+    "effects": [
+     {
+      "measure": "operating income",
+      "direction": "increase",
+      "amount_text": "$3.7 billion",
+      "amount": 3700000000.0,
+      "kind": "actual"
+     },
+     {
+      "measure": "net income",
+      "direction": "increase",
+      "amount_text": "$3.0 billion",
+      "amount": 3000000000.0,
+      "kind": "actual"
+     },
+     {
+      "measure": "basic earnings per share",
+      "direction": "increase",
+      "amount_text": "$0.40",
+      "amount": 0.4,
+      "kind": "actual"
+     }
+    ],
+    "quote": "Due to investments in software that increased efficiencies in how we operate our server and network equipment, as well as advances in technology, we determined we should increase the estimated useful lives of both server and network equipment from four years to six years.",
+    "passage": 1
+   }
+  ]
+ },
+ "MSFT_2024-06-30_10-K": {
+  "stated_lives": [
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 2.0,
+    "max_years": 6.0,
+    "quote": "computer equipment, two to six years",
+    "passage": 8
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2022-07-01",
+    "timing": "repeated",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     }
+    ],
+    "effects": [],
+    "quote": "Due to investments in software that increased efficiencies in how we operate our server and network equipment, as well as advances in technology, we determined we should increase the estimated useful lives of both server and network equipment from four years to six years.",
+    "passage": 1
+   }
+  ]
+ },
+ "MSFT_2025-06-30_10-K": {
+  "stated_lives": [
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 2.0,
+    "max_years": 6.0,
+    "quote": "computer equipment, two to six years",
+    "passage": 3
+   }
+  ],
+  "changes": []
+ },
+ "MSFT_2026-06-30_10-K": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 2.0,
+    "max_years": 6.0,
+    "quote": "servers and network equipment, two to six years",
+    "passage": 2
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 2.0,
+    "max_years": 6.0,
+    "quote": "network equipment, two to six years",
+    "passage": 2
+   }
+  ],
+  "changes": []
+ },
+ "MSFT_2026-09-30_10-Q": {
+  "stated_lives": [],
+  "changes": []
+ }
+}

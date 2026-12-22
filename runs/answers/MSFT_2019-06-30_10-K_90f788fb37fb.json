@@ -1,0 +1,66 @@
+{
+ "filing": "MSFT_2019-06-30_10-K",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "time": "2026-12-22T18:36:00+00:00",
+ "usd": 0.023944,
+ "usage": {
+  "input_tokens": 5191,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 159
+ },
+ "stop_reason": "end_turn",
+ "problems": [],
+ "answer": {
+  "stated_lives": [
+   {
+    "asset": "computer equipment, servers not named",
+    "min_years": 2.0,
+    "max_years": 3.0,
+    "quote": "The estimated useful lives of our property and equipment are generally as follows: computer software developed or acquired for internal use, three to seven years; computer equipment, two to three years; buildings and improvements, five to 15 years; leasehold improvements, three to 20 years; and furniture and equipment, one to 10 years.",
+    "passage": 3
+   }
+  ],
+  "changes": []
+ },
+ "raw": "{\"stated_lives\":[{\"asset\":\"computer equipment, servers not named\",\"min_years\":2,\"max_years\":3,\"quote\":\"The estimated useful lives of our property and equipment are generally as follows: computer software developed or acquired for internal use, three to seven years; computer equipment, two to three years; buildings and improvements, five to 15 years; leasehold improvements, three to 20 years; and furniture and equipment, one to 10 years.\",\"passage\":3}],\"changes\":[]}",
+ "passages": [
+  {
+   "id": 1,
+   "section": "ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "We allocate goodwill to reporting units based on the reporting unit expected to benefit from the business combination. We evaluate our reporting units on an annual basis and, if necessary, reassign goodwill using a relative fair value allocation approach. Goodwill is tested for impairment at the reporting unit level (operating segment or one level below an operating segment) on an annual basis (May 1 for us) and between annual tests if an event occurs or circumstances change that would more likely than not reduce the fair value of a reporting unit below its carrying value. These events or circumstances could include a significant change in the business climate, legal factors, operating performance indicators, competition, or sale or disposition of a significant portion of a reporting unit.\nApplication of the goodwill impairment test requires judgment, including the identification of reporting units, assignment of assets and liabilities to reporting units, assignment of goodwill to reporting units, and determination of the fair value of each reporting unit. The fair value of each reporting unit is estimated primarily through the use of a discounted cash flow methodology. This analysis requires significant judgments, including estimation of future cash flows, which is dependent on internal forecasts, estimation of the long-term rate of growth for our business, estimation of the useful life over which cash flows will occur, and determination of our weighted average cost of capital.\nThe estimates used to calculate the fair value of a reporting unit change from year to year based on operating results, market conditions, and other factors. Changes in these estimates and assumptions could materially affect the determination of fair value and goodwill impairment for each reporting unit.\nResearch and Development Costs",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459019027952/msft-10k_20190630.htm"
+  },
+  {
+   "id": 2,
+   "section": "NOTE 1 — ACCOUNTING POLICIES",
+   "text": "Estimates and Assumptions\nPreparing financial statements requires management to make estimates and assumptions that affect the reported amounts of assets, liabilities, revenue, and expenses. Examples of estimates and assumptions include: for revenue recognition, determining the nature and timing of satisfaction of performance obligations, and determining the standalone selling price (“SSP”) of performance obligations, variable consideration, and other obligations such as product returns and refunds; loss contingencies; product warranties; the fair value of and/or potential impairment of goodwill and intangible assets for our reporting units; product life cycles; useful lives of our tangible and intangible assets; allowances for doubtful accounts; the market value of, and demand for, our inventory; stock-based compensation forfeiture rates; when technological feasibility is achieved for our products; the potential outcome of uncertain tax positions that have been recognized on our consolidated financial statements or tax returns; and determining the timing and amount of impairments for investments. Actual results and outcomes may differ from management’s estimates and assumptions.\nForeign Currencies\nAssets and liabilities recorded in foreign currencies are translated at the exchange rate on the balance sheet date. Revenue and expenses are translated at average rates of exchange prevailing during the year. Translation adjustments resulting from this process are recorded to other comprehensive income (“OCI”).",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459019027952/msft-10k_20190630.htm"
+  },
+  {
+   "id": 3,
+   "section": "NOTE 1 — ACCOUNTING POLICIES",
+   "text": "Property and Equipment\nProperty and equipment is stated at cost less accumulated depreciation, and depreciated using the straight-line method over the shorter of the estimated useful life of the asset or the lease term. The estimated useful lives of our property and equipment are generally as follows: computer software developed or acquired for internal use, three to seven years; computer equipment, two to three years; buildings and improvements, five to 15 years; leasehold improvements, three to 20 years; and furniture and equipment, one to 10 years. Land is not depreciated.\nLeases\nWe determine if an arrangement is a lease at inception. Operating leases are included in operating lease right-of-use (“ROU”) assets, other current liabilities, and operating lease liabilities in our consolidated balance sheets. Finance leases are included in property and equipment, other current liabilities, and other long-term liabilities in our consolidated balance sheets.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459019027952/msft-10k_20190630.htm"
+  },
+  {
+   "id": 4,
+   "section": "NOTE 1 — ACCOUNTING POLICIES",
+   "text": "Intangible Assets\nOur intangible assets are subject to amortization and are amortized using the straight-line method over their estimated period of benefit, ranging from one to 20 years. We evaluate the recoverability of intangible assets periodically by taking into account events or circumstances that may warrant revised estimates of useful lives or that indicate the asset may be impaired.\nRecent Accounting Guidance\nRecently Adopted Accounting Guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459019027952/msft-10k_20190630.htm"
+  },
+  {
+   "id": 5,
+   "section": "NOTE 8 — BUSINESS COMBINATIONS",
+   "text": "Total | | $ | 1,267 | | | | 7 years\nTransactions recognized separately from the purchase price allocation were approximately $600 million, primarily related to equity awards recognized as expense over the related service period.\nLinkedIn Corporation\nOn December 8, 2016, we completed our acquisition of all issued and outstanding shares of LinkedIn Corporation (“LinkedIn”), the world’s largest professional network on the Internet, for a total purchase price of $27.0 billion. The purchase price consisted primarily of cash of $26.9 billion. The acquisition is expected to accelerate the growth of LinkedIn, Office 365, and Dynamics 365. The financial results of LinkedIn have been included in our consolidated financial statements since the date of the acquisition.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459019027952/msft-10k_20190630.htm"
+  },
+  {
+   "id": 6,
+   "section": "NOTE 19 — EMPLOYEE STOCK AND SAVINGS PLANS",
+   "text": "Stock Plans\nStock awards entitle the holder to receive shares of Microsoft common stock as the award vests. Stock awards generally vest over a four or five-year service period.\nExecutive Incentive Plan\nUnder the Executive Incentive Plan, the Compensation Committee approves stock awards to executive officers and certain senior executives. RSUs generally vest ratably over a four-year service period. PSUs generally vest over a three-year performance period. The number of shares the PSU holder receives is based on the extent to which the corresponding performance goals have been achieved.\nActivity for All Stock Plans\nThe fair value of stock awards was estimated on the date of grant using the following assumptions:",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459019027952/msft-10k_20190630.htm"
+  }
+ ]
+}

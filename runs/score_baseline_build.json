@@ -1,0 +1,945 @@
+{
+ "summary": {
+  "tags only": {
+   "stated life": [
+    16,
+    20
+   ],
+   "finding": [
+    20,
+    20
+   ],
+   "detail": [
+    68,
+    78
+   ],
+   "repeated mention": [
+    4,
+    5
+   ]
+  },
+  "all references": {
+   "finding": [
+    22,
+    22
+   ],
+   "stated life": [
+    16,
+    20
+   ],
+   "detail": [
+    72,
+    82
+   ],
+   "repeated mention": [
+    4,
+    5
+   ]
+  }
+ },
+ "items": [
+  {
+   "filing": "AMZN_2016-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": false,
+   "what": "no new change"
+  },
+  {
+   "filing": "AMZN_2016-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [3.0, 5.0], tagged [3.0, 5.0]"
+  },
+  {
+   "filing": "AMZN_2017-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "no new change"
+  },
+  {
+   "filing": "AMZN_2017-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [3.0, 5.0], tagged [3.0, 5.0]"
+  },
+  {
+   "filing": "AMZN_2018-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "no new change"
+  },
+  {
+   "filing": "AMZN_2018-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [3.0, 5.0], tagged [3.0, 5.0]"
+  },
+  {
+   "filing": "AMZN_2019-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2020 (announced early)"
+  },
+  {
+   "filing": "AMZN_2019-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2020 timing: announced early, expected announced early"
+  },
+  {
+   "filing": "AMZN_2019-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2020 servers old life: (3.0, 3.0), expected (3.0, 3.0)"
+  },
+  {
+   "filing": "AMZN_2019-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2020 servers new life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "AMZN_2019-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "AMZN-2020 expected operating income: ['increase $2.3 billion'], expected 2,300,000,000.0"
+  },
+  {
+   "filing": "AMZN_2019-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [3.0, 5.0], tagged [3.0, 5.0]"
+  },
+  {
+   "filing": "AMZN_2020-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2020 (new)"
+  },
+  {
+   "filing": "AMZN_2020-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2020 timing: new, expected new"
+  },
+  {
+   "filing": "AMZN_2020-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2020 servers old life: (3.0, 3.0), expected (3.0, 3.0)"
+  },
+  {
+   "filing": "AMZN_2020-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2020 servers new life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "AMZN_2020-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2020 actual depreciation: ['decrease $2.7 billion'], expected -2,700,000,000.0"
+  },
+  {
+   "filing": "AMZN_2020-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2020 actual net income: ['increase $2.0 billion'], expected 2,000,000,000.0"
+  },
+  {
+   "filing": "AMZN_2020-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2020 actual basic earnings per share: ['increase $4.06'], expected 4.06"
+  },
+  {
+   "filing": "AMZN_2020-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2020 actual diluted earnings per share: ['increase $3.98'], expected 3.98"
+  },
+  {
+   "filing": "AMZN_2020-12-31_10-K",
+   "kind": "stated life",
+   "right": false,
+   "tags": true,
+   "what": "lives now in use: [5.0], tagged [4.0, 5.0]"
+  },
+  {
+   "filing": "AMZN_2021-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2022 (announced early)"
+  },
+  {
+   "filing": "AMZN_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2022 timing: announced early, expected announced early"
+  },
+  {
+   "filing": "AMZN_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2022 servers old life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "AMZN_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2022 servers new life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "AMZN_2021-12-31_10-K",
+   "kind": "detail",
+   "right": false,
+   "tags": true,
+   "what": "AMZN-2022 network equipment old life: (4.0, 4.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "AMZN_2021-12-31_10-K",
+   "kind": "detail",
+   "right": false,
+   "tags": true,
+   "what": "AMZN-2022 network equipment new life: (5.0, 5.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "AMZN_2021-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2022 expected operating income: ['increase $3.1 billion'], expected 3,100,000,000.0"
+  },
+  {
+   "filing": "AMZN_2021-12-31_10-K",
+   "kind": "repeated mention",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2020 mentioned again"
+  },
+  {
+   "filing": "AMZN_2021-12-31_10-K",
+   "kind": "stated life",
+   "right": false,
+   "tags": true,
+   "what": "lives now in use: [5.0], tagged [4.0, 5.0]"
+  },
+  {
+   "filing": "AMZN_2022-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2022 (new)"
+  },
+  {
+   "filing": "AMZN_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2022 timing: new, expected new"
+  },
+  {
+   "filing": "AMZN_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2022 servers old life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "AMZN_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2022 servers new life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "AMZN_2022-12-31_10-K",
+   "kind": "detail",
+   "right": false,
+   "tags": true,
+   "what": "AMZN-2022 network equipment old life: (4.0, 4.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "AMZN_2022-12-31_10-K",
+   "kind": "detail",
+   "right": false,
+   "tags": true,
+   "what": "AMZN-2022 network equipment new life: (5.0, 5.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "AMZN_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2022 actual depreciation: ['decrease $3.6 billion'], expected -3,600,000,000.0"
+  },
+  {
+   "filing": "AMZN_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2022 actual net income: ['increase $2.8 billion'], expected 2,800,000,000.0"
+  },
+  {
+   "filing": "AMZN_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2022 actual basic earnings per share: ['increase $0.28'], expected 0.28"
+  },
+  {
+   "filing": "AMZN_2022-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2022 actual diluted earnings per share: ['increase $0.28'], expected 0.28"
+  },
+  {
+   "filing": "AMZN_2023-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2024 (announced early)"
+  },
+  {
+   "filing": "AMZN_2023-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2024 timing: announced early, expected announced early"
+  },
+  {
+   "filing": "AMZN_2023-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2024 servers old life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "AMZN_2023-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2024 servers new life: (6.0, 6.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "AMZN_2023-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2024 expected operating income: ['increase $3.1 billion'], expected 3,100,000,000.0"
+  },
+  {
+   "filing": "AMZN_2023-12-31_10-K",
+   "kind": "repeated mention",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2022 mentioned again"
+  },
+  {
+   "filing": "AMZN_2023-12-31_10-K",
+   "kind": "stated life",
+   "right": false,
+   "tags": true,
+   "what": "lives now in use: [5.0, 10.0], tagged [5.0, 6.0]"
+  },
+  {
+   "filing": "AMZN_2024-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2024 (new)"
+  },
+  {
+   "filing": "AMZN_2024-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2024 timing: new, expected new"
+  },
+  {
+   "filing": "AMZN_2024-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2024 servers old life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "AMZN_2024-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2024 servers new life: (6.0, 6.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "AMZN_2024-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2024 actual depreciation: ['decrease $3.2 billion'], expected -3,200,000,000.0"
+  },
+  {
+   "filing": "AMZN_2024-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2024 actual net income: ['increase $2.5 billion'], expected 2,500,000,000.0"
+  },
+  {
+   "filing": "AMZN_2024-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2024 actual basic earnings per share: ['increase $0.23'], expected 0.23"
+  },
+  {
+   "filing": "AMZN_2024-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2024 actual diluted earnings per share: ['increase $0.23'], expected 0.23"
+  },
+  {
+   "filing": "AMZN_2024-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2025 (announced early)"
+  },
+  {
+   "filing": "AMZN_2024-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2025 timing: announced early, expected announced early"
+  },
+  {
+   "filing": "AMZN_2024-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2025 servers old life: (6.0, 6.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "AMZN_2024-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2025 servers new life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "AMZN_2024-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2025 network equipment old life: (6.0, 6.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "AMZN_2024-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2025 network equipment new life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "AMZN_2024-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "AMZN-2025 expected operating income: ['decrease $0.7 billion'], expected -700,000,000.0"
+  },
+  {
+   "filing": "AMZN_2024-12-31_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [6.0], tagged [6.0]"
+  },
+  {
+   "filing": "AMZN_2025-12-31_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2025 (new)"
+  },
+  {
+   "filing": "AMZN_2025-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2025 timing: new, expected new"
+  },
+  {
+   "filing": "AMZN_2025-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2025 servers old life: (6.0, 6.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "AMZN_2025-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2025 servers new life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "AMZN_2025-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2025 network equipment old life: (6.0, 6.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "AMZN_2025-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2025 network equipment new life: (5.0, 5.0), expected (5.0, 5.0)"
+  },
+  {
+   "filing": "AMZN_2025-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2025 actual depreciation: ['increase $1.4 billion'], expected 1,400,000,000.0"
+  },
+  {
+   "filing": "AMZN_2025-12-31_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2025 actual net income: ['decrease $1.0 billion'], expected -1,000,000,000.0"
+  },
+  {
+   "filing": "AMZN_2025-12-31_10-K",
+   "kind": "detail",
+   "right": false,
+   "tags": true,
+   "what": "AMZN-2025 actual basic earnings per share: ['increase $0.10'], expected -0.1"
+  },
+  {
+   "filing": "AMZN_2025-12-31_10-K",
+   "kind": "detail",
+   "right": false,
+   "tags": true,
+   "what": "AMZN-2025 actual diluted earnings per share: ['increase $0.10'], expected -0.1"
+  },
+  {
+   "filing": "AMZN_2025-12-31_10-K",
+   "kind": "repeated mention",
+   "right": true,
+   "tags": true,
+   "what": "AMZN-2024 mentioned again"
+  },
+  {
+   "filing": "AMZN_2025-12-31_10-K",
+   "kind": "stated life",
+   "right": false,
+   "tags": true,
+   "what": "lives now in use: [], tagged [5.0, 6.0]"
+  },
+  {
+   "filing": "MSFT_2016-06-30_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": false,
+   "what": "no new change"
+  },
+  {
+   "filing": "MSFT_2016-06-30_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [2.0, 3.0], tagged [2.0, 3.0]"
+  },
+  {
+   "filing": "MSFT_2017-06-30_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "no new change"
+  },
+  {
+   "filing": "MSFT_2017-06-30_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [2.0, 3.0], tagged [2.0, 3.0]"
+  },
+  {
+   "filing": "MSFT_2018-06-30_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "no new change"
+  },
+  {
+   "filing": "MSFT_2018-06-30_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [2.0, 3.0], tagged [2.0, 3.0]"
+  },
+  {
+   "filing": "MSFT_2019-06-30_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "no new change"
+  },
+  {
+   "filing": "MSFT_2019-06-30_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [2.0, 3.0], tagged [2.0, 3.0]"
+  },
+  {
+   "filing": "MSFT_2020-06-30_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2020 (announced early)"
+  },
+  {
+   "filing": "MSFT_2020-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2020 timing: announced early, expected announced early"
+  },
+  {
+   "filing": "MSFT_2020-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2020 servers old life: (3.0, 3.0), expected (3.0, 3.0)"
+  },
+  {
+   "filing": "MSFT_2020-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2020 servers new life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "MSFT_2020-06-30_10-K",
+   "kind": "detail",
+   "right": false,
+   "tags": true,
+   "what": "MSFT-2020 network equipment old life: (3.0, 3.0), expected (2.0, 2.0)"
+  },
+  {
+   "filing": "MSFT_2020-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2020 network equipment new life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "MSFT_2020-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "MSFT-2020 expected operating income: ['increase $2.7 billion'], expected 2,700,000,000.0"
+  },
+  {
+   "filing": "MSFT_2020-06-30_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [2.0, 3.0], tagged [2.0, 3.0]"
+  },
+  {
+   "filing": "MSFT_2021-06-30_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2020 (new)"
+  },
+  {
+   "filing": "MSFT_2021-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2020 timing: new, expected new"
+  },
+  {
+   "filing": "MSFT_2021-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2020 servers old life: (3.0, 3.0), expected (3.0, 3.0)"
+  },
+  {
+   "filing": "MSFT_2021-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2020 servers new life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "MSFT_2021-06-30_10-K",
+   "kind": "detail",
+   "right": false,
+   "tags": true,
+   "what": "MSFT-2020 network equipment old life: (3.0, 3.0), expected (2.0, 2.0)"
+  },
+  {
+   "filing": "MSFT_2021-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2020 network equipment new life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "MSFT_2021-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2020 actual operating income: ['increase $2.7 billion'], expected 2,700,000,000.0"
+  },
+  {
+   "filing": "MSFT_2021-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2020 actual net income: ['increase $2.3 billion'], expected 2,300,000,000.0"
+  },
+  {
+   "filing": "MSFT_2021-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2020 actual basic earnings per share: ['increase $0.30'], expected 0.3"
+  },
+  {
+   "filing": "MSFT_2021-06-30_10-K",
+   "kind": "detail",
+   "right": false,
+   "tags": true,
+   "what": "MSFT-2020 actual diluted earnings per share: missing, expected 0.3"
+  },
+  {
+   "filing": "MSFT_2021-06-30_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [2.0, 4.0], tagged [2.0, 4.0]"
+  },
+  {
+   "filing": "MSFT_2022-06-30_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2022 (announced early)"
+  },
+  {
+   "filing": "MSFT_2022-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2022 timing: announced early, expected announced early"
+  },
+  {
+   "filing": "MSFT_2022-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2022 servers old life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "MSFT_2022-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2022 servers new life: (6.0, 6.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "MSFT_2022-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2022 network equipment old life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "MSFT_2022-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2022 network equipment new life: (6.0, 6.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "MSFT_2022-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": false,
+   "what": "MSFT-2022 expected operating income: ['increase $3.7 billion'], expected 3,700,000,000.0"
+  },
+  {
+   "filing": "MSFT_2022-06-30_10-K",
+   "kind": "repeated mention",
+   "right": false,
+   "tags": true,
+   "what": "MSFT-2020 mentioned again"
+  },
+  {
+   "filing": "MSFT_2022-06-30_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [2.0, 4.0], tagged [2.0, 4.0]"
+  },
+  {
+   "filing": "MSFT_2023-06-30_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2022 (new)"
+  },
+  {
+   "filing": "MSFT_2023-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2022 timing: new, expected new"
+  },
+  {
+   "filing": "MSFT_2023-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2022 servers old life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "MSFT_2023-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2022 servers new life: (6.0, 6.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "MSFT_2023-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2022 network equipment old life: (4.0, 4.0), expected (4.0, 4.0)"
+  },
+  {
+   "filing": "MSFT_2023-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2022 network equipment new life: (6.0, 6.0), expected (6.0, 6.0)"
+  },
+  {
+   "filing": "MSFT_2023-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2022 actual operating income: ['increase $3.7 billion'], expected 3,700,000,000.0"
+  },
+  {
+   "filing": "MSFT_2023-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2022 actual net income: ['increase $3.0 billion'], expected 3,000,000,000.0"
+  },
+  {
+   "filing": "MSFT_2023-06-30_10-K",
+   "kind": "detail",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2022 actual basic earnings per share: ['increase $0.40'], expected 0.4"
+  },
+  {
+   "filing": "MSFT_2023-06-30_10-K",
+   "kind": "detail",
+   "right": false,
+   "tags": true,
+   "what": "MSFT-2022 actual diluted earnings per share: missing, expected 0.4"
+  },
+  {
+   "filing": "MSFT_2023-06-30_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [2.0, 6.0], tagged [2.0, 6.0]"
+  },
+  {
+   "filing": "MSFT_2024-06-30_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "no new change"
+  },
+  {
+   "filing": "MSFT_2024-06-30_10-K",
+   "kind": "repeated mention",
+   "right": true,
+   "tags": true,
+   "what": "MSFT-2022 mentioned again"
+  },
+  {
+   "filing": "MSFT_2024-06-30_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [2.0, 6.0], tagged [2.0, 6.0]"
+  },
+  {
+   "filing": "MSFT_2025-06-30_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "no new change"
+  },
+  {
+   "filing": "MSFT_2025-06-30_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [2.0, 6.0], tagged [2.0, 6.0]"
+  },
+  {
+   "filing": "MSFT_2026-06-30_10-K",
+   "kind": "finding",
+   "right": true,
+   "tags": true,
+   "what": "no new change"
+  },
+  {
+   "filing": "MSFT_2026-06-30_10-K",
+   "kind": "stated life",
+   "right": true,
+   "tags": true,
+   "what": "lives now in use: [2.0, 6.0], tagged [2.0, 6.0]"
+  }
+ ]
+}

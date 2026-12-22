@@ -1,0 +1,6021 @@
+[
+ {
+  "ticker": "AMZN",
+  "form": "10-K",
+  "period_end": "2016-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2016-01-01",
+    "end": "2016-12-31",
+    "members": {
+     "MajorPropertyClassAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2016-01-01",
+    "end": "2016-12-31",
+    "members": {
+     "MajorPropertyClassAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2016-01-01",
+    "end": "2016-12-31",
+    "members": {
+     "MajorPropertyClassAxis": "EquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2016-01-01",
+    "end": "2016-12-31",
+    "members": {
+     "MajorPropertyClassAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": "2016-01-01",
+    "end": "2016-12-31",
+    "members": {
+     "MajorPropertyClassAxis": "SoftwareDevelopmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2016-01-01",
+    "end": "2016-12-31",
+    "members": {
+     "MajorPropertyClassAxis": "TechnologyEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "form": "10-K",
+  "period_end": "2017-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2017-01-01",
+    "end": "2017-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2017-01-01",
+    "end": "2017-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2017-01-01",
+    "end": "2017-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "EquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2017-01-01",
+    "end": "2017-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": "2017-01-01",
+    "end": "2017-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareDevelopmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2017-01-01",
+    "end": "2017-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "form": "10-K",
+  "period_end": "2018-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "OtherMachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "OtherMachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "form": "10-K",
+  "period_end": "2019-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "OtherMachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2020-01-01",
+    "end": "2020-01-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "OtherMachineryAndEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "form": "10-K",
+  "period_end": "2020-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "OtherMachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "DepreciationDepletionAndAmortization",
+    "value": "-2700000000",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInPropertyAndEquipmentUsefulLifeMember"
+    }
+   },
+   {
+    "tag": "NetIncomeLoss",
+    "value": "2000000000.0",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInPropertyAndEquipmentUsefulLifeMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareBasic",
+    "value": "4.06",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInPropertyAndEquipmentUsefulLifeMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareDiluted",
+    "value": "3.98",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInPropertyAndEquipmentUsefulLifeMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "OtherMachineryAndEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "form": "10-K",
+  "period_end": "2021-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "OtherMachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2022-01-01",
+    "end": "2022-01-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInPropertyAndEquipmentUsefulLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": "2022-01-01",
+    "end": "2022-01-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInPropertyAndEquipmentUsefulLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   },
+   {
+    "tag": "OperatingIncomeLoss",
+    "value": "3100000000",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "StatementScenarioAxis": "ScenarioForecastMember",
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInPropertyAndEquipmentUsefulLifeMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2020-01-01",
+    "end": "2020-01-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInPropertyAndEquipmentUsefulLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2020-01-01",
+    "end": "2020-01-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInPropertyAndEquipmentUsefulLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "OtherMachineryAndEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "form": "10-K",
+  "period_end": "2022-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "OtherMachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2022-01-01",
+    "end": "2022-01-01",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": "2022-01-01",
+    "end": "2022-01-01",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "DepreciationDepletionAndAmortization",
+    "value": "-3600000000",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInPropertyAndEquipmentUsefulLifeMember"
+    }
+   },
+   {
+    "tag": "NetIncomeLoss",
+    "value": "2800000000",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInPropertyAndEquipmentUsefulLifeMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareBasic",
+    "value": "0.28",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInPropertyAndEquipmentUsefulLifeMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareDiluted",
+    "value": "0.28",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInPropertyAndEquipmentUsefulLifeMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2022-01-01",
+    "end": "2022-01-01",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": "2022-01-01",
+    "end": "2022-01-01",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "OtherMachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "NetIncomeLoss",
+    "value": "1000000000",
+    "start": "2023-01-01",
+    "end": "2023-12-31",
+    "members": {
+     "StatementScenarioAxis": "ScenarioForecastMember",
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInWeightedAverageUsefulLifeOfVideoContentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "form": "10-K",
+  "period_end": "2023-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "OtherMachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2024-01-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   },
+   {
+    "tag": "OperatingIncomeLoss",
+    "value": "3100000000",
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "members": {
+     "StatementScenarioAxis": "ScenarioForecastMember",
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInPropertyAndEquipmentUsefulLifeMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": null,
+    "end": "2021-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2022-01-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": null,
+    "end": "2021-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2021-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "OtherMachineryAndEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "form": "10-K",
+  "period_end": "2024-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "OtherMachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P13Y",
+    "start": null,
+    "end": "2025-01-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   },
+   {
+    "tag": "NetIncomeLoss",
+    "value": "900000000",
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "members": {
+     "StatementScenarioAxis": "ScenarioForecastMember",
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2025-01-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2025-01-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2025-01-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2025-01-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   },
+   {
+    "tag": "NetIncomeLoss",
+    "value": "-700000000",
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "members": {
+     "StatementScenarioAxis": "ScenarioForecastMember",
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyAndComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "DepreciationDepletionAndAmortization",
+    "value": "920000000",
+    "start": "2024-10-01",
+    "end": "2024-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "EarlyRetirementMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyAndComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "NetIncomeLoss",
+    "value": "-600000000",
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "members": {
+     "StatementScenarioAxis": "ScenarioForecastMember",
+     "ChangeInAccountingEstimateByTypeAxis": "EarlyRetirementMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyAndComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2024-01-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "DepreciationDepletionAndAmortization",
+    "value": "-3200000000",
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "NetIncomeLoss",
+    "value": "2500000000",
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareBasic",
+    "value": "0.23",
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareDiluted",
+    "value": "0.23",
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2024-01-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "OtherMachineryAndEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "form": "10-K",
+  "period_end": "2025-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y0M",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y0M",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "OtherMachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y0M",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2025-01-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2025-01-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "DepreciationDepletionAndAmortization",
+    "value": "1400000000",
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "NetIncomeLoss",
+    "value": "-1000000000.0",
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareBasic",
+    "value": "-0.10",
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareDiluted",
+    "value": "-0.10",
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P13Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "OtherMachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2024-01-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2025-01-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2025-01-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "AMZN",
+  "form": "10-Q",
+  "period_end": "2026-09-30",
+  "facts": []
+ },
+ {
+  "ticker": "MSFT",
+  "form": "10-K",
+  "period_end": "2016-06-30",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": "2013-07-01",
+    "end": "2014-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2013-07-01",
+    "end": "2014-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2013-07-01",
+    "end": "2014-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2013-07-01",
+    "end": "2014-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": "2013-07-01",
+    "end": "2014-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2013-07-01",
+    "end": "2014-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2013-07-01",
+    "end": "2014-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": "2013-07-01",
+    "end": "2014-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": "2013-07-01",
+    "end": "2014-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2013-07-01",
+    "end": "2014-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": "2014-07-01",
+    "end": "2015-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2014-07-01",
+    "end": "2015-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2014-07-01",
+    "end": "2015-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2014-07-01",
+    "end": "2015-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": "2014-07-01",
+    "end": "2015-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2014-07-01",
+    "end": "2015-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2014-07-01",
+    "end": "2015-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": "2014-07-01",
+    "end": "2015-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": "2014-07-01",
+    "end": "2015-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2014-07-01",
+    "end": "2015-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": "2015-07-01",
+    "end": "2016-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2015-07-01",
+    "end": "2016-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2015-07-01",
+    "end": "2016-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2015-07-01",
+    "end": "2016-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": "2015-07-01",
+    "end": "2016-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2015-07-01",
+    "end": "2016-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2015-07-01",
+    "end": "2016-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": "2015-07-01",
+    "end": "2016-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": "2015-07-01",
+    "end": "2016-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2015-07-01",
+    "end": "2016-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember",
+     "RangeAxis": "MinimumMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "form": "10-K",
+  "period_end": "2017-06-30",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2016-07-01",
+    "end": "2017-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": "2016-07-01",
+    "end": "2017-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": "2016-07-01",
+    "end": "2017-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2016-07-01",
+    "end": "2017-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2016-07-01",
+    "end": "2017-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": "2016-07-01",
+    "end": "2017-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2016-07-01",
+    "end": "2017-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": "2016-07-01",
+    "end": "2017-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2016-07-01",
+    "end": "2017-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2016-07-01",
+    "end": "2017-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "form": "10-K",
+  "period_end": "2018-06-30",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2017-07-01",
+    "end": "2018-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": "2017-07-01",
+    "end": "2018-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": "2017-07-01",
+    "end": "2018-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2017-07-01",
+    "end": "2018-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2017-07-01",
+    "end": "2018-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": "2017-07-01",
+    "end": "2018-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2017-07-01",
+    "end": "2018-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": "2017-07-01",
+    "end": "2018-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2017-07-01",
+    "end": "2018-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2017-07-01",
+    "end": "2018-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "form": "10-K",
+  "period_end": "2019-06-30",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2018-07-01",
+    "end": "2019-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": "2018-07-01",
+    "end": "2019-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": "2018-07-01",
+    "end": "2019-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2018-07-01",
+    "end": "2019-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2018-07-01",
+    "end": "2019-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": "2018-07-01",
+    "end": "2019-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2018-07-01",
+    "end": "2019-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": "2018-07-01",
+    "end": "2019-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2018-07-01",
+    "end": "2019-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2018-07-01",
+    "end": "2019-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember",
+     "RangeAxis": "MaximumMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "form": "10-K",
+  "period_end": "2020-06-30",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2019-07-01",
+    "end": "2020-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2020-07-01",
+    "end": "2020-07-01",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": "2019-07-01",
+    "end": "2020-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2020-07-01",
+    "end": "2020-07-01",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2019-07-01",
+    "end": "2020-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": "2019-07-01",
+    "end": "2020-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": "2019-07-01",
+    "end": "2020-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2019-07-01",
+    "end": "2020-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2019-07-01",
+    "end": "2020-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": "2019-07-01",
+    "end": "2020-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2019-07-01",
+    "end": "2020-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": "2019-07-01",
+    "end": "2020-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2019-07-01",
+    "end": "2020-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2019-07-01",
+    "end": "2020-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "form": "10-K",
+  "period_end": "2021-06-30",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2019-07-01",
+    "end": "2020-06-30",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2020-07-01",
+    "end": "2020-07-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": "2019-07-01",
+    "end": "2020-06-30",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2020-07-01",
+    "end": "2020-07-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "OperatingIncomeLoss",
+    "value": "2700000000",
+    "start": "2020-07-01",
+    "end": "2021-06-30",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "NetIncomeLoss",
+    "value": "2300000000",
+    "start": "2020-07-01",
+    "end": "2021-06-30",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareBasic",
+    "value": "0.30",
+    "start": "2020-07-01",
+    "end": "2021-06-30",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareDiluted",
+    "value": "0.30",
+    "start": "2020-07-01",
+    "end": "2021-06-30",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2020-07-01",
+    "end": "2021-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": "2020-07-01",
+    "end": "2021-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": "2020-07-01",
+    "end": "2021-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2020-07-01",
+    "end": "2021-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2020-07-01",
+    "end": "2021-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": "2020-07-01",
+    "end": "2021-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2020-07-01",
+    "end": "2021-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": "2020-07-01",
+    "end": "2021-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2020-07-01",
+    "end": "2021-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2020-07-01",
+    "end": "2021-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "form": "10-K",
+  "period_end": "2022-06-30",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2021-07-01",
+    "end": "2022-06-30",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2021-07-01",
+    "end": "2022-06-30",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": "2022-07-01",
+    "end": "2022-07-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": "2022-07-01",
+    "end": "2022-07-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2021-07-01",
+    "end": "2022-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": "2021-07-01",
+    "end": "2022-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": "2021-07-01",
+    "end": "2022-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2021-07-01",
+    "end": "2022-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2021-07-01",
+    "end": "2022-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": "2021-07-01",
+    "end": "2022-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2021-07-01",
+    "end": "2022-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": "2021-07-01",
+    "end": "2022-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2021-07-01",
+    "end": "2022-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": "2021-07-01",
+    "end": "2022-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "form": "10-K",
+  "period_end": "2023-06-30",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": null,
+    "end": "2023-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2023-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": null,
+    "end": "2023-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2023-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": null,
+    "end": "2022-06-30",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": null,
+    "end": "2022-06-30",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2022-07-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2022-07-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "OperatingIncomeLoss",
+    "value": "3700000000",
+    "start": "2022-07-01",
+    "end": "2023-06-30",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "NetIncomeLoss",
+    "value": "3000000000",
+    "start": "2022-07-01",
+    "end": "2023-06-30",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareBasic",
+    "value": "0.4",
+    "start": "2022-07-01",
+    "end": "2023-06-30",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareDiluted",
+    "value": "0.4",
+    "start": "2022-07-01",
+    "end": "2023-06-30",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": null,
+    "end": "2023-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2023-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": null,
+    "end": "2023-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": null,
+    "end": "2023-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": null,
+    "end": "2023-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "form": "10-K",
+  "period_end": "2024-06-30",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": null,
+    "end": "2024-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2024-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": null,
+    "end": "2024-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2024-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": null,
+    "end": "2022-06-30",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": null,
+    "end": "2022-06-30",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2022-07-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2022-07-01",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": null,
+    "end": "2024-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2024-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": null,
+    "end": "2024-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": null,
+    "end": "2024-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": null,
+    "end": "2024-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "form": "10-K",
+  "period_end": "2025-06-30",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": null,
+    "end": "2025-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2025-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": null,
+    "end": "2025-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2025-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": null,
+    "end": "2025-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2025-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": null,
+    "end": "2025-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": null,
+    "end": "2025-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": null,
+    "end": "2025-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "form": "10-K",
+  "period_end": "2026-06-30",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": null,
+    "end": "2026-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2026-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": null,
+    "end": "2026-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2026-06-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": null,
+    "end": "2026-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareAndSoftwareDevelopmentCostsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2026-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": null,
+    "end": "2026-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": null,
+    "end": "2026-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "LeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P10Y",
+    "start": null,
+    "end": "2026-06-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "MSFT",
+  "form": "10-Q",
+  "period_end": "2026-09-30",
+  "facts": []
+ },
+ {
+  "ticker": "META",
+  "form": "10-K",
+  "period_end": "2016-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2016-01-01",
+    "end": "2016-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerSoftwareOfficeEquipmentAndOtherMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": "2016-01-01",
+    "end": "2016-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerSoftwareOfficeEquipmentAndOtherMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P30Y",
+    "start": "2016-01-01",
+    "end": "2016-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2016-01-01",
+    "end": "2016-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": "2016-01-01",
+    "end": "2016-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2016-01-01",
+    "end": "2016-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember",
+     "RangeAxis": "MinimumMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "META",
+  "form": "10-K",
+  "period_end": "2017-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2017-01-01",
+    "end": "2017-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerSoftwareOfficeEquipmentAndOtherMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": "2017-01-01",
+    "end": "2017-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerSoftwareOfficeEquipmentAndOtherMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P30Y",
+    "start": "2017-01-01",
+    "end": "2017-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2017-01-01",
+    "end": "2017-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": "2017-01-01",
+    "end": "2017-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2017-01-01",
+    "end": "2017-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember",
+     "RangeAxis": "MinimumMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "META",
+  "form": "10-K",
+  "period_end": "2018-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerSoftwareOfficeEquipmentAndOtherMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P30Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerSoftwareOfficeEquipmentAndOtherMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "META",
+  "form": "10-K",
+  "period_end": "2019-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerSoftwareOfficeEquipmentAndOtherMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FinanceLeaseRightOfUseAssetMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P30Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerSoftwareOfficeEquipmentAndOtherMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FinanceLeaseRightOfUseAssetMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "META",
+  "form": "10-K",
+  "period_end": "2020-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerSoftwareOfficeEquipmentAndOtherMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ComputerSoftwareOfficeEquipmentAndOtherMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FinanceLeaseRightOfUseAssetMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P30Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FinanceLeaseRightOfUseAssetMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "META",
+  "form": "10-K",
+  "period_end": "2021-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "EquipmentAndOtherMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FinanceLeaseRightOfUseAssetMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkAssetsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkAssetsMember"
+    }
+   },
+   {
+    "tag": "Depreciation",
+    "value": "-620000000",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInAccountingMethodAccountedForAsChangeInEstimateMember"
+    }
+   },
+   {
+    "tag": "NetIncomeLoss",
+    "value": "516000000",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInAccountingMethodAccountedForAsChangeInEstimateMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareDiluted",
+    "value": "0.18",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInAccountingMethodAccountedForAsChangeInEstimateMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkAssetsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P30Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "EquipmentAndOtherMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FinanceLeaseRightOfUseAssetMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "META",
+  "form": "10-K",
+  "period_end": "2022-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkAssetsComponentsStoredBySuppliersMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "EquipmentAndOtherMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FinanceLeaseRightOfUseAssetMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkAssetsComponentsStoredBySuppliersMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y6M",
+    "start": "2022-04-01",
+    "end": "2022-06-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkAssetsComponentsStoredBySuppliersMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2022-10-01",
+    "end": "2022-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkAssetsComponentsStoredBySuppliersMember"
+    }
+   },
+   {
+    "tag": "Depreciation",
+    "value": "-860000000",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInAccountingMethodAccountedForAsChangeInEstimateMember"
+    }
+   },
+   {
+    "tag": "NetIncomeLoss",
+    "value": "693000000",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInAccountingMethodAccountedForAsChangeInEstimateMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareDiluted",
+    "value": "0.26",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ChangeInAccountingMethodAccountedForAsChangeInEstimateMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkAssetsComponentsStoredBySuppliersMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P30Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "EquipmentAndOtherMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FinanceLeaseRightOfUseAssetMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "META",
+  "form": "10-K",
+  "period_end": "2023-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkAssetsComponentsStoredBySuppliersMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "EquipmentAndOtherMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FinanceLeaseRightOfUseAssetMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkAssetsComponentsStoredBySuppliersMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P30Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "EquipmentAndOtherMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FinanceLeaseRightOfUseAssetMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "META",
+  "form": "10-K",
+  "period_end": "2024-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkAssetsComponentsStoredBySuppliersMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "EquipmentAndOtherMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FinanceLeaseRightOfUseAssetMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y6M",
+    "start": null,
+    "end": "2025-01-29",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkAssetsComponentsStoredBySuppliersMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkAssetsComponentsStoredBySuppliersMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P30Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "EquipmentAndOtherMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FinanceLeaseRightOfUseAssetMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y6M",
+    "start": null,
+    "end": "2025-01-29",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkAssetsComponentsStoredBySuppliersMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "META",
+  "form": "10-K",
+  "period_end": "2025-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkAssetsComponentsStoredBySuppliersMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "EquipmentAndOtherMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FinanceLeaseRightOfUseAssetMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y6M",
+    "start": null,
+    "end": "2025-01-29",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkAssetsComponentsStoredBySuppliersMember"
+    }
+   },
+   {
+    "tag": "Depreciation",
+    "value": "-2920000000",
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "NetIncomeLoss",
+    "value": "2590000000",
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareDiluted",
+    "value": "1.00",
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y6M",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkAssetsComponentsStoredBySuppliersMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P30Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "EquipmentAndOtherMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P20Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FinanceLeaseRightOfUseAssetMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y6M",
+    "start": null,
+    "end": "2025-01-29",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkAssetsComponentsStoredBySuppliersMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "META",
+  "form": "10-Q",
+  "period_end": "2026-09-30",
+  "facts": []
+ },
+ {
+  "ticker": "GOOGL",
+  "form": "10-K",
+  "period_end": "2016-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": "2016-01-01",
+    "end": "2016-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": "2016-01-01",
+    "end": "2016-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "form": "10-K",
+  "period_end": "2017-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": "2017-01-01",
+    "end": "2017-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": "2017-01-01",
+    "end": "2017-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "form": "10-K",
+  "period_end": "2018-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2018-01-01",
+    "end": "2018-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "form": "10-K",
+  "period_end": "2019-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2019-01-01",
+    "end": "2019-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "form": "10-K",
+  "period_end": "2020-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2021-01-01",
+    "end": "2021-01-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2021-01-01",
+    "end": "2021-01-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "form": "10-K",
+  "period_end": "2021-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2021-01-01",
+    "end": "2021-01-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": "2020-01-01",
+    "end": "2020-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2021-01-01",
+    "end": "2021-01-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "Depreciation",
+    "value": "-2600000000",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "NetIncomeLoss",
+    "value": "2000000000",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareBasic",
+    "value": "3.02",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareDiluted",
+    "value": "2.98",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "form": "10-K",
+  "period_end": "2022-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": "2023-01-01",
+    "end": "2023-01-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": "2023-01-01",
+    "end": "2023-01-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember",
+     "SubsequentEventTypeAxis": "SubsequentEventMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "form": "10-K",
+  "period_end": "2023-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P4Y",
+    "start": null,
+    "end": "2022-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2023-01-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2022-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2023-01-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "Depreciation",
+    "value": "-3900000000",
+    "start": "2023-01-01",
+    "end": "2023-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "NetIncomeLoss",
+    "value": "3000000000",
+    "start": "2023-01-01",
+    "end": "2023-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareBasic",
+    "value": "0.24",
+    "start": "2023-01-01",
+    "end": "2023-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "EarningsPerShareDiluted",
+    "value": "0.24",
+    "start": "2023-01-01",
+    "end": "2023-12-31",
+    "members": {
+     "ChangeInAccountingEstimateByTypeAxis": "ServiceLifeMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServerEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2023-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "NetworkEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "form": "10-K",
+  "period_end": "2024-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "DataCenterAndOfficeBuildingsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "CorporateAndOtherAssetsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "DataCenterAndOfficeBuildingsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": null,
+    "end": "2024-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "CorporateAndOtherAssetsMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "form": "10-K",
+  "period_end": "2025-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P7Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "DataCenterAndOfficeBuildingsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P2Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "CorporateAndOtherAssetsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "DataCenterAndOfficeBuildingsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P25Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "CorporateAndOtherAssetsMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "GOOGL",
+  "form": "10-Q",
+  "period_end": "2026-09-30",
+  "facts": []
+ },
+ {
+  "ticker": "ORCL",
+  "form": "10-K",
+  "period_end": "2016-05-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2015-06-01",
+    "end": "2016-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2015-06-01",
+    "end": "2016-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2015-06-01",
+    "end": "2016-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": "2015-06-01",
+    "end": "2016-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2015-06-01",
+    "end": "2016-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2015-06-01",
+    "end": "2016-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2015-06-01",
+    "end": "2016-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2015-06-01",
+    "end": "2016-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember",
+     "RangeAxis": "MinimumMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "ORCL",
+  "form": "10-K",
+  "period_end": "2017-05-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2016-06-01",
+    "end": "2017-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2016-06-01",
+    "end": "2017-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2016-06-01",
+    "end": "2017-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2016-06-01",
+    "end": "2017-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2016-06-01",
+    "end": "2017-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2016-06-01",
+    "end": "2017-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2016-06-01",
+    "end": "2017-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": "2016-06-01",
+    "end": "2017-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember",
+     "RangeAxis": "MaximumMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "ORCL",
+  "form": "10-K",
+  "period_end": "2018-05-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2017-06-01",
+    "end": "2018-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2017-06-01",
+    "end": "2018-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2017-06-01",
+    "end": "2018-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2017-06-01",
+    "end": "2018-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2017-06-01",
+    "end": "2018-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2017-06-01",
+    "end": "2018-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2017-06-01",
+    "end": "2018-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": "2017-06-01",
+    "end": "2018-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember",
+     "RangeAxis": "MaximumMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "ORCL",
+  "form": "10-K",
+  "period_end": "2019-05-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2018-06-01",
+    "end": "2019-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2018-06-01",
+    "end": "2019-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2018-06-01",
+    "end": "2019-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2018-06-01",
+    "end": "2019-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2018-06-01",
+    "end": "2019-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2018-06-01",
+    "end": "2019-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember",
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2018-06-01",
+    "end": "2019-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember",
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": "2018-06-01",
+    "end": "2019-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember",
+     "RangeAxis": "MaximumMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "ORCL",
+  "form": "10-K",
+  "period_end": "2020-05-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2019-06-01",
+    "end": "2020-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2019-06-01",
+    "end": "2020-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2019-06-01",
+    "end": "2020-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2019-06-01",
+    "end": "2020-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2019-06-01",
+    "end": "2020-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2019-06-01",
+    "end": "2020-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2019-06-01",
+    "end": "2020-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": "2019-06-01",
+    "end": "2020-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2019-06-01",
+    "end": "2020-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2019-06-01",
+    "end": "2020-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "ORCL",
+  "form": "10-K",
+  "period_end": "2021-05-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2020-06-01",
+    "end": "2021-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2020-06-01",
+    "end": "2021-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2020-06-01",
+    "end": "2021-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2020-06-01",
+    "end": "2021-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2020-06-01",
+    "end": "2021-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2020-06-01",
+    "end": "2021-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2020-06-01",
+    "end": "2021-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": "2020-06-01",
+    "end": "2021-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2020-06-01",
+    "end": "2021-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2020-06-01",
+    "end": "2021-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "ORCL",
+  "form": "10-K",
+  "period_end": "2022-05-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2021-06-01",
+    "end": "2022-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2021-06-01",
+    "end": "2022-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2021-06-01",
+    "end": "2022-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2021-06-01",
+    "end": "2022-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2021-06-01",
+    "end": "2022-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2021-06-01",
+    "end": "2022-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2021-06-01",
+    "end": "2022-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": "2021-06-01",
+    "end": "2022-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2021-06-01",
+    "end": "2022-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2021-06-01",
+    "end": "2022-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "ORCL",
+  "form": "10-K",
+  "period_end": "2023-05-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2022-06-01",
+    "end": "2023-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "DecreaseInTotalOperatingExpenseDueToChangeInAccountingEstimate",
+    "value": "-434000000",
+    "start": "2022-06-01",
+    "end": "2023-05-31",
+    "members": {}
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2022-06-01",
+    "end": "2023-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2022-06-01",
+    "end": "2023-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2022-06-01",
+    "end": "2023-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2022-06-01",
+    "end": "2023-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2022-06-01",
+    "end": "2023-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": "2022-06-01",
+    "end": "2023-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": "2022-06-01",
+    "end": "2023-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": "2022-06-01",
+    "end": "2023-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": "2022-06-01",
+    "end": "2023-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "ORCL",
+  "form": "10-K",
+  "period_end": "2024-05-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2024-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "DecreaseInTotalOperatingExpenseDueToChangeInAccountingEstimate",
+    "value": "-434000000",
+    "start": "2022-06-01",
+    "end": "2023-05-31",
+    "members": {}
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": null,
+    "end": "2024-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2024-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2024-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2024-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": null,
+    "end": "2024-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2024-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": null,
+    "end": "2024-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2024-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": null,
+    "end": "2024-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "ORCL",
+  "form": "10-K",
+  "period_end": "2025-05-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2025-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "DecreaseInTotalOperatingExpenseDueToChangeInAccountingEstimate",
+    "value": "-733000000",
+    "start": "2024-06-01",
+    "end": "2025-05-31",
+    "members": {}
+   },
+   {
+    "tag": "DecreaseInTotalOperatingExpenseDueToChangeInAccountingEstimate",
+    "value": "-434000000",
+    "start": "2022-06-01",
+    "end": "2023-05-31",
+    "members": {}
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": null,
+    "end": "2025-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2025-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2025-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2025-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": null,
+    "end": "2025-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2025-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": null,
+    "end": "2025-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2025-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": null,
+    "end": "2025-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2024-08-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkingEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2024-08-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkingEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "ORCL",
+  "form": "10-K",
+  "period_end": "2026-05-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2026-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": null,
+    "end": "2026-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2026-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2026-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2026-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": null,
+    "end": "2026-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2026-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": null,
+    "end": "2026-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2026-05-31",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": null,
+    "end": "2026-05-31",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2026-05-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkingEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "ORCL",
+  "form": "10-Q",
+  "period_end": "2026-11-30",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2026-11-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2026-11-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "MachineryAndEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2026-11-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": null,
+    "end": "2026-11-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "BuildingAndBuildingImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2026-11-30",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P15Y",
+    "start": null,
+    "end": "2026-11-30",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureAndFixturesMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P1Y",
+    "start": null,
+    "end": "2026-11-30",
+    "members": {
+     "RangeAxis": "MinimumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P40Y",
+    "start": null,
+    "end": "2026-11-30",
+    "members": {
+     "RangeAxis": "MaximumMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2026-11-30",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "ServersAndNetworkingEquipmentMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "CRWV",
+  "form": "10-K",
+  "period_end": "2025-12-31",
+  "facts": [
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2023-01-01",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "DataCenterEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2023-01-01",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "DataCenterEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "TechnologyEquipmentMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P6Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "SoftwareMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P12Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "PropertyPlantAndEquipmentByTypeAxis": "DataCenterEquipmentAndLeaseholdImprovementsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P3Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MinimumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureFixturesAndOtherAssetsMember"
+    }
+   },
+   {
+    "tag": "PropertyPlantAndEquipmentUsefulLife",
+    "value": "P5Y",
+    "start": null,
+    "end": "2025-12-31",
+    "members": {
+     "RangeAxis": "MaximumMember",
+     "PropertyPlantAndEquipmentByTypeAxis": "FurnitureFixturesAndOtherAssetsMember"
+    }
+   }
+  ]
+ },
+ {
+  "ticker": "CRWV",
+  "form": "10-Q",
+  "period_end": "2026-09-30",
+  "facts": []
+ }
+]

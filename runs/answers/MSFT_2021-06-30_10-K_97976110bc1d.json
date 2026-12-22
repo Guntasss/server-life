@@ -1,0 +1,183 @@
+{
+ "filing": "MSFT_2021-06-30_10-K",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "time": "2026-12-22T19:13:13+00:00",
+ "usd": 0.06004,
+ "usage": {
+  "input_tokens": 8645,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 1273
+ },
+ "stop_reason": "end_turn",
+ "problems": [],
+ "answer": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 4.0,
+    "max_years": 4.0,
+    "quote": "In July 2020, we completed an assessment of the useful lives of our server and network equipment and determined we should increase the estimated useful life of server equipment from three years to four years and increase the estimated useful life of network equipment from two years to four years.",
+    "passage": 6
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 4.0,
+    "max_years": 4.0,
+    "quote": "In July 2020, we completed an assessment of the useful lives of our server and network equipment and determined we should increase the estimated useful life of server equipment from three years to four years and increase the estimated useful life of network equipment from two years to four years.",
+    "passage": 6
+   },
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 2.0,
+    "max_years": 4.0,
+    "quote": "The estimated useful lives of our property and equipment are generally as follows: computer software developed or acquired for internal use, three to seven years; computer equipment, two to four years; buildings and improvements, five to 15 years; leasehold improvements, three to 20 years; and furniture and equipment, one to 10 years.",
+    "passage": 7
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2020-07-01",
+    "timing": "new",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 3.0,
+      "old_max_years": 3.0,
+      "new_min_years": 4.0,
+      "new_max_years": 4.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 2.0,
+      "old_max_years": 2.0,
+      "new_min_years": 4.0,
+      "new_max_years": 4.0
+     }
+    ],
+    "only_some_of_the_assets": false,
+    "reason": null,
+    "quote": "In July 2020, we completed an assessment of the useful lives of our server and network equipment and determined we should increase the estimated useful life of server equipment from three years to four years and increase the estimated useful life of network equipment from two years to four years.",
+    "passage": 6,
+    "effects": [
+     {
+      "measure": "operating income",
+      "direction": "increase",
+      "amount_text": "$2.7 billion",
+      "amount": 2700000000.0,
+      "kind": "actual",
+      "period": "fiscal year 2021",
+      "quote": "Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2020, the effect of this change in estimate for fiscal year 2021 was an increase in operating income of $2.7 billion and net income of $2.3 billion, or $0.30 per both basic and diluted share.",
+      "passage": 6
+     },
+     {
+      "measure": "net income",
+      "direction": "increase",
+      "amount_text": "$2.3 billion",
+      "amount": 2300000000.0,
+      "kind": "actual",
+      "period": "fiscal year 2021",
+      "quote": "Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2020, the effect of this change in estimate for fiscal year 2021 was an increase in operating income of $2.7 billion and net income of $2.3 billion, or $0.30 per both basic and diluted share.",
+      "passage": 6
+     },
+     {
+      "measure": "basic earnings per share",
+      "direction": "increase",
+      "amount_text": "$0.30",
+      "amount": 0.3,
+      "kind": "actual",
+      "period": "fiscal year 2021",
+      "quote": "Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2020, the effect of this change in estimate for fiscal year 2021 was an increase in operating income of $2.7 billion and net income of $2.3 billion, or $0.30 per both basic and diluted share.",
+      "passage": 6
+     },
+     {
+      "measure": "diluted earnings per share",
+      "direction": "increase",
+      "amount_text": "$0.30",
+      "amount": 0.3,
+      "kind": "actual",
+      "period": "fiscal year 2021",
+      "quote": "Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2020, the effect of this change in estimate for fiscal year 2021 was an increase in operating income of $2.7 billion and net income of $2.3 billion, or $0.30 per both basic and diluted share.",
+      "passage": 6
+     }
+    ]
+   }
+  ]
+ },
+ "raw": "{\"stated_lives\":[{\"asset\":\"servers\",\"min_years\":4,\"max_years\":4,\"quote\":\"In July 2020, we completed an assessment of the useful lives of our server and network equipment and determined we should increase the estimated useful life of server equipment from three years to four years and increase the estimated useful life of network equipment from two years to four years.\",\"passage\":6},{\"asset\":\"network equipment\",\"min_years\":4,\"max_years\":4,\"quote\":\"In July 2020, we completed an assessment of the useful lives of our server and network equipment and determined we should increase the estimated useful life of server equipment from three years to four years and increase the estimated useful life of network equipment from two years to four years.\",\"passage\":6},{\"asset\":\"wider group that includes servers\",\"min_years\":2,\"max_years\":4,\"quote\":\"The estimated useful lives of our property and equipment are generally as follows: computer software developed or acquired for internal use, three to seven years; computer equipment, two to four years; buildings and improvements, five to 15 years; leasehold improvements, three to 20 years; and furniture and equipment, one to 10 years.\",\"passage\":7}],\"changes\":[{\"effective_date\":\"2020-07-01\",\"timing\":\"new\",\"assets\":[{\"asset\":\"servers\",\"old_min_years\":3,\"old_max_years\":3,\"new_min_years\":4,\"new_max_years\":4},{\"asset\":\"network equipment\",\"old_min_years\":2,\"old_max_years\":2,\"new_min_years\":4,\"new_max_years\":4}],\"only_some_of_the_assets\":false,\"reason\":null,\"quote\":\"In July 2020, we completed an assessment of the useful lives of our server and network equipment and determined we should increase the estimated useful life of server equipment from three years to four years and increase the estimated useful life of network equipment from two years to four years.\",\"passage\":6,\"effects\":[{\"measure\":\"operating income\",\"direction\":\"increase\",\"amount_text\":\"$2.7 billion\",\"amount\":2700000000,\"kind\":\"actual\",\"period\":\"fiscal year 2021\",\"quote\":\"Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2020, the effect of this change in estimate for fiscal year 2021 was an increase in operating income of $2.7 billion and net income of $2.3 billion, or $0.30 per both basic and diluted share.\",\"passage\":6},{\"measure\":\"net income\",\"direction\":\"increase\",\"amount_text\":\"$2.3 billion\",\"amount\":2300000000,\"kind\":\"actual\",\"period\":\"fiscal year 2021\",\"quote\":\"Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2020, the effect of this change in estimate for fiscal year 2021 was an increase in operating income of $2.7 billion and net income of $2.3 billion, or $0.30 per both basic and diluted share.\",\"passage\":6},{\"measure\":\"basic earnings per share\",\"direction\":\"increase\",\"amount_text\":\"$0.30\",\"amount\":0.30,\"kind\":\"actual\",\"period\":\"fiscal year 2021\",\"quote\":\"Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2020, the effect of this change in estimate for fiscal year 2021 was an increase in operating income of $2.7 billion and net income of $2.3 billion, or $0.30 per both basic and diluted share.\",\"passage\":6},{\"measure\":\"diluted earnings per share\",\"direction\":\"increase\",\"amount_text\":\"$0.30\",\"amount\":0.30,\"kind\":\"actual\",\"period\":\"fiscal year 2021\",\"quote\":\"Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2020, the effect of this change in estimate for fiscal year 2021 was an increase in operating income of $2.7 billion and net income of $2.3 billion, or $0.30 per both basic and diluted share.\",\"passage\":6}]}]}",
+ "passages": [
+  {
+   "id": 1,
+   "section": "ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "Our revenue fluctuates quarterly and is generally higher in the second and fourth quarters of our fiscal year. Second quarter revenue is driven by corporate year-end spending trends in our major markets and holiday season spending by consumers, and fourth quarter revenue is driven by the volume of multi-year on-premises contracts executed during the period.\nChange in Accounting Estimate\nIn July 2020, we completed an assessment of the useful lives of our server and network equipment and determined we should increase the estimated useful life of server equipment from three years to four years and increase the estimated useful life of network equipment from two years to four years. This change in accounting estimate was effective beginning fiscal year 2021. Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2020, the effect of this change in estimate for fiscal year 2021 was an increase in operating income of $2.7 billion and net income of $2.3 billion, or $0.30 per both basic and diluted share.\nReportable Segments\nWe report our financial performance based on the following segments: Productivity and Business Processes, Intelligent Cloud, and More Personal Computing. The segment amounts included in MD&A are presented on a basis consistent with our internal management reporting. All differences between our internal management reporting basis and accounting principles generally accepted in the United States of America (“GAAP”), along with certain corporate-level and other activity, are included in Corporate and Other.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm"
+  },
+  {
+   "id": 2,
+   "section": "ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "Revenue increased $25.1 billion or 18% driven by growth across each of our segments. Intelligent Cloud revenue increased driven by Azure. Productivity and Business Processes revenue increased driven by Office 365 Commercial and LinkedIn. More Personal Computing revenue increased driven by Gaming.\nCost of revenue increased $6.2 billion or 13% driven by growth in commercial cloud and Gaming, offset in part by a reduction in depreciation expense due to the change in estimated useful lives of our server and network equipment.\nGross margin increased $18.9 billion or 20% driven by growth across each of our segments and the change in estimated useful lives of our server and network equipment. Gross margin percentage increased with the change in estimated useful lives of our server and network equipment. Excluding this impact, gross margin percentage decreased slightly driven by gross margin percentage reduction in More Personal Computing. Commercial cloud gross margin percentage increased 4 points to 71% driven by gross margin percentage improvement in Azure and the change in estimated useful lives of our server and network equipment, offset in part by sales mix shift to Azure.\nOperating expenses increased $2.0 billion or 4% driven by investments in cloud engineering and commercial sales, offset in part by savings related to COVID-19 across each of our segments, prior year charges associated with the closing of our Microsoft Store physical locations, and a reduction in bad debt expense.\nKey changes in operating expenses were:",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm"
+  },
+  {
+   "id": 3,
+   "section": "ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "• | General and administrative expenses were relatively unchanged, driven by prior year charges associated with the closing of our Microsoft Store physical locations, offset in part by an increase in certain employee-related expenses and business taxes.\nOperating income increased $17.0 billion or 32% driven by growth across each of our segments and the change in estimated useful lives of our server and network equipment.\nCurrent year net income and diluted EPS were positively impacted by the tax benefit related to the India Supreme Court decision on withholding taxes, which resulted in an increase to net income and diluted EPS of $620 million and $0.08, respectively.\nRevenue, gross margin, and operating income included a favorable foreign currency impact of 3%, 3%, and 4%, respectively.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm"
+  },
+  {
+   "id": 4,
+   "section": "ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "Operating income increased $5.6 billion or 30%.\n• | Gross margin increased $6.5 billion or 18% driven by growth in Office 365 Commercial and LinkedIn, and the change in estimated useful lives of our server and network equipment. Gross margin percentage increased with the change in estimated useful lives of our server and network equipment. Excluding this impact, gross margin percentage decreased slightly driven by a sales mix shift to cloud offerings, on a low prior year comparable impacted by increased usage.\n• | Operating expenses increased $839 million or 5% driven by investments in commercial sales, cloud engineering, and LinkedIn.\nRevenue, gross margin, and operating income included a favorable foreign currency impact of 2%, 3%, and 4%, respectively.\nIntelligent Cloud\nRevenue increased $11.7 billion or 24%.\n• | Server products and cloud services revenue increased $11.2 billion or 27% driven by Azure. Azure revenue grew 50% due to growth in our consumption-based services. Server products revenue increased 6% driven by hybrid and premium solutions, on a strong prior year comparable that benefited from demand related to SQL Server 2008 and Windows Server 2008 end of support.\n• | Enterprise Services revenue increased $534 million or 8% driven by growth in Premier Support Services.\nOperating income increased $7.8 billion or 43%.\n• | Gross margin increased $9.7 billion or 29% driven by growth in Azure and the change in estimated useful lives of our server and network equipment. Gross margin percentage increased with the change in estimated useful lives of our server and network equipment. Excluding this impact, gross margin percentage was relatively unchanged driven by gross margin percentage improvement in Azure, offset in part by sales mix shift to Azure.\n• | Operating expenses increased $1.9 billion or 12% driven by investments in Azure.\nRevenue, gross margin, and operating income included a favorable foreign currency impact of 2%, 3%, and 4%, respectively.\nMore Personal Computing\nRevenue increased $5.8 billion or 12%.\n• | Windows revenue increased $933 million or 4% driven by growth in Windows Commercial. Windows Commercial products and cloud services revenue increased 14% driven by demand for Microsoft 365. Windows OEM revenue increased slightly driven by consumer PC demand, on a strong prior year OEM Pro comparable that benefited from Windows 7 end of support. Windows OEM Pro revenue decreased 9% and Windows OEM non-Pro revenue grew 21%.\n• | Gaming revenue increased $3.8 billion or 33% driven by growth in Xbox content and services and Xbox hardware. Xbox content and services revenue increased $2.3 billion or 23% driven by growth in third-party titles, Xbox Game Pass subscriptions, and first-party titles. Xbox hardware revenue increased 92% driven by higher price of consoles sold due to the Xbox Series X|S launches.\n• | Search advertising revenue increased $788 million or 10%. Search advertising revenue excluding traffic acquisition costs increased 13% driven by higher revenue per search and search volume.\n• | Surface revenue increased $302 million or 5%.\nOperating income increased $3.5 billion or 22%.\n• | Gross margin increased $2.8 billion or 10% driven by growth in Windows, Gaming, and Search advertising. Gross margin percentage decreased driven by sales mix shift to Gaming hardware.\n• | Operating expenses decreased $752 million or 6% driven by prior year charges associated with the closing of our Microsoft Store physical locations and reductions in retail store expenses and marketing, offset in part by investments in Gaming.\nGross margin and operating income included a favorable foreign currency impact of 2% and 3%, respectively.\nOPERATING EXPENSES\nResearch and Development",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm"
+  },
+  {
+   "id": 5,
+   "section": "ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "We allocate goodwill to reporting units based on the reporting unit expected to benefit from the business combination. We evaluate our reporting units on an annual basis and, if necessary, reassign goodwill using a relative fair value allocation approach. Goodwill is tested for impairment at the reporting unit level (operating segment or one level below an operating segment) on an annual basis (May 1 for us) and between annual tests if an event occurs or circumstances change that would more likely than not reduce the fair value of a reporting unit below its carrying value. These events or circumstances could include a significant change in the business climate, legal factors, operating performance indicators, competition, or sale or disposition of a significant portion of a reporting unit.\nApplication of the goodwill impairment test requires judgment, including the identification of reporting units, assignment of assets and liabilities to reporting units, assignment of goodwill to reporting units, and determination of the fair value of each reporting unit. The fair value of each reporting unit is estimated primarily through the use of a discounted cash flow methodology. This analysis requires significant judgments, including estimation of future cash flows, which is dependent on internal forecasts, estimation of the long-term rate of growth for our business, estimation of the useful life over which cash flows will occur, and determination of our weighted average cost of capital.\nThe estimates used to calculate the fair value of a reporting unit change from year to year based on operating results, market conditions, and other factors. Changes in these estimates and assumptions could materially affect the determination of fair value and goodwill impairment for each reporting unit.\nResearch and Development Costs",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm"
+  },
+  {
+   "id": 6,
+   "section": "NOTE 1 — ACCOUNTING POLICIES",
+   "text": "Estimates and Assumptions\nPreparing financial statements requires management to make estimates and assumptions that affect the reported amounts of assets, liabilities, revenue, and expenses. Examples of estimates and assumptions include: for revenue recognition, determining the nature and timing of satisfaction of performance obligations, and determining the standalone selling price (“SSP”) of performance obligations, variable consideration, and other obligations such as product returns and refunds; loss contingencies; product warranties; the fair value of and/or potential impairment of goodwill and intangible assets for our reporting units; product life cycles; useful lives of our tangible and intangible assets; allowances for doubtful accounts; the market value of, and demand for, our inventory; stock-based compensation forfeiture rates; when technological feasibility is achieved for our products; the potential outcome of uncertain tax positions that have been recognized in our consolidated financial statements or tax returns; and determining the timing and amount of impairments for investments. Actual results and outcomes may differ from management’s estimates and assumptions due to risks and uncertainties, including uncertainty in the current economic environment due to COVID-19.\nIn July 2020, we completed an assessment of the useful lives of our server and network equipment and determined we should increase the estimated useful life of server equipment from three years to four years and increase the estimated useful life of network equipment from two years to four years. This change in accounting estimate was effective beginning fiscal year 2021. Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2020, the effect of this change in estimate for fiscal year 2021 was an increase in operating income of $2.7 billion and net income of $2.3 billion, or $0.30 per both basic and diluted share.\nForeign Currencies\nAssets and liabilities recorded in foreign currencies are translated at the exchange rate on the balance sheet date. Revenue and expenses are translated at average rates of exchange prevailing during the year. Translation adjustments resulting from this process are recorded to other comprehensive income.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm"
+  },
+  {
+   "id": 7,
+   "section": "NOTE 1 — ACCOUNTING POLICIES",
+   "text": "Property and Equipment\nProperty and equipment is stated at cost less accumulated depreciation, and depreciated using the straight-line method over the shorter of the estimated useful life of the asset or the lease term. The estimated useful lives of our property and equipment are generally as follows: computer software developed or acquired for internal use, three to seven years; computer equipment, two to four years; buildings and improvements, five to 15 years; leasehold improvements, three to 20 years; and furniture and equipment, one to 10 years. Land is not depreciated.\nLeases\nWe determine if an arrangement is a lease at inception. Operating leases are included in operating lease right-of-use (“ROU”) assets, other current liabilities, and operating lease liabilities in our consolidated balance sheets. Finance leases are included in property and equipment, other current liabilities, and other long-term liabilities in our consolidated balance sheets.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm"
+  },
+  {
+   "id": 8,
+   "section": "NOTE 1 — ACCOUNTING POLICIES",
+   "text": "Intangible Assets\nOur intangible assets are subject to amortization and are amortized using the straight-line method over their estimated period of benefit, ranging from one to 20 years. We evaluate the recoverability of intangible assets periodically by taking into account events or circumstances that may warrant revised estimates of useful lives or that indicate the asset may be impaired.\nRecent Accounting Guidance\nRecently Adopted Accounting Guidance",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm"
+  },
+  {
+   "id": 9,
+   "section": "NOTE 7 — PROPERTY AND EQUIPMENT",
+   "text": "Total, net | | $ | 59,715 | | | $ | 44,151\nDuring fiscal years 2021, 2020, and 2019, depreciation expense was $9.3 billion, $10.7 billion, and $9.7 billion, respectively. Depreciation expense declined in fiscal year 2021 due to the change in estimated useful lives of our server and network equipment. We have committed $9.5 billion for the construction of new buildings, building improvements, and leasehold improvements as of June 30, 2021.\nDuring fiscal year 2020, we recorded an impairment charge of $186 million to Property and Equipment, primarily to leasehold improvements, due to the closing of our Microsoft Store physical locations.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm"
+  },
+  {
+   "id": 10,
+   "section": "NOTE 8 — BUSINESS COMBINATIONS",
+   "text": "NOTE 8 — BUSINESS COMBINATIONS",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm"
+  },
+  {
+   "id": 11,
+   "section": "NOTE 8 — BUSINESS COMBINATIONS",
+   "text": "Total | | $ | 1,267 | | | | 7 years\nTransactions recognized separately from the purchase price allocation were approximately $600 million, primarily related to equity awards recognized as expense over the related service period.\nNuance Communications, Inc.\nOn April 11, 2021, we entered into a definitive agreement to acquire Nuance Communications, Inc. (“Nuance”) for $56.00 per share in an all-cash transaction valued at $19.7 billion, inclusive of Nuance’s net debt. Nuance is a cloud and artificial intelligence (“AI”) software provider with healthcare and enterprise AI experience, and the acquisition will build on our industry-specific cloud offerings. The acquisition has been approved by Nuance’s shareholders, and we expect it to close by the end of calendar year 2021, subject to the satisfaction of certain regulatory approvals and other customary closing conditions.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm"
+  },
+  {
+   "id": 12,
+   "section": "NOTE 18 — EMPLOYEE STOCK AND SAVINGS PLANS",
+   "text": "Stock Plans\nStock awards entitle the holder to receive shares of Microsoft common stock as the award vests. Stock awards generally vest over a service period of four years or five years.\nExecutive Incentive Plan\nUnder the Executive Incentive Plan, the Compensation Committee approves stock awards to executive officers and certain senior executives. RSUs generally vest ratably over a service period of four years. PSUs generally vest over a performance period of three years. The number of shares the PSU holder receives is based on the extent to which the corresponding performance goals have been achieved.\nActivity for All Stock Plans\nThe fair value of stock awards was estimated on the date of grant using the following assumptions:",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm"
+  }
+ ]
+}

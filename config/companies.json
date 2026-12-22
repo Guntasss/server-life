@@ -1,0 +1,11 @@
+{
+  "first_period_end": "2016-01-01",
+  "companies": [
+    {"ticker": "AMZN", "name": "Amazon", "cik": "0001018724", "group": "build"},
+    {"ticker": "MSFT", "name": "Microsoft", "cik": "0000789019", "group": "build"},
+    {"ticker": "META", "name": "Meta", "cik": "0001326801", "group": "test"},
+    {"ticker": "GOOGL", "name": "Alphabet", "cik": "0001652044", "group": "test"},
+    {"ticker": "ORCL", "name": "Oracle", "cik": "0001341439", "group": "test"},
+    {"ticker": "CRWV", "name": "CoreWeave", "cik": "0001769628", "group": "test"}
+  ]
+}

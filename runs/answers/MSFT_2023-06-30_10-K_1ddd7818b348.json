@@ -1,0 +1,183 @@
+{
+ "filing": "MSFT_2023-06-30_10-K",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "time": "2026-12-22T19:13:15+00:00",
+ "usd": 0.055808,
+ "usage": {
+  "input_tokens": 7547,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 1281
+ },
+ "stop_reason": "end_turn",
+ "problems": [],
+ "answer": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "Due to investments in software that increased efficiencies in how we operate our server and network equipment, as well as advances in technology, we determined we should increase the estimated useful lives of both server and network equipment from four years to six years.",
+    "passage": 6
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 6.0,
+    "max_years": 6.0,
+    "quote": "Due to investments in software that increased efficiencies in how we operate our server and network equipment, as well as advances in technology, we determined we should increase the estimated useful lives of both server and network equipment from four years to six years.",
+    "passage": 6
+   },
+   {
+    "asset": "wider group that includes servers",
+    "min_years": 2.0,
+    "max_years": 6.0,
+    "quote": "The estimated useful lives of our property and equipment are generally as follows: computer software developed or acquired for internal use, three years; computer equipment, two to six years; buildings and improvements, five to 15 years; leasehold improvements, three to 20 years; and furniture and equipment, one to 10 years.",
+    "passage": 7
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2022-07-01",
+    "timing": "new",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 4.0,
+      "old_max_years": 4.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     }
+    ],
+    "only_some_of_the_assets": false,
+    "reason": "investments in software that increased efficiencies in how we operate our server and network equipment, as well as advances in technology",
+    "quote": "Due to investments in software that increased efficiencies in how we operate our server and network equipment, as well as advances in technology, we determined we should increase the estimated useful lives of both server and network equipment from four years to six years.",
+    "passage": 6,
+    "effects": [
+     {
+      "measure": "operating income",
+      "direction": "increase",
+      "amount_text": "$3.7 billion",
+      "amount": 3700000000.0,
+      "kind": "actual",
+      "period": "fiscal year 2023",
+      "quote": "Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2022, the effect of this change in estimate for fiscal year 2023 was an increase in operating income of $3.7 billion and net income of $3.0 billion, or $0.40 per both basic and diluted share.",
+      "passage": 6
+     },
+     {
+      "measure": "net income",
+      "direction": "increase",
+      "amount_text": "$3.0 billion",
+      "amount": 3000000000.0,
+      "kind": "actual",
+      "period": "fiscal year 2023",
+      "quote": "Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2022, the effect of this change in estimate for fiscal year 2023 was an increase in operating income of $3.7 billion and net income of $3.0 billion, or $0.40 per both basic and diluted share.",
+      "passage": 6
+     },
+     {
+      "measure": "basic earnings per share",
+      "direction": "increase",
+      "amount_text": "$0.40",
+      "amount": 0.4,
+      "kind": "actual",
+      "period": "fiscal year 2023",
+      "quote": "Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2022, the effect of this change in estimate for fiscal year 2023 was an increase in operating income of $3.7 billion and net income of $3.0 billion, or $0.40 per both basic and diluted share.",
+      "passage": 6
+     },
+     {
+      "measure": "diluted earnings per share",
+      "direction": "increase",
+      "amount_text": "$0.40",
+      "amount": 0.4,
+      "kind": "actual",
+      "period": "fiscal year 2023",
+      "quote": "Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2022, the effect of this change in estimate for fiscal year 2023 was an increase in operating income of $3.7 billion and net income of $3.0 billion, or $0.40 per both basic and diluted share.",
+      "passage": 6
+     }
+    ]
+   }
+  ]
+ },
+ "raw": "{\"stated_lives\":[{\"asset\":\"servers\",\"min_years\":6,\"max_years\":6,\"quote\":\"Due to investments in software that increased efficiencies in how we operate our server and network equipment, as well as advances in technology, we determined we should increase the estimated useful lives of both server and network equipment from four years to six years.\",\"passage\":6},{\"asset\":\"network equipment\",\"min_years\":6,\"max_years\":6,\"quote\":\"Due to investments in software that increased efficiencies in how we operate our server and network equipment, as well as advances in technology, we determined we should increase the estimated useful lives of both server and network equipment from four years to six years.\",\"passage\":6},{\"asset\":\"wider group that includes servers\",\"min_years\":2,\"max_years\":6,\"quote\":\"The estimated useful lives of our property and equipment are generally as follows: computer software developed or acquired for internal use, three years; computer equipment, two to six years; buildings and improvements, five to 15 years; leasehold improvements, three to 20 years; and furniture and equipment, one to 10 years.\",\"passage\":7}],\"changes\":[{\"effective_date\":\"2022-07-01\",\"timing\":\"new\",\"assets\":[{\"asset\":\"servers\",\"old_min_years\":4,\"old_max_years\":4,\"new_min_years\":6,\"new_max_years\":6},{\"asset\":\"network equipment\",\"old_min_years\":4,\"old_max_years\":4,\"new_min_years\":6,\"new_max_years\":6}],\"only_some_of_the_assets\":false,\"reason\":\"investments in software that increased efficiencies in how we operate our server and network equipment, as well as advances in technology\",\"quote\":\"Due to investments in software that increased efficiencies in how we operate our server and network equipment, as well as advances in technology, we determined we should increase the estimated useful lives of both server and network equipment from four years to six years.\",\"passage\":6,\"effects\":[{\"measure\":\"operating income\",\"direction\":\"increase\",\"amount_text\":\"$3.7 billion\",\"amount\":3700000000,\"kind\":\"actual\",\"period\":\"fiscal year 2023\",\"quote\":\"Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2022, the effect of this change in estimate for fiscal year 2023 was an increase in operating income of $3.7 billion and net income of $3.0 billion, or $0.40 per both basic and diluted share.\",\"passage\":6},{\"measure\":\"net income\",\"direction\":\"increase\",\"amount_text\":\"$3.0 billion\",\"amount\":3000000000,\"kind\":\"actual\",\"period\":\"fiscal year 2023\",\"quote\":\"Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2022, the effect of this change in estimate for fiscal year 2023 was an increase in operating income of $3.7 billion and net income of $3.0 billion, or $0.40 per both basic and diluted share.\",\"passage\":6},{\"measure\":\"basic earnings per share\",\"direction\":\"increase\",\"amount_text\":\"$0.40\",\"amount\":0.40,\"kind\":\"actual\",\"period\":\"fiscal year 2023\",\"quote\":\"Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2022, the effect of this change in estimate for fiscal year 2023 was an increase in operating income of $3.7 billion and net income of $3.0 billion, or $0.40 per both basic and diluted share.\",\"passage\":6},{\"measure\":\"diluted earnings per share\",\"direction\":\"increase\",\"amount_text\":\"$0.40\",\"amount\":0.40,\"kind\":\"actual\",\"period\":\"fiscal year 2023\",\"quote\":\"Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2022, the effect of this change in estimate for fiscal year 2023 was an increase in operating income of $3.7 billion and net income of $3.0 billion, or $0.40 per both basic and diluted share.\",\"passage\":6}]}]}",
+ "passages": [
+  {
+   "id": 1,
+   "section": "ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "Our revenue fluctuates quarterly and is generally higher in the second and fourth quarters of our fiscal year. Second quarter revenue is driven by corporate year-end spending trends in our major markets and holiday season spending by consumers, and fourth quarter revenue is driven by the volume of multi-year on-premises contracts executed during the period.\nChange in Accounting Estimate\nIn July 2022, we completed an assessment of the useful lives of our server and network equipment. Due to investments in software that increased efficiencies in how we operate our server and network equipment, as well as advances in technology, we determined we should increase the estimated useful lives of both server and network equipment from four years to six years. This change in accounting estimate was effective beginning fiscal year 2023. Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2022, the effect of this change in estimate for fiscal year 2023 was an increase in operating income of $3.7 billion and net income of $3.0 billion, or $0.40 per both basic and diluted share.\nReportable Segments\nWe report our financial performance based on the following segments: Productivity and Business Processes, Intelligent Cloud, and More Personal Computing. The segment amounts included in MD&A are presented on a basis consistent with our internal management reporting. We have recast certain prior period amounts to conform to the way we internally manage and monitor our business.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm"
+  },
+  {
+   "id": 2,
+   "section": "ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "Revenue increased $13.6 billion or 7% driven by growth in Intelligent Cloud and Productivity and Business Processes, offset in part by a decline in More Personal Computing. Intelligent Cloud revenue increased driven by Azure and other cloud services. Productivity and Business Processes revenue increased driven by Office 365 Commercial and LinkedIn. More Personal Computing revenue decreased driven by Windows and Devices.\nCost of revenue increased $3.2 billion or 5% driven by growth in Microsoft Cloud, offset in part by the change in accounting estimate.\nGross margin increased $10.4 billion or 8% driven by growth in Intelligent Cloud and Productivity and Business Processes and the change in accounting estimate, offset in part by a decline in More Personal Computing.\n•\nGross margin percentage increased slightly. Excluding the impact of the change in accounting estimate, gross margin percentage decreased 1 point driven by declines in Intelligent Cloud and More Personal Computing, offset in part by sales mix shift between our segments.\n•\nMicrosoft Cloud gross margin percentage increased 2 points to 72%. Excluding the impact of the change in accounting estimate, Microsoft Cloud gross margin percentage decreased slightly driven by a decline in Azure and other cloud services and sales mix shift to Azure and other cloud services, offset in part by improvement in Office 365 Commercial.\nOperating expenses increased $5.3 billion or 10% driven by employee severance expenses, 2 points of growth from the Nuance and Xandr acquisitions, investments in cloud engineering, and LinkedIn.\nOperating income increased $5.1 billion or 6% driven by growth in Productivity and Business Processes and Intelligent Cloud and the change in accounting estimate, offset in part by a decline in More Personal Computing.\nRevenue, gross margin, and operating income included an unfavorable foreign currency impact of 4%, 4%, and 6%, respectively. Cost of revenue and operating expenses both included a favorable foreign currency impact of 2%.\nCurrent year gross margin, operating income, net income, and diluted EPS were negatively impacted by the Q2 charge, which resulted in decreases of $152 million, $1.2 billion, $946 million, and $0.13, respectively. Prior year net income and diluted EPS were positively impacted by the net tax benefit related to the transfer of intangible properties, which resulted in an increase to net income and diluted EPS of $3.3 billion and $0.44, respectively.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm"
+  },
+  {
+   "id": 3,
+   "section": "ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "•\nGross margin increased $5.8 billion or 12% driven by growth in Office 365 Commercial and LinkedIn, as well as the change in accounting estimate. Gross margin percentage increased. Excluding the impact of the change in accounting estimate, gross margin percentage increased slightly driven by improvement in Office 365 Commercial, offset in part by sales mix shift to cloud offerings.\n•\nOperating expenses increased $1.3 billion or 7% driven by investment in LinkedIn and employee severance expenses.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm"
+  },
+  {
+   "id": 4,
+   "section": "ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "•\nGross margin increased $8.9 billion or 17% driven by growth in Azure and other cloud services and the change in accounting estimate. Gross margin percentage decreased slightly. Excluding the impact of the change in accounting estimate, gross margin percentage decreased 3 points driven by sales mix shift to Azure and other cloud services and a decline in Azure and other cloud services.\n•\nOperating expenses increased $4.2 billion or 21% driven by investments in Azure, 4 points of growth from the Nuance acquisition, and employee severance expenses.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm"
+  },
+  {
+   "id": 5,
+   "section": "ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "text": "We allocate goodwill to reporting units based on the reporting unit expected to benefit from the business combination. We evaluate our reporting units on an annual basis and, if necessary, reassign goodwill using a relative fair value allocation approach. Goodwill is tested for impairment at the reporting unit level (operating segment or one level below an operating segment) on an annual basis (May 1) and between annual tests if an event occurs or circumstances change that would more likely than not reduce the fair value of a reporting unit below its carrying value. These events or circumstances could include a significant change in the business climate, legal factors, operating performance indicators, competition, or sale or disposition of a significant portion of a reporting unit.\nApplication of the goodwill impairment test requires judgment, including the identification of reporting units, assignment of assets and liabilities to reporting units, assignment of goodwill to reporting units, and determination of the fair value of each reporting unit. The fair value of each reporting unit is estimated primarily through the use of a discounted cash flow methodology. This analysis requires significant judgments, including estimation of future cash flows, which is dependent on internal forecasts, estimation of the long-term rate of growth for our business, estimation of the useful life over which cash flows will occur, and determination of our weighted average cost of capital.\nThe estimates used to calculate the fair value of a reporting unit change from year to year based on operating results, market conditions, and other factors. Changes in these estimates and assumptions could materially affect the determination of fair value and goodwill impairment for each reporting unit.\nResearch and Development Costs",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm"
+  },
+  {
+   "id": 6,
+   "section": "NOTE 1 — ACCOUNTING POLICIES",
+   "text": "Estimates and Assumptions\nPreparing financial statements requires management to make estimates and assumptions that affect the reported amounts of assets, liabilities, revenue, and expenses. Examples of estimates and assumptions include: for revenue recognition, determining the nature and timing of satisfaction of performance obligations, and determining the standalone selling price (“SSP”) of performance obligations, variable consideration, and other obligations such as product returns and refunds; loss contingencies; product warranties; the fair value of and/or potential impairment of goodwill and intangible assets for our reporting units; product life cycles; useful lives of our tangible and intangible assets; allowances for doubtful accounts; the market value of, and demand for, our inventory; stock-based compensation forfeiture rates; when technological feasibility is achieved for our products; the potential outcome of uncertain tax positions that have been recognized in our consolidated financial statements or tax returns; and determining the timing and amount of impairments for investments. Actual results and outcomes may differ from management’s estimates and assumptions due to risks and uncertainties.\nIn July 2022, we completed an assessment of the useful lives of our server and network equipment. Due to investments in software that increased efficiencies in how we operate our server and network equipment, as well as advances in technology, we determined we should increase the estimated useful lives of both server and network equipment from four years to six years. This change in accounting estimate was effective beginning fiscal year 2023. Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2022, the effect of this change in estimate for fiscal year 2023 was an increase in operating income of $3.7 billion and net income of $3.0 billion, or $0.40 per both basic and diluted share.\nForeign Currencies\nAssets and liabilities recorded in foreign currencies are translated at the exchange rate on the balance sheet date. Revenue and expenses are translated at average rates of exchange prevailing during the year. Translation adjustments resulting from this process are recorded to other comprehensive income.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm"
+  },
+  {
+   "id": 7,
+   "section": "NOTE 1 — ACCOUNTING POLICIES",
+   "text": "Property and Equipment\nProperty and equipment is stated at cost less accumulated depreciation, and depreciated using the straight-line method over the shorter of the estimated useful life of the asset or the lease term. The estimated useful lives of our property and equipment are generally as follows: computer software developed or acquired for internal use, three years; computer equipment, two to six years; buildings and improvements, five to 15 years; leasehold improvements, three to 20 years; and furniture and equipment, one to 10 years. Land is not depreciated.\nLeases\nWe determine if an arrangement is a lease at inception. Operating leases are included in operating lease right-of-use (“ROU”) assets, other current liabilities, and operating lease liabilities in our consolidated balance sheets. Finance leases are included in property and equipment, other current liabilities, and other long-term liabilities in our consolidated balance sheets.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm"
+  },
+  {
+   "id": 8,
+   "section": "NOTE 1 — ACCOUNTING POLICIES",
+   "text": "Intangible Assets\nOur intangible assets are subject to amortization and are amortized using the straight-line method over their estimated period of benefit, ranging from one to 20 years. We evaluate the recoverability of intangible assets periodically by taking into account events or circumstances that may warrant revised estimates of useful lives or that indicate the asset may be impaired.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm"
+  },
+  {
+   "id": 9,
+   "section": "NOTE 2 — EARNINGS PER SHARE",
+   "text": "NOTE 2 — EARNINGS PER SHARE\nBasic earnings per share (“EPS”) is computed based on the weighted average number of shares of common stock outstanding during the period. Diluted EPS is computed based on the weighted average number of shares of common stock plus the effect of dilutive potential common shares outstanding during the period using the treasury stock method. Dilutive potential common shares include outstanding stock options and stock awards.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm"
+  },
+  {
+   "id": 10,
+   "section": "NOTE 7 — PROPERTY AND EQUIPMENT",
+   "text": "Total, net | | $ | 95,641 | | | $ | 74,398\nDuring fiscal years 2023, 2022, and 2021, depreciation expense was $11.0 billion, $12.6 billion, and $9.3 billion, respectively. Depreciation expense declined in fiscal year 2023 due to the change in estimated useful lives of our server and network equipment.\nAs of June 30, 2023, we have committed $13.5 billion for the construction of new buildings, building improvements, and leasehold improvements, primarily related to datacenters.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm"
+  },
+  {
+   "id": 11,
+   "section": "NOTE 8 — BUSINESS COMBINATIONS",
+   "text": "NOTE 8 — BUSINESS COMBINATIONS",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm"
+  },
+  {
+   "id": 12,
+   "section": "NOTE 18 — EMPLOYEE STOCK AND SAVINGS PLANS",
+   "text": "Stock Plans\nStock awards entitle the holder to receive shares of Microsoft common stock as the award vests. Stock awards generally vest over a service period of four years or five years.\nExecutive Incentive Plan\nUnder the Executive Incentive Plan, the Compensation Committee approves stock awards to executive officers and certain senior executives. RSUs generally vest ratably over a service period of four years. PSUs generally vest over a performance period of three years. The number of shares the PSU holder receives is based on the extent to which the corresponding performance goals have been achieved.\nActivity for All Stock Plans\nThe fair value of stock awards was estimated on the date of grant using the following assumptions:",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm"
+  }
+ ]
+}

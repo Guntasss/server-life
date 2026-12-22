@@ -1,0 +1,1719 @@
+{
+ "about": "Reference answers for scoring. The extraction script must never read this folder.",
+ "conventions": {
+  "money": "US dollars; a cut in depreciation or expenses is negative, a gain in income is positive",
+  "new": "takes effect during that fiscal year",
+  "repeated": "took effect before that fiscal year began",
+  "servers/network null": "no reference that this asset changed",
+  "rule": "Compare the effective date with the fiscal year the filing covers.",
+  "announced_early": "takes effect after that fiscal year ends",
+  "sources": "xbrl = SEC tag, the main reference. published = article, weaker, used only where no tag exists or the tags do not show which life came first. filing_text = the filing's own sentence, build group only; it decides when others disagree. No value means no reference."
+ },
+ "published_sources": {
+  "P2": {
+   "title": "theCUBE Research, Breaking Analysis 298, Figure 1",
+   "url": "https://thecuberesearch.com/?p=319364",
+   "read_on": "2026-12-22",
+   "used": "cross-check only",
+   "known_problems": [
+    "Gives Microsoft servers 4 years for 2017-2020; Microsoft's filings say 3",
+    "Gives Alphabet servers 4 years for 2018-2020; XBRL says 3",
+    "Calls Amazon's $3.2 billion cut in depreciation an operating income gain"
+   ]
+  },
+  "P3": {
+   "title": "Data Center Frontier, Sturdier Servers",
+   "url": "https://datacenterfrontier.com/sturdier-servers-cloud-platforms-say-servers-living-longer-saving-billions/",
+   "read_on": "2026-12-22",
+   "used": "cross-check only",
+   "known_problems": [
+    "Calls Alphabet's $2 billion for 2021 operating income; the SEC tag and P4 call it net income",
+    "Says Amazon's changes raised 2021 operating income by $2 billion; the filing says 2020 net income"
+   ]
+  },
+  "P4": {
+   "title": "CIOPages, Big Tech server depreciation",
+   "url": "https://www.ciopages.com/deep-dives/big-tech-server-depreciation",
+   "read_on": "2026-12-23",
+   "last_checked_by_author": "2026-10-25",
+   "strength": "weaker"
+  },
+  "P5": {
+   "title": "American Compute, Server depreciation and Big Tech margins",
+   "url": "https://www.amcompute.com/insights/server-depreciation-and-big-tech-margins",
+   "read_on": "2026-12-23",
+   "strength": "weaker",
+   "known_problems": [
+    "Gives Meta's life before 2025 as 5 years; the SEC tag says 4 to 5",
+    "Leaves out Meta's 2021 change"
+   ]
+  }
+ },
+ "changes": [
+  {
+   "id": "AMZN-2020",
+   "ticker": "AMZN",
+   "effective": "2020-01-01",
+   "effective_sources": [
+    "xbrl"
+   ],
+   "servers": {
+    "old_years": 3,
+    "new_years": 4,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "network": null,
+   "reported_in": {
+    "2019-12-31": {
+     "status": "announced_early",
+     "effects": [
+      {
+       "kind": "expected",
+       "period": "FY2020",
+       "values": {
+        "operating_income": {
+         "value": 2300000000.0,
+         "source": [
+          "filing_text"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "2020-12-31": {
+     "status": "new",
+     "effects": [
+      {
+       "kind": "actual",
+       "period": "FY2020",
+       "values": {
+        "depreciation": {
+         "value": -2700000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "net_income": {
+         "value": 2000000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_basic": {
+         "value": 4.06,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_diluted": {
+         "value": 3.98,
+         "source": [
+          "xbrl"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "2021-12-31": {
+     "status": "repeated",
+     "effects": []
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "AMZN-2022",
+   "ticker": "AMZN",
+   "effective": "2022-01-01",
+   "effective_sources": [
+    "xbrl"
+   ],
+   "servers": {
+    "old_years": 4,
+    "new_years": 5,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "network": {
+    "old_years": 5,
+    "new_years": 6,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "reported_in": {
+    "2021-12-31": {
+     "status": "announced_early",
+     "effects": [
+      {
+       "kind": "expected",
+       "period": "FY2022",
+       "values": {
+        "operating_income": {
+         "value": 3100000000.0,
+         "source": [
+          "xbrl",
+          "filing_text"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "2022-12-31": {
+     "status": "new",
+     "effects": [
+      {
+       "kind": "actual",
+       "period": "FY2022",
+       "values": {
+        "depreciation": {
+         "value": -3600000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "net_income": {
+         "value": 2800000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_basic": {
+         "value": 0.28,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_diluted": {
+         "value": 0.28,
+         "source": [
+          "xbrl"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "2023-12-31": {
+     "status": "repeated",
+     "effects": []
+    }
+   },
+   "notes": "Net loss year: the filing says 'a benefit to net loss', so the net income effect is positive."
+  },
+  {
+   "id": "AMZN-2024",
+   "ticker": "AMZN",
+   "effective": "2024-01-01",
+   "effective_sources": [
+    "xbrl"
+   ],
+   "servers": {
+    "old_years": 5,
+    "new_years": 6,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "network": null,
+   "reported_in": {
+    "2023-12-31": {
+     "status": "announced_early",
+     "effects": [
+      {
+       "kind": "expected",
+       "period": "FY2024",
+       "values": {
+        "operating_income": {
+         "value": 3100000000.0,
+         "source": [
+          "xbrl",
+          "filing_text"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "2024-12-31": {
+     "status": "new",
+     "effects": [
+      {
+       "kind": "actual",
+       "period": "FY2024",
+       "values": {
+        "depreciation": {
+         "value": -3200000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "net_income": {
+         "value": 2500000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_basic": {
+         "value": 0.23,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_diluted": {
+         "value": 0.23,
+         "source": [
+          "xbrl"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "2025-12-31": {
+     "status": "repeated",
+     "effects": []
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "AMZN-2025",
+   "ticker": "AMZN",
+   "effective": "2025-01-01",
+   "effective_sources": [
+    "xbrl"
+   ],
+   "servers": {
+    "old_years": 6,
+    "new_years": 5,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "network": {
+    "old_years": 6,
+    "new_years": 5,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "reported_in": {
+    "2024-12-31": {
+     "status": "announced_early",
+     "effects": [
+      {
+       "kind": "expected",
+       "period": "FY2025",
+       "values": {
+        "operating_income": {
+         "value": -700000000.0,
+         "source": [
+          "filing_text"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "2025-12-31": {
+     "status": "new",
+     "effects": [
+      {
+       "kind": "actual",
+       "period": "FY2025",
+       "values": {
+        "depreciation": {
+         "value": 1400000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "net_income": {
+         "value": -1000000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_basic": {
+         "value": -0.1,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_diluted": {
+         "value": -0.1,
+         "source": [
+          "xbrl"
+         ]
+        }
+       }
+      }
+     ]
+    }
+   },
+   "notes": "Covers a subset of servers and network equipment. Early retirements in the same filing are a separate item, not a life change. FY2024 forecast of -$0.7 billion: the data label (net income) doesn't match the sentence (operating income). The sentence is used and the label is not counted as backing."
+  },
+  {
+   "id": "MSFT-2020",
+   "ticker": "MSFT",
+   "effective": "2020-07-01",
+   "effective_sources": [
+    "xbrl"
+   ],
+   "servers": {
+    "old_years": 3,
+    "new_years": 4,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "network": {
+    "old_years": 2,
+    "new_years": 4,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "reported_in": {
+    "2020-06-30": {
+     "status": "announced_early",
+     "effects": [
+      {
+       "kind": "expected",
+       "period": "FY2021",
+       "values": {
+        "operating_income": {
+         "value": 2700000000.0,
+         "source": [
+          "filing_text"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "2021-06-30": {
+     "status": "new",
+     "effects": [
+      {
+       "kind": "actual",
+       "period": "FY2021",
+       "values": {
+        "operating_income": {
+         "value": 2700000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "net_income": {
+         "value": 2300000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_basic": {
+         "value": 0.3,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_diluted": {
+         "value": 0.3,
+         "source": [
+          "xbrl"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "2022-06-30": {
+     "status": "repeated",
+     "effects": []
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "MSFT-2022",
+   "ticker": "MSFT",
+   "effective": "2022-07-01",
+   "effective_sources": [
+    "xbrl"
+   ],
+   "servers": {
+    "old_years": 4,
+    "new_years": 6,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "network": {
+    "old_years": 4,
+    "new_years": 6,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "reported_in": {
+    "2022-06-30": {
+     "status": "announced_early",
+     "effects": [
+      {
+       "kind": "expected",
+       "period": "FY2023",
+       "values": {
+        "operating_income": {
+         "value": 3700000000.0,
+         "source": [
+          "filing_text"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "2023-06-30": {
+     "status": "new",
+     "effects": [
+      {
+       "kind": "actual",
+       "period": "FY2023",
+       "values": {
+        "operating_income": {
+         "value": 3700000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "net_income": {
+         "value": 3000000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_basic": {
+         "value": 0.4,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_diluted": {
+         "value": 0.4,
+         "source": [
+          "xbrl"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "2024-06-30": {
+     "status": "repeated",
+     "effects": []
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "META-2021",
+   "ticker": "META",
+   "effective": "2021",
+   "effective_sources": [],
+   "servers": {
+    "old_years": 3,
+    "new_years": 4,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "network": {
+    "old_years": 3,
+    "new_years": 4,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "reported_in": {
+    "2021-12-31": {
+     "status": "new",
+     "effects": [
+      {
+       "kind": "actual",
+       "period": "FY2021",
+       "values": {
+        "depreciation": {
+         "value": -620000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "net_income": {
+         "value": 516000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_diluted": {
+         "value": 0.18,
+         "source": [
+          "xbrl"
+         ]
+        }
+       }
+      }
+     ]
+    }
+   },
+   "notes": "The SEC tag covers servers and network assets and is used. Confirm in the filing after the lock."
+  },
+  {
+   "id": "META-2022-Q2",
+   "ticker": "META",
+   "effective": "2022-Q2",
+   "effective_sources": [
+    "xbrl"
+   ],
+   "servers": {
+    "old_years": 4,
+    "new_years": 4.5,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "network": {
+    "old_years": 4,
+    "new_years": 4.5,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "reported_in": {
+    "2022-12-31": {
+     "status": "new",
+     "effects": [
+      {
+       "kind": "actual",
+       "period": "FY2022, both 2022 steps together",
+       "values": {
+        "depreciation": {
+         "value": -860000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "net_income": {
+         "value": 693000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_diluted": {
+         "value": 0.26,
+         "source": [
+          "xbrl"
+         ]
+        }
+       }
+      }
+     ]
+    }
+   },
+   "notes": "The effect is for this and the Q4 step together and must be counted once. The tags and both articles show two steps."
+  },
+  {
+   "id": "META-2022-Q4",
+   "ticker": "META",
+   "effective": "2022-Q4",
+   "effective_sources": [
+    "xbrl"
+   ],
+   "servers": {
+    "old_years": 4.5,
+    "new_years": 5,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "network": {
+    "old_years": 4.5,
+    "new_years": 5,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "reported_in": {
+    "2022-12-31": {
+     "status": "new",
+     "effects": [
+      {
+       "kind": "actual",
+       "period": "FY2022, both 2022 steps together",
+       "values": {
+        "depreciation": {
+         "value": -860000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "net_income": {
+         "value": 693000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_diluted": {
+         "value": 0.26,
+         "source": [
+          "xbrl"
+         ]
+        }
+       }
+      }
+     ]
+    }
+   },
+   "notes": "See META-2022-Q2."
+  },
+  {
+   "id": "META-2025",
+   "ticker": "META",
+   "effective": "2025-01",
+   "effective_sources": [
+    "xbrl"
+   ],
+   "servers": {
+    "old_years": "4-5",
+    "new_years": 5.5,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "network": {
+    "old_years": "4-5",
+    "new_years": 5.5,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "reported_in": {
+    "2024-12-31": {
+     "status": "announced_early",
+     "effects": []
+    },
+    "2025-12-31": {
+     "status": "new",
+     "effects": [
+      {
+       "kind": "actual",
+       "period": "FY2025",
+       "values": {
+        "depreciation": {
+         "value": -2920000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "net_income": {
+         "value": 2590000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_diluted": {
+         "value": 1.0,
+         "source": [
+          "xbrl"
+         ]
+        }
+       }
+      }
+     ]
+    }
+   },
+   "notes": "Tag date is 29 January 2025. P5 gives the old life as 5 years; the tag gives 4 to 5 and is used."
+  },
+  {
+   "id": "GOOGL-2021",
+   "ticker": "GOOGL",
+   "effective": "2021-01",
+   "effective_sources": [
+    "xbrl"
+   ],
+   "servers": {
+    "old_years": 3,
+    "new_years": 4,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "network": {
+    "old_years": 3,
+    "new_years": 5,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "reported_in": {
+    "2020-12-31": {
+     "status": "announced_early",
+     "effects": []
+    },
+    "2021-12-31": {
+     "status": "new",
+     "effects": [
+      {
+       "kind": "actual",
+       "period": "FY2021",
+       "values": {
+        "depreciation": {
+         "value": -2600000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "net_income": {
+         "value": 2000000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_basic": {
+         "value": 3.02,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_diluted": {
+         "value": 2.98,
+         "source": [
+          "xbrl"
+         ]
+        }
+       }
+      }
+     ]
+    }
+   },
+   "notes": "P3 calls the $2.0 billion operating income; the tag and P4 call it net income. The tag is used."
+  },
+  {
+   "id": "GOOGL-2023",
+   "ticker": "GOOGL",
+   "effective": "2023-01",
+   "effective_sources": [
+    "xbrl"
+   ],
+   "servers": {
+    "old_years": 4,
+    "new_years": 6,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "network": {
+    "old_years": 5,
+    "new_years": 6,
+    "source": [
+     "xbrl"
+    ]
+   },
+   "reported_in": {
+    "2022-12-31": {
+     "status": "announced_early",
+     "effects": []
+    },
+    "2023-12-31": {
+     "status": "new",
+     "effects": [
+      {
+       "kind": "actual",
+       "period": "FY2023",
+       "values": {
+        "depreciation": {
+         "value": -3900000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "net_income": {
+         "value": 3000000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_basic": {
+         "value": 0.24,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "eps_diluted": {
+         "value": 0.24,
+         "source": [
+          "xbrl"
+         ]
+        }
+       }
+      }
+     ]
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "ORCL-2022",
+   "ticker": "ORCL",
+   "effective": "2022-06",
+   "effective_sources": [
+    "published:P4"
+   ],
+   "servers": {
+    "old_years": 4,
+    "new_years": 5,
+    "source": [
+     "published:P4",
+     "published:P5"
+    ]
+   },
+   "network": null,
+   "reported_in": {
+    "2023-05-31": {
+     "status": "new",
+     "effects": [
+      {
+       "kind": "actual",
+       "period": "FY2023",
+       "values": {
+        "operating_expenses": {
+         "value": -434000000.0,
+         "source": [
+          "xbrl"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "2024-05-31": {
+     "status": "repeated",
+     "effects": []
+    },
+    "2025-05-31": {
+     "status": "repeated",
+     "effects": []
+    }
+   },
+   "notes": "Lives and date come from published articles only. The tag gives the cut in operating expenses. P4 places the step at the start of the fiscal year, June 2022."
+  },
+  {
+   "id": "ORCL-2024",
+   "ticker": "ORCL",
+   "effective": "2024-06",
+   "effective_sources": [
+    "published:P4"
+   ],
+   "servers": {
+    "old_years": 5,
+    "new_years": 6,
+    "source": [
+     "xbrl",
+     "published:P4",
+     "published:P5"
+    ]
+   },
+   "network": {
+    "old_years": 5,
+    "new_years": 6,
+    "source": [
+     "xbrl",
+     "published:P4",
+     "published:P5"
+    ]
+   },
+   "reported_in": {
+    "2025-05-31": {
+     "status": "new",
+     "effects": [
+      {
+       "kind": "actual",
+       "period": "FY2025",
+       "values": {
+        "operating_expenses": {
+         "value": -733000000.0,
+         "source": [
+          "xbrl"
+         ]
+        },
+        "net_income": {
+         "value": 573000000.0,
+         "source": [
+          "published:P4"
+         ]
+        }
+       }
+      }
+     ]
+    }
+   },
+   "notes": "Tags give 5 and 6 years on the same date (31 August 2024), not which came first; the order comes from the articles. Net income comes from P4 only. Per-share effect: no reference."
+  },
+  {
+   "id": "CRWV-2023",
+   "ticker": "CRWV",
+   "effective": "2023-01-01",
+   "effective_sources": [
+    "xbrl"
+   ],
+   "servers": {
+    "old_years": 5,
+    "new_years": 6,
+    "source": [
+     "xbrl",
+     "published:P4",
+     "published:P5"
+    ]
+   },
+   "network": null,
+   "reported_in": {
+    "2025-12-31": {
+     "status": "repeated",
+     "effects": [
+      {
+       "kind": "actual",
+       "period": "FY2023",
+       "values": {
+        "total_expenses": {
+         "value": -20000000.0,
+         "source": [
+          "published:P4"
+         ]
+        }
+       }
+      }
+     ]
+    }
+   },
+   "notes": "Shown for reference in the story. Tags give 5 and 6 years on the same date, not which came first; the order and the effect come from P4. The assets are data center computing equipment."
+  }
+ ],
+ "filings": [
+  {
+   "ticker": "AMZN",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2016-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": "filing_text",
+   "announced_early_changes": [],
+   "reference": "no_change"
+  },
+  {
+   "ticker": "AMZN",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2017-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": "xbrl",
+   "announced_early_changes": [],
+   "reference": "no_change"
+  },
+  {
+   "ticker": "AMZN",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2018-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": "xbrl",
+   "announced_early_changes": [],
+   "reference": "no_change"
+  },
+  {
+   "ticker": "AMZN",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2019-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [
+    "AMZN-2020"
+   ],
+   "reference": "change"
+  },
+  {
+   "ticker": "AMZN",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2020-12-31",
+   "new_changes": [
+    "AMZN-2020"
+   ],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "change"
+  },
+  {
+   "ticker": "AMZN",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2021-12-31",
+   "new_changes": [],
+   "repeated_changes": [
+    "AMZN-2020"
+   ],
+   "no_change_source": null,
+   "announced_early_changes": [
+    "AMZN-2022"
+   ],
+   "reference": "change"
+  },
+  {
+   "ticker": "AMZN",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2022-12-31",
+   "new_changes": [
+    "AMZN-2022"
+   ],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "change"
+  },
+  {
+   "ticker": "AMZN",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2023-12-31",
+   "new_changes": [],
+   "repeated_changes": [
+    "AMZN-2022"
+   ],
+   "no_change_source": null,
+   "announced_early_changes": [
+    "AMZN-2024"
+   ],
+   "reference": "change"
+  },
+  {
+   "ticker": "AMZN",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2024-12-31",
+   "new_changes": [
+    "AMZN-2024"
+   ],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [
+    "AMZN-2025"
+   ],
+   "reference": "change"
+  },
+  {
+   "ticker": "AMZN",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2025-12-31",
+   "new_changes": [
+    "AMZN-2025"
+   ],
+   "repeated_changes": [
+    "AMZN-2024"
+   ],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "change"
+  },
+  {
+   "ticker": "AMZN",
+   "group": "build",
+   "form": "10-Q",
+   "period_end": "2026-09-30",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "MSFT",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2016-06-30",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": "filing_text",
+   "announced_early_changes": [],
+   "reference": "no_change"
+  },
+  {
+   "ticker": "MSFT",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2017-06-30",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": "xbrl",
+   "announced_early_changes": [],
+   "reference": "no_change"
+  },
+  {
+   "ticker": "MSFT",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2018-06-30",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": "xbrl",
+   "announced_early_changes": [],
+   "reference": "no_change"
+  },
+  {
+   "ticker": "MSFT",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2019-06-30",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": "xbrl",
+   "announced_early_changes": [],
+   "reference": "no_change"
+  },
+  {
+   "ticker": "MSFT",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2020-06-30",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [
+    "MSFT-2020"
+   ],
+   "reference": "change"
+  },
+  {
+   "ticker": "MSFT",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2021-06-30",
+   "new_changes": [
+    "MSFT-2020"
+   ],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "change"
+  },
+  {
+   "ticker": "MSFT",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2022-06-30",
+   "new_changes": [],
+   "repeated_changes": [
+    "MSFT-2020"
+   ],
+   "no_change_source": null,
+   "announced_early_changes": [
+    "MSFT-2022"
+   ],
+   "reference": "change"
+  },
+  {
+   "ticker": "MSFT",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2023-06-30",
+   "new_changes": [
+    "MSFT-2022"
+   ],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "change"
+  },
+  {
+   "ticker": "MSFT",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2024-06-30",
+   "new_changes": [],
+   "repeated_changes": [
+    "MSFT-2022"
+   ],
+   "no_change_source": "xbrl",
+   "announced_early_changes": [],
+   "reference": "no_change"
+  },
+  {
+   "ticker": "MSFT",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2025-06-30",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": "xbrl",
+   "announced_early_changes": [],
+   "reference": "no_change"
+  },
+  {
+   "ticker": "MSFT",
+   "group": "build",
+   "form": "10-K",
+   "period_end": "2026-06-30",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": "xbrl",
+   "announced_early_changes": [],
+   "reference": "no_change"
+  },
+  {
+   "ticker": "MSFT",
+   "group": "build",
+   "form": "10-Q",
+   "period_end": "2026-09-30",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "META",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2016-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "META",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2017-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "META",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2018-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "META",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2019-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "META",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2020-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "META",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2021-12-31",
+   "new_changes": [
+    "META-2021"
+   ],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "change"
+  },
+  {
+   "ticker": "META",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2022-12-31",
+   "new_changes": [
+    "META-2022-Q2",
+    "META-2022-Q4"
+   ],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "change"
+  },
+  {
+   "ticker": "META",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2023-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": "xbrl",
+   "announced_early_changes": [],
+   "reference": "no_change"
+  },
+  {
+   "ticker": "META",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2024-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [
+    "META-2025"
+   ],
+   "reference": "change"
+  },
+  {
+   "ticker": "META",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2025-12-31",
+   "new_changes": [
+    "META-2025"
+   ],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "change"
+  },
+  {
+   "ticker": "META",
+   "group": "test",
+   "form": "10-Q",
+   "period_end": "2026-09-30",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "GOOGL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2016-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "GOOGL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2017-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "GOOGL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2018-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "GOOGL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2019-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": "xbrl",
+   "announced_early_changes": [],
+   "reference": "no_change"
+  },
+  {
+   "ticker": "GOOGL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2020-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [
+    "GOOGL-2021"
+   ],
+   "reference": "change"
+  },
+  {
+   "ticker": "GOOGL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2021-12-31",
+   "new_changes": [
+    "GOOGL-2021"
+   ],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "change"
+  },
+  {
+   "ticker": "GOOGL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2022-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [
+    "GOOGL-2023"
+   ],
+   "reference": "change"
+  },
+  {
+   "ticker": "GOOGL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2023-12-31",
+   "new_changes": [
+    "GOOGL-2023"
+   ],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "change"
+  },
+  {
+   "ticker": "GOOGL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2024-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": "xbrl",
+   "announced_early_changes": [],
+   "reference": "no_change"
+  },
+  {
+   "ticker": "GOOGL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2025-12-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": "xbrl",
+   "announced_early_changes": [],
+   "reference": "no_change"
+  },
+  {
+   "ticker": "GOOGL",
+   "group": "test",
+   "form": "10-Q",
+   "period_end": "2026-09-30",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "ORCL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2016-05-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "ORCL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2017-05-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "ORCL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2018-05-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "ORCL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2019-05-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "ORCL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2020-05-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "ORCL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2021-05-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "ORCL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2022-05-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "ORCL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2023-05-31",
+   "new_changes": [
+    "ORCL-2022"
+   ],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "change"
+  },
+  {
+   "ticker": "ORCL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2024-05-31",
+   "new_changes": [],
+   "repeated_changes": [
+    "ORCL-2022"
+   ],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "ORCL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2025-05-31",
+   "new_changes": [
+    "ORCL-2024"
+   ],
+   "repeated_changes": [
+    "ORCL-2022"
+   ],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "change"
+  },
+  {
+   "ticker": "ORCL",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2026-05-31",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "ORCL",
+   "group": "test",
+   "form": "10-Q",
+   "period_end": "2026-11-30",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": "xbrl",
+   "announced_early_changes": [],
+   "reference": "no_change"
+  },
+  {
+   "ticker": "CRWV",
+   "group": "test",
+   "form": "10-K",
+   "period_end": "2025-12-31",
+   "new_changes": [],
+   "repeated_changes": [
+    "CRWV-2023"
+   ],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  },
+  {
+   "ticker": "CRWV",
+   "group": "test",
+   "form": "10-Q",
+   "period_end": "2026-09-30",
+   "new_changes": [],
+   "repeated_changes": [],
+   "no_change_source": null,
+   "announced_early_changes": [],
+   "reference": "not_scored"
+  }
+ ]
+}

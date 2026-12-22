@@ -1,0 +1,40 @@
+{
+ "filing": "AMZN_2026-09-30_10-Q",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "time": "2026-12-22T18:35:55+00:00",
+ "usd": 0.02018,
+ "usage": {
+  "input_tokens": 4950,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 19
+ },
+ "stop_reason": "end_turn",
+ "problems": [],
+ "answer": {
+  "stated_lives": [],
+  "changes": []
+ },
+ "raw": "{\"stated_lives\":[],\"changes\":[]}",
+ "passages": [
+  {
+   "id": 1,
+   "section": "Note 1 — ACCOUNTING POLICIES AND SUPPLEMENTAL DISCLOSURES",
+   "text": "Use of Estimates\nThe preparation of financial statements in conformity with GAAP requires estimates and assumptions that affect the reported amounts of assets and liabilities, revenues and expenses, and related disclosures of contingent liabilities in the consolidated financial statements and accompanying notes. Estimates are used for, but not limited to, collectability of receivables, commitments and contingencies, impairment of property and equipment and operating leases, income taxes, inventory valuation, self-insurance liabilities, stock-based compensation forfeiture rates, the determination of when to capitalize certain costs relating to new products or service offerings, useful lives of equipment, valuation and impairment of investments, valuation of acquired intangibles and goodwill, valuation of derivative instruments, vendor funding, and viewing patterns of capitalized video content. Actual results could differ materially from these estimates. We review the useful lives of equipment on an ongoing basis.\nSupplemental Cash Flow Information\nThe following table shows supplemental cash flow information (in millions):",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+  },
+  {
+   "id": 2,
+   "section": "Note 1 — ACCOUNTING POLICIES AND SUPPLEMENTAL DISCLOSURES",
+   "text": "Unearned Revenue\nUnearned revenue is recorded when payments are received or due in advance of performing our service obligations and is recognized over the service period. Unearned revenue primarily relates to prepayments of AWS services and Amazon Prime memberships. Our total unearned revenue as of December 31, 2025 was $25.0 billion, of which $18.1 billion was recognized as revenue during the nine months ended September 30, 2026. Included in “Other long-term liabilities” on our consolidated balance sheets was $4.4 billion and $6.5 billion of unearned revenue as of December 31, 2025 and September 30, 2026.\nAdditionally, we have performance obligations, primarily related to AWS, associated with commitments in customer contracts for future services that we expect to fulfill but have not yet been recognized in our financial statements. For contracts with original terms that exceed one year, those commitments not yet recognized were estimated to be approximately $578 billion as of September 30, 2026. The weighted-average remaining life of our long-term contracts is 6.1 years. The amount and timing of revenue recognition will be driven by customer usage and our performance in accordance with contractual obligations, which can extend beyond the original contractual duration and commitment.\nIn Q1 2026, AWS and OpenAI Group PBC (“OpenAI”) announced an expansion of the existing $38.0 billion multi-year commitment and commercial arrangement with OpenAI by $100.0 billion over 8.0 years, which includes contractual obligations related to the performance of AWS chips.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+  },
+  {
+   "id": 3,
+   "section": "Item 2. Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+   "text": "Certain foreign subsidiary earnings and losses are subject to current U.S. taxation and the subsequent repatriation of those earnings is not subject to tax in the U.S. We intend to invest substantially all of our foreign subsidiary earnings, as well as our capital in our foreign subsidiaries, indefinitely outside of the U.S. in those jurisdictions in which we would incur significant, additional costs upon repatriation of such amounts.\nOur U.S. taxable income is reduced by accelerated depreciation deductions and the amortization of previously capitalized research and development costs. U.S. tax rules provide for enhanced accelerated depreciation deductions by allowing the election of full expensing of qualified property, as well as various alternatives for amortizing previously capitalized research and development costs. The 2026 Notice, which applied retroactively to 2025, is expected to result in a significant decrease of 2024 and 2025 cash taxes paid. Cash paid for U.S. (federal and state) and foreign income taxes (net of refunds) totaled $1.1 billion and $1.3 billion for Q3 2025 and Q3 2026, and $6.8 billion and $5.3 billion for the nine months ended September 30, 2025 and 2026.\nAs of December 31, 2025 and September 30, 2026, restricted cash, cash equivalents, and marketable securities were $3.3 billion and $2.9 billion. See Item 1 of Part I, “Financial Statements — Note 4 — Commitments and Contingencies” and “Financial Statements — Note 5 — Debt” for additional discussion of our principal contractual commitments, as well as our pledged assets. Additionally, we have purchase obligations and open purchase orders, including for inventory and capital expenditures, that support normal operations and are primarily due in the next twelve months. These purchase obligations and open purchase orders are generally cancellable in full or in part through the contractual provisions.\nWe believe that cash flows generated from operations and our cash, cash equivalents, and marketable securities balances, as well as our borrowing arrangements and other financing activities, will be sufficient to meet our anticipated operating cash needs for at least the next twelve months. However, any projections of future cash needs and cash flows are subject to substantial uncertainty. See Item 1A of Part II, “Risk Factors.” We continually evaluate opportunities to sell additional equity or debt securities, obtain credit facilities, obtain finance and operating lease arrangements, enter into financing obligations, repurchase common stock, pay dividends, repurchase, refinance, or otherwise restructure our debt, or access capital through other financing arrangements for strategic reasons or to further strengthen our financial position.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+  }
+ ]
+}

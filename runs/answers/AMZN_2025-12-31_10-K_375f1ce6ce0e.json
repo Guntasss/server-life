@@ -1,0 +1,164 @@
+{
+ "filing": "AMZN_2025-12-31_10-K",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "time": "2026-12-22T19:13:05+00:00",
+ "usd": 0.062372,
+ "usage": {
+  "input_tokens": 8358,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 1447
+ },
+ "stop_reason": "end_turn",
+ "problems": [],
+ "answer": {
+  "stated_lives": [
+   {
+    "asset": "servers",
+    "min_years": 5.0,
+    "max_years": 6.0,
+    "quote": "Servers and networking equipment | | Five to six years (1)",
+    "passage": 4
+   },
+   {
+    "asset": "network equipment",
+    "min_years": 5.0,
+    "max_years": 6.0,
+    "quote": "Servers and networking equipment | | Five to six years (1)",
+    "passage": 4
+   }
+  ],
+  "changes": [
+   {
+    "effective_date": "2025-01-01",
+    "timing": "new",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 6.0,
+      "old_max_years": 6.0,
+      "new_min_years": 5.0,
+      "new_max_years": 5.0
+     },
+     {
+      "asset": "network equipment",
+      "old_min_years": 6.0,
+      "old_max_years": 6.0,
+      "new_min_years": 5.0,
+      "new_max_years": 5.0
+     }
+    ],
+    "only_some_of_the_assets": true,
+    "reason": "The shorter useful lives are due to the increased pace of technology development, particularly in the area of artificial intelligence and machine learning.",
+    "quote": "Effective January 1, 2025 we changed our estimate of the useful lives of a subset of our servers and networking equipment from six years to five years.",
+    "passage": 2,
+    "effects": [
+     {
+      "measure": "depreciation",
+      "direction": "increase",
+      "amount_text": "$1.4 billion",
+      "amount": 1400000000.0,
+      "kind": "actual",
+      "period": "year ended December 31, 2025",
+      "quote": "The effect of this change in estimate for the year ended December 31, 2025, based on servers and networking equipment that were included in “Property and equipment, net” as of December 31, 2024 and those acquired during the year ended December 31, 2025, was an increase in depreciation and amortization expense of $1.4 billion and a reduction in net income of $1.0 billion, or $0.10 per basic share and $0.10 per diluted share, which primarily impacted our AWS segment.",
+      "passage": 2
+     },
+     {
+      "measure": "net income",
+      "direction": "decrease",
+      "amount_text": "$1.0 billion",
+      "amount": 1000000000.0,
+      "kind": "actual",
+      "period": "year ended December 31, 2025",
+      "quote": "The effect of this change in estimate for the year ended December 31, 2025, based on servers and networking equipment that were included in “Property and equipment, net” as of December 31, 2024 and those acquired during the year ended December 31, 2025, was an increase in depreciation and amortization expense of $1.4 billion and a reduction in net income of $1.0 billion, or $0.10 per basic share and $0.10 per diluted share, which primarily impacted our AWS segment.",
+      "passage": 2
+     },
+     {
+      "measure": "basic earnings per share",
+      "direction": "decrease",
+      "amount_text": "$0.10",
+      "amount": 0.1,
+      "kind": "actual",
+      "period": "year ended December 31, 2025",
+      "quote": "The effect of this change in estimate for the year ended December 31, 2025, based on servers and networking equipment that were included in “Property and equipment, net” as of December 31, 2024 and those acquired during the year ended December 31, 2025, was an increase in depreciation and amortization expense of $1.4 billion and a reduction in net income of $1.0 billion, or $0.10 per basic share and $0.10 per diluted share, which primarily impacted our AWS segment.",
+      "passage": 2
+     },
+     {
+      "measure": "diluted earnings per share",
+      "direction": "decrease",
+      "amount_text": "$0.10",
+      "amount": 0.1,
+      "kind": "actual",
+      "period": "year ended December 31, 2025",
+      "quote": "The effect of this change in estimate for the year ended December 31, 2025, based on servers and networking equipment that were included in “Property and equipment, net” as of December 31, 2024 and those acquired during the year ended December 31, 2025, was an increase in depreciation and amortization expense of $1.4 billion and a reduction in net income of $1.0 billion, or $0.10 per basic share and $0.10 per diluted share, which primarily impacted our AWS segment.",
+      "passage": 2
+     }
+    ]
+   },
+   {
+    "effective_date": "2024-01-01",
+    "timing": "repeated",
+    "assets": [
+     {
+      "asset": "servers",
+      "old_min_years": 5.0,
+      "old_max_years": 5.0,
+      "new_min_years": 6.0,
+      "new_max_years": 6.0
+     }
+    ],
+    "only_some_of_the_assets": false,
+    "reason": null,
+    "quote": "(1)Effective January 1, 2024, we changed our estimate of the useful lives for our servers from five to six years, and effective January 1, 2025, we changed our estimate of the useful lives of a subset of our servers and networking equipment from six to five years.",
+    "passage": 4,
+    "effects": []
+   }
+  ]
+ },
+ "raw": "{\"stated_lives\":[{\"asset\":\"servers\",\"min_years\":5,\"max_years\":6,\"quote\":\"Servers and networking equipment | | Five to six years (1)\",\"passage\":4},{\"asset\":\"network equipment\",\"min_years\":5,\"max_years\":6,\"quote\":\"Servers and networking equipment | | Five to six years (1)\",\"passage\":4}],\"changes\":[{\"effective_date\":\"2025-01-01\",\"timing\":\"new\",\"assets\":[{\"asset\":\"servers\",\"old_min_years\":6,\"old_max_years\":6,\"new_min_years\":5,\"new_max_years\":5},{\"asset\":\"network equipment\",\"old_min_years\":6,\"old_max_years\":6,\"new_min_years\":5,\"new_max_years\":5}],\"only_some_of_the_assets\":true,\"reason\":\"The shorter useful lives are due to the increased pace of technology development, particularly in the area of artificial intelligence and machine learning.\",\"quote\":\"Effective January 1, 2025 we changed our estimate of the useful lives of a subset of our servers and networking equipment from six years to five years.\",\"passage\":2,\"effects\":[{\"measure\":\"depreciation\",\"direction\":\"increase\",\"amount_text\":\"$1.4 billion\",\"amount\":1400000000,\"kind\":\"actual\",\"period\":\"year ended December 31, 2025\",\"quote\":\"The effect of this change in estimate for the year ended December 31, 2025, based on servers and networking equipment that were included in “Property and equipment, net” as of December 31, 2024 and those acquired during the year ended December 31, 2025, was an increase in depreciation and amortization expense of $1.4 billion and a reduction in net income of $1.0 billion, or $0.10 per basic share and $0.10 per diluted share, which primarily impacted our AWS segment.\",\"passage\":2},{\"measure\":\"net income\",\"direction\":\"decrease\",\"amount_text\":\"$1.0 billion\",\"amount\":1000000000,\"kind\":\"actual\",\"period\":\"year ended December 31, 2025\",\"quote\":\"The effect of this change in estimate for the year ended December 31, 2025, based on servers and networking equipment that were included in “Property and equipment, net” as of December 31, 2024 and those acquired during the year ended December 31, 2025, was an increase in depreciation and amortization expense of $1.4 billion and a reduction in net income of $1.0 billion, or $0.10 per basic share and $0.10 per diluted share, which primarily impacted our AWS segment.\",\"passage\":2},{\"measure\":\"basic earnings per share\",\"direction\":\"decrease\",\"amount_text\":\"$0.10\",\"amount\":0.10,\"kind\":\"actual\",\"period\":\"year ended December 31, 2025\",\"quote\":\"The effect of this change in estimate for the year ended December 31, 2025, based on servers and networking equipment that were included in “Property and equipment, net” as of December 31, 2024 and those acquired during the year ended December 31, 2025, was an increase in depreciation and amortization expense of $1.4 billion and a reduction in net income of $1.0 billion, or $0.10 per basic share and $0.10 per diluted share, which primarily impacted our AWS segment.\",\"passage\":2},{\"measure\":\"diluted earnings per share\",\"direction\":\"decrease\",\"amount_text\":\"$0.10\",\"amount\":0.10,\"kind\":\"actual\",\"period\":\"year ended December 31, 2025\",\"quote\":\"The effect of this change in estimate for the year ended December 31, 2025, based on servers and networking equipment that were included in “Property and equipment, net” as of December 31, 2024 and those acquired during the year ended December 31, 2025, was an increase in depreciation and amortization expense of $1.4 billion and a reduction in net income of $1.0 billion, or $0.10 per basic share and $0.10 per diluted share, which primarily impacted our AWS segment.\",\"passage\":2}]},{\"effective_date\":\"2024-01-01\",\"timing\":\"repeated\",\"assets\":[{\"asset\":\"servers\",\"old_min_years\":5,\"old_max_years\":5,\"new_min_years\":6,\"new_max_years\":6}],\"only_some_of_the_assets\":false,\"reason\":null,\"quote\":\"(1)Effective January 1, 2024, we changed our estimate of the useful lives for our servers from five to six years, and effective January 1, 2025, we changed our estimate of the useful lives of a subset of our servers and networking equipment from six to five years.\",\"passage\":4,\"effects\":[]}]}",
+ "passages": [
+  {
+   "id": 1,
+   "section": "Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+   "text": "As of December 31, 2025, cash, cash equivalents, and marketable securities held by foreign subsidiaries were $7.1 billion. We intend to invest substantially all of our foreign subsidiary earnings, as well as our capital in our foreign subsidiaries, indefinitely outside of the U.S. in those jurisdictions in which we would incur significant, additional costs upon repatriation of such amounts.\nOur U.S. taxable income is reduced by accelerated depreciation deductions and the resulting U.S. tax liability is reduced by tax credits, primarily related to the U.S. federal research and development credit. The One Big Beautiful Bill Act of 2025 (the “2025 Tax Act”) made changes to the U.S. corporate income tax, including reinstating the option to claim 100% accelerated depreciation deductions on qualified property, with retroactive application beginning January 20, 2025 and immediate expensing of domestic research and development costs, with retroactive application beginning January 1, 2025. The 2025 Tax Act significantly decreased our cash taxes in 2025. Cash paid for U.S. (federal and state) and foreign income taxes (net of refunds) totaled $12.3 billion and $8.3 billion for 2024 and 2025. We expect the 2025 Tax Act to have a similar effect on our cash taxes in 2026. See Item 8 of Part II, “Financial Statements and Supplementary Data — Note 9 — Income Taxes” for additional cash taxes paid information.\nAs of December 31, 2024 and 2025, restricted cash, cash equivalents, and marketable securities were $3.5 billion and $3.3 billion. See Item 8 of Part II, “Financial Statements and Supplementary Data — Note 6 — Debt” and “Financial Statements and Supplementary Data — Note 7 — Commitments and Contingencies” for additional discussion of our principal contractual commitments, as well as our pledged assets. Additionally, we have purchase obligations and open purchase orders, including for inventory and capital expenditures, that support normal operations and are primarily due in the next twelve months. These purchase obligations and open purchase orders are generally cancellable in full or in part through the contractual provisions.\nWe believe that cash flows generated from operations and our cash, cash equivalents, and marketable securities balances, as well as our borrowing arrangements, will be sufficient to meet our anticipated operating cash needs for at least the next twelve months. However, any projections of future cash needs and cash flows are subject to substantial uncertainty. See Item 1A of Part I, “Risk Factors.” We continually evaluate opportunities to sell additional equity or debt securities, obtain credit facilities, obtain finance and operating lease arrangements, enter into financing obligations, repurchase common stock, pay dividends, repurchase, refinance, or otherwise restructure our debt, or access capital through other financing arrangements for strategic reasons or to further strengthen our financial position.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+  },
+  {
+   "id": 2,
+   "section": "Note 1 — DESCRIPTION OF BUSINESS, ACCOUNTING POLICIES, AND SUPPLEMENTAL DISCLOSURES",
+   "text": "Use of Estimates\nThe preparation of financial statements in conformity with GAAP requires estimates and assumptions that affect the reported amounts of assets and liabilities, revenues and expenses, and related disclosures of contingent liabilities in the consolidated financial statements and accompanying notes. Estimates are used for, but not limited to, collectability of receivables, commitments and contingencies, impairment of property and equipment and operating leases, income taxes, inventory valuation, self-insurance liabilities, stock-based compensation forfeiture rates, the determination of when to capitalize certain costs relating to new products or service offerings, useful lives of equipment, valuation and impairment of investments, valuation of acquired intangibles and goodwill, valuation of derivative instruments, vendor funding, and viewing patterns of capitalized video content. Actual results could differ materially from these estimates. We review the useful lives of equipment on an ongoing basis.\nEffective January 1, 2025 we changed our estimate of the useful lives of a subset of our servers and networking equipment from six years to five years. The shorter useful lives are due to the increased pace of technology development, particularly in the area of artificial intelligence and machine learning. The effect of this change in estimate for the year ended December 31, 2025, based on servers and networking equipment that were included in “Property and equipment, net” as of December 31, 2024 and those acquired during the year ended December 31, 2025, was an increase in depreciation and amortization expense of $1.4 billion and a reduction in net income of $1.0 billion, or $0.10 per basic share and $0.10 per diluted share, which primarily impacted our AWS segment.\nDuring Q3 2025, we recorded $2.5 billion of expense related to the settlement of a lawsuit with the FTC. This charge was recorded in “Other operating expense (income), net” and impacted our North America segment.\nDuring Q4 2025, we recorded $2.4 billion of expense related to settlements of a lawsuit and tax disputes, severance costs, and asset impairments. Of this total, $1.1 billion related to the resolution of tax disputes associated with our stores business in Italy, and the settlement of a lawsuit, recorded primarily in “Other operating expense (income), net” and “Fulfillment,” and primarily impacted our International segment.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+  },
+  {
+   "id": 3,
+   "section": "Note 1 — DESCRIPTION OF BUSINESS, ACCOUNTING POLICIES, AND SUPPLEMENTAL DISCLOSURES",
+   "text": "Stock-Based Compensation\nCompensation cost for all equity-classified stock awards expected to vest is measured at fair value on the date of grant and recognized over the service period. The fair value of restricted stock units is determined based on the number of shares granted and the quoted price of our common stock. Such value is recognized as expense over the service period, net of estimated forfeitures, using the accelerated method. Under this method, approximately 50% of the grant date fair value is recognized as expense in the first year of grant for the majority of our stock-based compensation awards. The accelerated method also adds a higher level of sensitivity and complexity in estimating forfeitures. If an award is forfeited early in its life, the adjustment to compensation expense is much greater under an accelerated method than under a straight-line method. The estimated number of stock awards that will ultimately vest requires judgment, and to the extent actual results or updated estimates differ from our current estimates, such amounts will be recorded as a cumulative adjustment in the period estimates are revised. We consider many factors when estimating expected forfeitures, including historical forfeiture experience. Additionally, we have stock-based compensation awards that are expected to settle in cash. These liability-classified awards are remeasured to fair value at the end of each reporting period until settlement or expiration.\nOther Operating Expense (Income), Net\nOther operating expense (income), net, consists primarily of the amortization of intangible assets and asset impairments. During 2025, we also recorded the settlement of a lawsuit with the FTC and the resolution of tax disputes associated with our stores business in Italy.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+  },
+  {
+   "id": 4,
+   "section": "Note 1 — DESCRIPTION OF BUSINESS, ACCOUNTING POLICIES, AND SUPPLEMENTAL DISCLOSURES",
+   "text": "Property and Equipment, Net\nProperty and equipment are stated at cost less accumulated depreciation and amortization. Incentives that we receive from property and equipment vendors are recorded as a reduction to our costs. Property includes buildings and land that we own, along with property we have acquired under build-to-suit lease arrangements when we have control over the building during the construction period and finance lease arrangements. Heavy equipment consists primarily of assets that support the infrastructure of our fulfillment network and data centers. Other equipment consists primarily of fulfillment equipment. Depreciation and amortization is recorded on a straight-line basis over the estimated useful lives of the assets and classified within the corresponding operating expense categories on our consolidated statements of operations. The estimated useful lives as of December 31, 2025, are as follows:\nProperty and equipment | | Estimated useful life\nBuildings | | Lesser of forty years or the remaining life of the underlying building\nServers and networking equipment | | Five to six years (1)\nHeavy equipment | | Ten to thirteen years (2)\nOther equipment | | Three to ten years\n___________________\n(1)Effective January 1, 2024, we changed our estimate of the useful lives for our servers from five to six years, and effective January 1, 2025, we changed our estimate of the useful lives of a subset of our servers and networking equipment from six to five years.\n(2)Ten years prior to January 1, 2025.\nLeases\nWe categorize leases with contractual terms longer than twelve months as either operating or finance. Finance leases are generally those leases that allow us to substantially utilize or pay for the entire asset over its estimated life. Assets acquired under finance leases are recorded in “Property and equipment, net.” All other leases are categorized as operating leases. Our leases generally have terms that range from one to ten years for equipment and one to twenty years for property.\nCertain lease contracts include obligations to pay for other services, such as operations and maintenance. For leases of property, we account for these other services as a component of the lease. For substantially all other leases, the services are accounted for separately and we allocate payments to the lease and other services components based on estimated stand-alone prices.\nLease liabilities are recognized at the present value of the fixed lease payments, reduced by landlord incentives using a discount rate based on similarly secured borrowings available to us. Lease assets are recognized based on the initial present value of the fixed lease payments, reduced by landlord incentives, plus any direct costs from executing the leases or lease prepayments reclassified from “Other assets” upon lease commencement. Leasehold improvements are capitalized at cost and amortized over the lesser of their expected useful life or the lease term.\nWhen we have the option to extend the lease term, terminate the lease before the contractual expiration date, or purchase the leased asset, and it is reasonably certain that we will exercise the option, we consider the option in determining the classification and measurement of the lease. Our leases may include variable payments based on measures that include changes in price indices, market interest rates, or the level of sales at a physical store, which are expensed as incurred.\nCosts associated with operating lease assets are recognized on a straight-line basis within operating expenses over the term of the lease. Finance lease assets are amortized within operating expenses on a straight-line basis over the shorter of the estimated useful lives of the assets or, in the instance where title does not transfer at the end of the lease term, the lease term. The interest component of a finance lease is included in interest expense and recognized using the effective interest method over the lease term.\nWe establish assets and liabilities for the present value of estimated future costs to retire long-lived assets at the termination or expiration of a lease. Such assets are amortized over the lease period into operating expense, and the recorded liabilities are accreted to the future value of the estimated retirement costs.\nFinancing Obligations\nWe record assets and liabilities for estimated construction costs under build-to-suit lease arrangements when we have control over the building during the construction period. If we continue to control the building after the construction period, the arrangement is classified as a financing obligation instead of a lease. The building is depreciated over the shorter of its useful life or the term of the obligation.\nIf we do not control the building after the construction period ends, the assets and liabilities for construction costs are derecognized, and we classify the lease as operating.\nGoodwill and Indefinite-Lived Intangible Assets",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+  },
+  {
+   "id": 5,
+   "section": "Note 1 — DESCRIPTION OF BUSINESS, ACCOUNTING POLICIES, AND SUPPLEMENTAL DISCLOSURES",
+   "text": "Unearned Revenue\nUnearned revenue is recorded when payments are received or due in advance of performing our service obligations and is recognized over the service period. Unearned revenue primarily relates to prepayments of AWS services and Amazon Prime memberships. Our total unearned revenue as of December 31, 2024 was $24.6 billion, of which $17.4 billion was recognized as revenue during the year ended December 31, 2025 and our total unearned revenue as of December 31, 2025 was $25.0 billion. Included in “Other long-term liabilities” on our consolidated balance sheets was $6.5 billion and $4.4 billion of unearned revenue as of December 31, 2024 and 2025.\nAdditionally, we have performance obligations, primarily related to AWS, associated with commitments in customer contracts for future services that we expect to fulfill but have not yet been recognized in our financial statements. For contracts with original terms that exceed one year, those commitments not yet recognized were approximately $244 billion as of December 31, 2025. The weighted average remaining life of our long-term contracts is 4.1 years. The amount and timing of revenue recognition will be driven by customer usage and our performance in accordance with contractual obligations, which can extend beyond the original contractual duration and commitment.\nOther Long-Term Liabilities",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+  },
+  {
+   "id": 6,
+   "section": "Note 5 — ACQUISITIONS, GOODWILL, AND ACQUIRED INTANGIBLE ASSETS",
+   "text": "(1)Excludes the original cost and accumulated amortization of fully-amortized intangibles.\n(2)Finite-lived intangible assets, excluding acquired video content, have estimated useful lives of between one and forty years, and are being amortized to operating expenses on a straight-line basis.\n(3)Intangible assets acquired in a business combination that are in-process and used in research and development activities (“IPR&D”) are considered indefinite-lived until the completion or abandonment of the research and development efforts. Once the research and development efforts are completed, we reclassify the cost of the IPR&D assets to finite-lived intangible assets, determine the useful life, and begin amortization.\nAmortization expense for acquired finite-lived intangibles was $706 million, $838 million, and $817 million in 2023, 2024, and 2025. Expected future amortization expense of acquired finite-lived intangible assets as of December 31, 2025, is as follows (in millions):\nYear Ended December 31,",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+  },
+  {
+   "id": 7,
+   "section": "Note 9 — INCOME TAXES",
+   "text": "Note 9 — INCOME TAXES\nIn 2023, 2024, and 2025, we recorded a net tax provision of $7.1 billion, $9.3 billion, and $19.1 billion. Our U.S. taxable income is reduced by accelerated depreciation deductions and the resulting U.S. tax liability is reduced by tax credits, primarily related to the U.S. federal research and development credit. Cash paid for income taxes, net of refunds, was $11.2 billion, $12.3 billion, and $8.3 billion for 2023, 2024, and 2025.\nThe 2025 Tax Act was signed into law on July 4, 2025. The 2025 Tax Act makes changes to the U.S. corporate income tax, including reinstating the option to claim 100% accelerated depreciation deductions on qualified property, with retroactive application beginning January 20, 2025, and immediate expensing of domestic research and development costs, with retroactive application beginning January 1, 2025. For 2025, the 2025 Tax Act increased our income tax provision, primarily due to a decrease in the foreign income deduction, and significantly decreased our cash taxes.\nThe components of cash paid for income taxes, net of refunds, are as follows (in millions):\nYear Ended December 31,",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+  }
+ ]
+}

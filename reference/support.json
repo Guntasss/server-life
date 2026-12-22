@@ -1,0 +1,81 @@
+{
+ "changes": {
+  "AMZN-2020": {
+   "lives": true,
+   "effect": true
+  },
+  "AMZN-2022": {
+   "lives": true,
+   "effect": true
+  },
+  "AMZN-2024": {
+   "lives": true,
+   "effect": true
+  },
+  "AMZN-2025": {
+   "lives": true,
+   "effect": true
+  },
+  "MSFT-2020": {
+   "lives": true,
+   "effect": true
+  },
+  "MSFT-2022": {
+   "lives": true,
+   "effect": true
+  },
+  "META-2021": {
+   "lives": true,
+   "effect": true
+  },
+  "META-2022-Q2": {
+   "lives": true,
+   "effect": true
+  },
+  "META-2022-Q4": {
+   "lives": true,
+   "effect": true
+  },
+  "META-2025": {
+   "lives": true,
+   "effect": true
+  },
+  "GOOGL-2021": {
+   "lives": true,
+   "effect": true
+  },
+  "GOOGL-2023": {
+   "lives": true,
+   "effect": true
+  },
+  "ORCL-2022": {
+   "lives": false,
+   "effect": true
+  },
+  "ORCL-2024": {
+   "lives": false,
+   "effect": true
+  },
+  "CRWV-2023": {
+   "lives": false,
+   "effect": false
+  }
+ },
+ "no_change_filings": {
+  "AMZN_2016-12-31_10-K": "filing_text",
+  "AMZN_2017-12-31_10-K": "tags",
+  "AMZN_2018-12-31_10-K": "tags",
+  "MSFT_2016-06-30_10-K": "filing_text",
+  "MSFT_2017-06-30_10-K": "tags",
+  "MSFT_2018-06-30_10-K": "tags",
+  "MSFT_2019-06-30_10-K": "tags",
+  "MSFT_2024-06-30_10-K": "tags",
+  "MSFT_2025-06-30_10-K": "tags",
+  "MSFT_2026-06-30_10-K": "tags",
+  "META_2023-12-31_10-K": "tags",
+  "GOOGL_2019-12-31_10-K": "tags",
+  "GOOGL_2024-12-31_10-K": "tags",
+  "GOOGL_2025-12-31_10-K": "tags",
+  "ORCL_2026-11-30_10-Q": "tags"
+ }
+}
