@@ -1,0 +1,108 @@
+{
+ "Amazon": {
+  "line": "Raised three times, from 3 years to 6, then cut some servers to 5.",
+  "changes": [
+   {
+    "id": "AMZN-2020",
+    "title": "January 2020: servers, 3 to 4 years.",
+    "text": "Yearly equipment cost $2.7 billion lower, profit $2.0 billion higher. Reason given: better hardware, software and data center design."
+   },
+   {
+    "id": "AMZN-2022",
+    "title": "January 2022: servers 4 to 5 years, network equipment 5 to 6.",
+    "text": "Yearly equipment cost $3.6 billion lower. Amazon made a loss that year, and this made it $2.8 billion smaller. Reason given: the same as in 2020."
+   },
+   {
+    "id": "AMZN-2024",
+    "title": "January 2024: servers, 5 to 6 years.",
+    "text": "Yearly equipment cost $3.2 billion lower, profit $2.5 billion higher."
+   },
+   {
+    "id": "AMZN-2025",
+    "title": "January 2025: some servers and network equipment, 6 to 5 years.",
+    "text": "Yearly equipment cost $1.4 billion higher, profit $1.0 billion lower. Reason given: technology is developing faster, especially AI."
+   }
+  ]
+ },
+ "Meta": {
+  "line": "Raised several times, most recently to 5.5 years for most servers.",
+  "changes": [
+   {
+    "id": "META-2021",
+    "title": "During 2021: some servers and network equipment, 3 to 4 years.",
+    "text": "Yearly equipment cost $620 million lower, profit $516 million higher. Reason given: it was keeping equipment longer. Meta made similar changes in earlier years and said their effect was not material."
+   },
+   {
+    "id": "META-2022-Q2",
+    "title": "April to June 2022: most servers and network equipment, 4 to 4.5 years.",
+    "text": "See the next change for the effect."
+   },
+   {
+    "id": "META-2022-Q4",
+    "title": "October to December 2022: most servers and network equipment, 4.5 to 5 years.",
+    "text": "Meta gave one total for both 2022 changes: yearly equipment cost $860 million lower, profit $693 million higher. Reason given: it expected to keep equipment longer."
+   },
+   {
+    "id": "META-2025",
+    "title": "January 2025: most servers and network equipment, to 5.5 years.",
+    "text": "Yearly equipment cost $2.92 billion lower, profit $2.59 billion higher. Meta's previous report listed 4 to 5 years."
+   }
+  ]
+ },
+ "Microsoft": {
+  "line": "Raised twice, from 3 years to 6.",
+  "changes": [
+   {
+    "id": "MSFT-2020",
+    "title": "July 2020: servers 3 to 4 years, network equipment 2 to 4.",
+    "text": "Profit $2.3 billion higher in the year to June 2021."
+   },
+   {
+    "id": "MSFT-2022",
+    "title": "July 2022: servers and network equipment, 4 to 6 years.",
+    "text": "Profit $3.0 billion higher in the year to June 2023. Reason given: better software and technology."
+   }
+  ],
+  "underChart": "The 2026 report gives a range of 2 to 6 years for servers and network equipment. It does not announce a change or say which equipment has the shorter life."
+ },
+ "Alphabet": {
+  "line": "Google's owner raised it twice, from 3 years to 6.",
+  "changes": [
+   {
+    "id": "GOOGL-2021",
+    "title": "January 2021: servers 3 to 4 years, some network equipment 3 to 5.",
+    "text": "Yearly equipment cost $2.6 billion lower, profit $2.0 billion higher."
+   },
+   {
+    "id": "GOOGL-2023",
+    "title": "January 2023: servers 4 to 6 years, some network equipment 5 to 6.",
+    "text": "Yearly equipment cost $3.9 billion lower, profit $3.0 billion higher."
+   }
+  ]
+ },
+ "Oracle": {
+  "line": "Raised twice, from 4 years to 6.",
+  "changes": [
+   {
+    "id": "ORCL-2022",
+    "title": "June 2022: servers, 4 to 5 years.",
+    "text": "Operating costs $434 million lower in the year to May 2023. The report does not give the effect on profit."
+   },
+   {
+    "id": "ORCL-2024",
+    "title": "June 2024: servers and network equipment, 5 to 6 years.",
+    "text": "Operating costs $733 million lower and profit $573 million higher in the year to May 2025."
+   }
+  ]
+ },
+ "CoreWeave": {
+  "line": "Rents out computing power for AI. Raised once, from 5 years to 6.",
+  "changes": [
+   {
+    "id": "CRWV-2023",
+    "title": "January 2023: data center computing equipment, 5 to 6 years.",
+    "text": "Total costs $20 million lower."
+   }
+  ]
+ }
+}

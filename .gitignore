@@ -4,3 +4,6 @@ node_modules/
 filings/
 __pycache__/
 
+site/dist/
+site/.astro/
+.DS_Store

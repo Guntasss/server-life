@@ -1,0 +1,19 @@
+---
+import { COLOURS } from "../lib/data.js";
+const x = (v) => 12 + (v - 3) * 77;
+const rows = [
+  { name: "Meta", y: 56, from: [4, 5], to: 5.5, label: "4 to 5 years → 5.5 years" },
+  { name: "Amazon", y: 128, from: [6, 6], to: 5, label: "6 years → 5 years (some servers)" },
+];
+---
+<svg viewBox="0 0 335 180" role="img" aria-label="Expected server life from January 1, 2025. Meta went up, from 4 to 5 years to 5.5 years. Amazon went down for some servers, from 6 years to 5 years.">
+  {[3, 4, 5, 6, 7].map((v) => <g><line x1={x(v)} x2={x(v)} y1="34" y2="154" stroke="#E3E8EF" /><text class="soft-text" x={x(v)} y="174" text-anchor={v === 7 ? "end" : "middle"}>{v === 7 ? "7 years" : v}</text></g>)}
+  {rows.map((r) => { const c = COLOURS[r.name], start = r.to > r.from[1] ? r.from[1] : r.from[0], d = r.to > start ? -1 : 1; return <g>
+    <rect x="0" y={r.y - 42} width="335" height="24" fill="#fff" />
+    <text x="0" y={r.y - 25}><tspan font-weight="600">{r.name}</tspan>  {r.label}</text>
+    {r.from[0] !== r.from[1] && <rect x={x(r.from[0])} y={r.y - 6} width={x(r.from[1]) - x(r.from[0])} height="12" fill={c} fill-opacity="0.25" />}
+    {r.from[0] === r.from[1] && <circle cx={x(r.from[0])} cy={r.y} r="6" fill="#fff" stroke={c} stroke-width="2" />}
+    <line x1={x(start) + (r.from[0] === r.from[1] ? 6 * -d : 0)} x2={x(r.to) + 10 * d} y1={r.y} y2={r.y} stroke={c} stroke-width="3" />
+    <path d={`M${x(r.to)} ${r.y} l${12 * d} -8 v16 z`} fill={c} />
+  </g>; })}
+</svg>

@@ -1,0 +1,33 @@
+---
+import Page from "../layouts/Page.astro";
+import Slider from "../components/Slider.astro";
+import OppositeChart from "../components/OppositeChart.astro";
+---
+<Page title="Server Life" description="This site shows how six tech companies changed how long they expect their servers to last, and what that did to their profits." here="/">
+  <section><div class="wrap stack">
+    <h1>How long tech companies expect their servers to last, and what it does to their profit</h1>
+    <p>In my accounting class at INSEAD, I learned that a company chooses how long its equipment will last, and that this choice changes its profit.</p>
+    <p>I wanted to see how this works at large tech companies, which are spending billions on servers in the current boom. The figures are spread across dozens of long reports, so I had AI read them.</p>
+    <div class="about"><p>This site shows how six tech companies changed how long they expect their servers to last, and what that did to their profits.</p><p>AI pulled the answers from 59 reports, and I tested how often it got them right.</p></div>
+    <h2>A simple example</h2>
+    <p id="slider-question">A made-up company buys $12 billion of servers. How long will they last?</p>
+    <Slider />
+    <p>The servers are the same and so is the price paid. Moving from 3 years to 6 cuts this year's cost by $2 billion, and profit before tax goes up by the same amount. Over the servers' full life, the total cost is still $12 billion. Only the timing changes.</p>
+    <p>This is normal accounting, and companies disclose it.</p>
+    <h2>Meta and Amazon made opposite changes on the same day</h2>
+    <p>On January 1, 2025, Meta raised most of its servers and network equipment to 5.5 years. This added $2.59 billion to its 2025 profit, about 4% of the $60.5 billion it reported.</p>
+    <p>On the same day, Amazon cut some of its servers and network equipment from 6 years to 5. This took $1.0 billion off its 2025 profit, about 1% of the $77.7 billion it reported. Amazon said technology was developing faster, especially AI.</p>
+    <OppositeChart />
+    <p>Two companies can report different profits partly because they expect their servers to last for different lengths of time.</p>
+    <p class="small">Profit here means after tax. The two amounts can't be compared directly: Amazon counted equipment it bought during 2025, and Meta counted only equipment it already owned. This site does not say which company is right.</p>
+    <h2>What the AI found</h2>
+    <p>Each company words these changes differently, so I compared the AI with a simple word search, which only looks for set phrases. I checked both on Meta, Alphabet and Oracle, where I had correct answers to compare with. There were 8 changes. The AI found all 8. The word search found 2, because the other companies used wording it wasn't set up to recognize.</p>
+    <p>The AI also got 70 of 74 facts right, or 95%. Facts are dates, server lives and amounts. All 4 misses were one number, counted four times: how long Meta's servers were expected to last before 2025. The answer, 4 to 5 years, was in a table in Meta's 2024 report. The sentence announcing the change gave only the new figure, 5.5 years, so the AI left the old one empty.</p>
+    <h2>What you can use this for</h2>
+    <ul>
+      <li><strong>To compare profits.</strong> Meta's 2025 profit includes $2.59 billion from this change, which you can subtract.</li>
+      <li><strong>To check a figure.</strong> Every change has the exact sentence and a link to the report.</li>
+      <li><strong>To decide whether to use AI for this kind of reading.</strong> The AI test page lists what it got right and wrong, and why.</li>
+    </ul>
+  </div></section>
+</Page>

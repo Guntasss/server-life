@@ -1,0 +1,35 @@
+---
+import "@fontsource-variable/inter/index.css";
+import "../styles/global.css";
+const { title, description, here } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const pages = [["/", "Why it matters"], ["/what-changed/", "What changed"], ["/ai-test/", "The AI test"]];
+const next = pages[pages.findIndex(([p]) => p === here) + 1];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href="data:," />
+    <script is:inline>document.documentElement.classList.add("js");</script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the content</a>
+    <header class="site">
+      <div class="wrap">
+        <a class="brand" href={`${base}/`}>Server Life</a>
+        <nav aria-label="Pages">{pages.map(([p, t]) => <a href={base + p} aria-current={here === p ? "page" : undefined}>{t}</a>)}</nav>
+      </div>
+    </header>
+    <main id="main">
+      <slot />
+      {next && <div class="wrap"><a class="next" href={base + next[0]}>{next[1]} →</a></div>}
+    </main>
+    <footer class="site">
+      <p class="wrap small">Built by Guntas Singh · INSEAD MBA '27J · Data from public company reports on SEC.gov · Not investment advice · Data as of 22 December 2026 · <a href="https://github.com/Guntasss/server-life">Code on GitHub</a></p>
+    </footer>
+  </body>
+</html>

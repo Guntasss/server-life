@@ -1,0 +1,25 @@
+---
+// One plain line. Opening it shows the company's changes, each with its exact sentence and link.
+import LifeChart from "./LifeChart.astro";
+import companies from "../data/companies.json";
+import { changes, COLOURS } from "../lib/data.js";
+const { name, chart = true } = Astro.props;
+const { line, changes: rows, underChart } = companies[name];
+---
+<details class="row">
+  <summary><span><span class="name" style={`--c:${COLOURS[name]}`}>{name}</span><span class="line">{line}</span></span></summary>
+  <div class="stack inside">
+    {rows.map((r) => { const { source } = changes.find((c) => c.id === r.id); return (
+      <article class="stack">
+        <p><strong>{r.title}</strong> {r.text}</p>
+        <blockquote cite={source.url}>
+          <p class="small">The report's exact words{source.pageBreak && " (a page break has been removed)"}:</p>
+          <p>“{source.quote}”</p>
+        </blockquote>
+        <a class="chip" href={source.url}>{name}'s {source.period.slice(0, 4)} annual report on SEC.gov</a>
+      </article>
+    ); })}
+    {chart && <LifeChart company={name} />}
+    {underChart && <p>{underChart}</p>}
+  </div>
+</details>

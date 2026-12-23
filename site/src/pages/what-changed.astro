@@ -1,0 +1,15 @@
+---
+import Page from "../layouts/Page.astro";
+import Company from "../components/Company.astro";
+---
+<Page title="What changed · Server Life" description="This site shows how six tech companies changed how long they expect their servers to last, and what that did to their profits." here="/what-changed/">
+  <section><div class="wrap stack">
+    <h1>All six companies raised server life. Only Amazon has since announced a cut.</h1>
+    <p>Tap a company to see each change, its effect and the exact sentence from the report.</p>
+    <p class="small">Yearly equipment cost is what accountants call depreciation. Profit means after tax, so it usually changes by less than the cost does. Network equipment connects servers to each other and to the internet.</p>
+    <p class="small">The amounts can't be used to rank the companies. Amazon and Alphabet counted equipment bought during the year. Microsoft and Oracle counted only equipment they already owned, and so did Meta in 2025.</p>
+    <div class="rows">{["Amazon", "Meta", "Microsoft", "Alphabet", "Oracle"].map((name) => <Company name={name} />)}</div>
+    <h2>Listed separately: only one annual report so far</h2>
+    <div class="rows"><Company name="CoreWeave" chart={false} /></div>
+  </div></section>
+</Page>

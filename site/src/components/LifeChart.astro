@@ -1,0 +1,46 @@
+---
+import { lives, YEARS, COLOURS, changes } from "../lib/data.js";
+const { company } = Astro.props;
+const colour = COLOURS[company];
+const data = lives(company);
+const marks = changes.filter((c) => c.company === company && c.chart).map((c) => c.chart);
+const W = 335, H = 212, L = 24, T = 20, B = 184, slot = (W - L) / YEARS.length;
+const x = (year) => L + (year - YEARS[0]) * slot;
+const y = (v) => B - (v / 7) * (B - T);
+const gaps = [];
+for (const d of data) {
+  const none = d.report && d.min === undefined;
+  const last = gaps.at(-1);
+  if (none && last && last.to === d.year - 1) last.to = d.year;
+  else if (none) gaps.push({ from: d.year, to: d.year });
+}
+const words = (d) => (!d.report ? "No report yet" : d.min === undefined ? "Not disclosed" : d.min === d.max ? `${d.min} years` : `${d.min} to ${d.max} years`);
+const known = data.filter((d) => d.min !== undefined);
+const describe = `${company}'s server life by annual report: ${known.map((d) => `${d.year}, ${words(d)}`).join("; ")}.`;
+const latest = known.at(-1);
+// Some sources are a table row: show its cells as "label: figure", without the cell marks or footnote number.
+const sourceWords = latest.source.quote.replace(/(\s*\|\s*)+/g, ": ").replace(/\s*\(\d\)$/, "");
+---
+<figure class="card stack">
+  <h2>{company}: server life over time</h2>
+  <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={describe}>
+    {[0, 2, 4, 6].map((v) => <g><line x1={L} x2={W} y1={y(v)} y2={y(v)} stroke="#E3E8EF" /><text class="soft-text" x="0" y={y(v) + 5}>{v}</text></g>)}
+    {[2016, 2020, 2024].map((v) => <text class="soft-text" x={x(v) + slot / 2} y={H - 6} text-anchor="middle">{v}</text>)}
+    {gaps.map((g) => { const end = g.from > 2020; return <text class="soft-text" x={end ? W : x(g.from) + 4} y={y(1)} text-anchor={end ? "end" : "start"}>{end ? `${g.from}: not disclosed` : "Not disclosed"}</text>; })}
+    {known.map((d) => d.min === d.max
+      ? <line x1={x(d.year)} x2={x(d.year) + slot} y1={y(d.min)} y2={y(d.min)} stroke={colour} stroke-width="3" />
+      : <rect x={x(d.year)} width={slot} y={y(d.max)} height={y(d.min) - y(d.max)} fill={colour} fill-opacity="0.25" />)}
+    {known.map((d, i) => { const p = known[i - 1]; return p && p.year === d.year - 1 && p.min === p.max && d.min === d.max && p.min !== d.min
+      ? <line x1={x(d.year)} x2={x(d.year)} y1={y(p.min)} y2={y(d.min)} stroke={colour} stroke-width="3" /> : null; })}
+    {marks.map((m) => { const end = m.year >= 2025; const low = m.label.includes("some"); return <g>
+      <circle cx={x(m.year)} cy={y(m.value)} r="5" fill={colour} stroke="#fff" stroke-width="1.5" />
+      <text x={end ? W : x(m.year)} y={low ? y(m.value) + 24 : y(m.value) - 10} text-anchor={end ? "end" : "middle"}>{m.label}</text></g>; })}
+  </svg>
+  <p class="small">Years a server is expected to last, by year of annual report. {known.some((d) => d.min !== d.max) && "Shaded: the report gives a range. "}{gaps.length > 0 && "“Not disclosed”: the report gives no figure for servers on their own."}</p>
+  <details class="more">
+    <summary>View as table</summary>
+    <table><thead><tr><th scope="col">Annual report</th><th scope="col">Server life</th></tr></thead>
+      <tbody>{data.map((d) => <tr><td>{d.year}</td><td>{words(d)}</td></tr>)}</tbody></table>
+  </details>
+  <p class="small">Source of the newest figure: <a href={latest.source.url}>{company}'s {latest.year} report</a>. Its words: “{sourceWords}”</p>
+</figure>

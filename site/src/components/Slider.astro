@@ -1,0 +1,26 @@
+---
+const stops = [[3, "4.0"], [4, "3.0"], [5, "2.4"], [6, "2.0"]];
+const words = ([y, c]) => `${y} years: costs $${c} billion a year`;
+---
+<div class="card">
+  <p class="small">Made-up example</p>
+  <div class="slider">
+    <output for="years">{words(stops[0])}</output>
+    <div class="track" aria-hidden="true"><div></div></div>
+    <input id="years" type="range" min="3" max="6" step="1" value="3" aria-labelledby="slider-question" aria-valuetext={words(stops[0])} autocomplete="off" />
+    <div class="stops small" aria-hidden="true">{stops.map(([y]) => <span>{y}</span>)}</div>
+  </div>
+  <ul class="no-slider">{stops.map((s) => <li data-cost={s[1]}>{words(s)}</li>)}</ul>
+</div>
+<script>
+  const input = document.querySelector("#years") as HTMLInputElement;
+  const lines = [...document.querySelectorAll<HTMLElement>(".no-slider li")];
+  const show = () => {
+    const line = lines[Number(input.value) - 3];
+    document.querySelector(".slider output")!.textContent = line.textContent;
+    input.setAttribute("aria-valuetext", line.textContent!);
+    (document.querySelector(".track div") as HTMLElement).style.width = `${(Number(line.dataset.cost) / 4) * 100}%`;
+  };
+  input.addEventListener("input", show);
+  show();
+</script>

@@ -1,0 +1,268 @@
+[
+ {
+  "id": "AMZN-2020",
+  "company": "Amazon",
+  "chart": {
+   "year": 2020,
+   "value": 4,
+   "label": "3 → 4"
+  },
+  "source": {
+   "quote": "We review the useful lives of equipment on an ongoing basis, and effective January 1, 2020 we changed our estimate of the useful life for our servers from three years to four years. The longer useful life is due to continuous improvements in our hardware, software, and data center designs. The effect of this change in estimate for the year ended December 31, 2020, based on servers that were included in “Property and equipment, net” as of December 31, 2019 and those acquired during the year ended December 31, 2020, was a reduction in depreciation and amortization expense of $2.7 billion and an increase in net income of $2.0 billion, or $4.06 per basic share and $3.98 per diluted share.",
+   "pageBreak": false,
+   "report": "AMZN",
+   "period": "2020-12-31",
+   "filed": "2021-02-03",
+   "section": "Note 1 — DESCRIPTION OF BUSINESS, ACCOUNTING POLICIES, AND SUPPLEMENTAL DISCLOSURES",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000004/amzn-20201231.htm"
+  }
+ },
+ {
+  "id": "AMZN-2022",
+  "company": "Amazon",
+  "chart": {
+   "year": 2022,
+   "value": 5,
+   "label": "4 → 5"
+  },
+  "source": {
+   "quote": "We review the useful lives of equipment on an ongoing basis, and effective January 1, 2022 we changed our estimate of the useful lives for our servers from four years to five years and for our networking equipment from five years to six years. The longer useful lives are due to continuous improvements in our hardware, software, and data center designs. The effect of this change in estimate for the year ended December 31, 2022, based on servers and networking equipment that were included in “Property and equipment, net” as of December 31, 2021 and those acquired during the year ended December 31, 2022, was a reduction in depreciation and amortization expense of $3.6 billion and a benefit to net loss of $2.8 billion, or $0.28 per basic share and $0.28 per diluted share.",
+   "pageBreak": false,
+   "report": "AMZN",
+   "period": "2022-12-31",
+   "filed": "2023-02-03",
+   "section": "Note 1 — DESCRIPTION OF BUSINESS, ACCOUNTING POLICIES, AND SUPPLEMENTAL DISCLOSURES",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm"
+  }
+ },
+ {
+  "id": "AMZN-2024",
+  "company": "Amazon",
+  "chart": {
+   "year": 2024,
+   "value": 6,
+   "label": "5 → 6"
+  },
+  "source": {
+   "quote": "We had previously increased the useful life of our servers from five years to six years effective January 1, 2024. The effect of this change for the year ended December 31, 2024, based on servers that were included in “Property and equipment, net” as of December 31, 2023 and those acquired during the year ended December 31, 2024, was a reduction in depreciation and amortization expense of $3.2 billion and a benefit to net income of $2.5 billion, or $0.23 per basic share and $0.23 per diluted share.",
+   "pageBreak": true,
+   "report": "AMZN",
+   "period": "2024-12-31",
+   "filed": "2025-02-07",
+   "section": "Note 1 — DESCRIPTION OF BUSINESS, ACCOUNTING POLICIES, AND SUPPLEMENTAL DISCLOSURES",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm"
+  }
+ },
+ {
+  "id": "AMZN-2025",
+  "company": "Amazon",
+  "chart": {
+   "year": 2025,
+   "value": 5,
+   "label": "6 → 5, some"
+  },
+  "source": {
+   "quote": "Effective January 1, 2025 we changed our estimate of the useful lives of a subset of our servers and networking equipment from six years to five years. The shorter useful lives are due to the increased pace of technology development, particularly in the area of artificial intelligence and machine learning. The effect of this change in estimate for the year ended December 31, 2025, based on servers and networking equipment that were included in “Property and equipment, net” as of December 31, 2024 and those acquired during the year ended December 31, 2025, was an increase in depreciation and amortization expense of $1.4 billion and a reduction in net income of $1.0 billion, or $0.10 per basic share and $0.10 per diluted share, which primarily impacted our AWS segment.",
+   "pageBreak": false,
+   "report": "AMZN",
+   "period": "2025-12-31",
+   "filed": "2026-02-06",
+   "section": "Note 1 — DESCRIPTION OF BUSINESS, ACCOUNTING POLICIES, AND SUPPLEMENTAL DISCLOSURES",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+  }
+ },
+ {
+  "id": "META-2021",
+  "company": "Meta",
+  "chart": {
+   "year": 2021,
+   "value": 4,
+   "label": "3 → 4"
+  },
+  "source": {
+   "quote": "In connection with our periodic reviews of the estimated useful lives of property and equipment, we extended the estimated average useful lives of selected cohorts of servers and network assets from three years to four years in prior years as well as in 2021 as a result of longer refresh cycles in our data centers. … The effect of the 2021 changes was a reduction in depreciation expense of $620 million and an increase in net income of $516 million, or $0.18 per diluted share for the year ended December 31, 2021.",
+   "pageBreak": false,
+   "report": "META",
+   "period": "2021-12-31",
+   "filed": "2022-02-03",
+   "section": "Note 1.Summary of Significant Accounting Policies",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680122000018/fb-20211231.htm"
+  }
+ },
+ {
+  "id": "META-2022-Q2",
+  "company": "Meta",
+  "chart": null,
+  "source": {
+   "quote": "In connection with our periodic reviews of the estimated useful lives of property and equipment, we extended the estimated average useful lives of a majority of the servers and network assets from four years to 4.5 years, effective the second quarter of 2022, and further extended the useful lives to five years effective the fourth quarter of 2022. … The financial impact of the changes was a reduction in depreciation expense of $860 million and an increase in net income of $693 million, or $0.26 per diluted share for the year ended December 31, 2022.",
+   "pageBreak": false,
+   "report": "META",
+   "period": "2022-12-31",
+   "filed": "2023-02-02",
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680123000013/meta-20221231.htm"
+  }
+ },
+ {
+  "id": "META-2022-Q4",
+  "company": "Meta",
+  "chart": {
+   "year": 2022,
+   "value": 5,
+   "label": "4 → 4.5 → 5"
+  },
+  "source": {
+   "quote": "In connection with our periodic reviews of the estimated useful lives of property and equipment, we extended the estimated average useful lives of a majority of the servers and network assets from four years to 4.5 years, effective the second quarter of 2022, and further extended the useful lives to five years effective the fourth quarter of 2022. … The financial impact of the changes was a reduction in depreciation expense of $860 million and an increase in net income of $693 million, or $0.26 per diluted share for the year ended December 31, 2022.",
+   "pageBreak": false,
+   "report": "META",
+   "period": "2022-12-31",
+   "filed": "2023-02-02",
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680123000013/meta-20221231.htm"
+  }
+ },
+ {
+  "id": "META-2025",
+  "company": "Meta",
+  "chart": {
+   "year": 2025,
+   "value": 5.5,
+   "label": "to 5.5"
+  },
+  "source": {
+   "quote": "In January 2025, we completed an assessment of the useful lives of property and equipment, which resulted in an increase in the estimated useful lives of most servers and network assets to 5.5 years, effective January 1, 2025. Based on the servers and network assets placed in service as of December 31, 2024, the financial impact of this change in estimate included a reduction in depreciation expense of $2.92 billion and an increase in net income of $2.59 billion, or $1.00 per diluted share, for the year ended December 31, 2025.",
+   "pageBreak": false,
+   "report": "META",
+   "period": "2025-12-31",
+   "filed": "2026-01-29",
+   "section": "Item 7.Management's Discussion and Analysis of Financial Condition and Results of Operations",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
+  }
+ },
+ {
+  "id": "MSFT-2020",
+  "company": "Microsoft",
+  "chart": {
+   "year": 2021,
+   "value": 4,
+   "label": "3 → 4"
+  },
+  "source": {
+   "quote": "In July 2020, we completed an assessment of the useful lives of our server and network equipment and determined we should increase the estimated useful life of server equipment from three years to four years and increase the estimated useful life of network equipment from two years to four years. This change in accounting estimate was effective beginning fiscal year 2021. Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2020, the effect of this change in estimate for fiscal year 2021 was an increase in operating income of $2.7 billion and net income of $2.3 billion, or $0.30 per both basic and diluted share.",
+   "pageBreak": false,
+   "report": "MSFT",
+   "period": "2021-06-30",
+   "filed": "2021-07-29",
+   "section": "ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm"
+  }
+ },
+ {
+  "id": "MSFT-2022",
+  "company": "Microsoft",
+  "chart": {
+   "year": 2023,
+   "value": 6,
+   "label": "4 → 6"
+  },
+  "source": {
+   "quote": "Due to investments in software that increased efficiencies in how we operate our server and network equipment, as well as advances in technology, we determined we should increase the estimated useful lives of both server and network equipment from four years to six years. This change in accounting estimate was effective beginning fiscal year 2023. Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2022, the effect of this change in estimate for fiscal year 2023 was an increase in operating income of $3.7 billion and net income of $3.0 billion, or $0.40 per both basic and diluted share.",
+   "pageBreak": false,
+   "report": "MSFT",
+   "period": "2023-06-30",
+   "filed": "2023-07-27",
+   "section": "ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm"
+  }
+ },
+ {
+  "id": "GOOGL-2021",
+  "company": "Alphabet",
+  "chart": {
+   "year": 2021,
+   "value": 4,
+   "label": "3 → 4"
+  },
+  "source": {
+   "quote": "In January 2021, we completed an assessment of the useful lives of our servers and network equipment and adjusted the estimated useful life of our servers from three years to four years and the estimated useful life of certain network equipment from three years to five years. … Based on the carrying value of servers and certain network equipment as of December 31, 2020 and those acquired during the year ended December 31, 2021, the effect of this change in estimate was a reduction in depreciation expense of $2.6 billion and an increase in net income of $2.0 billion, or $3.02 per basic share and $2.98 per diluted share, for the year ended December 31, 2021.",
+   "pageBreak": false,
+   "report": "GOOGL",
+   "period": "2021-12-31",
+   "filed": "2022-02-02",
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/goog-20211231.htm"
+  }
+ },
+ {
+  "id": "GOOGL-2023",
+  "company": "Alphabet",
+  "chart": {
+   "year": 2023,
+   "value": 6,
+   "label": "4 → 6"
+  },
+  "source": {
+   "quote": "In January 2023, we completed an assessment of the useful lives of our servers and network equipment and adjusted the estimated useful life of our servers from four years to six years and the estimated useful life of certain network equipment from five years to six years. … Based on the carrying value of servers and certain network equipment as of December 31, 2022, and those placed in service during the year ended December 31, 2023, the effect of this change in estimate was a reduction in depreciation expense of $3.9 billion and an increase in net income of $3.0 billion, or $0.24 per basic and $0.24 per diluted share, for the year ended December 31, 2023.",
+   "pageBreak": false,
+   "report": "GOOGL",
+   "period": "2023-12-31",
+   "filed": "2024-01-31",
+   "section": "Note 1. Summary of Significant Accounting Policies",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm"
+  }
+ },
+ {
+  "id": "ORCL-2022",
+  "company": "Oracle",
+  "chart": {
+   "year": 2023,
+   "value": 5,
+   "label": "4 → 5"
+  },
+  "source": {
+   "quote": "During the first quarter of fiscal 2023, we completed an assessment of the useful lives of our servers and increased the estimate of the useful lives from four years to five years effective at the beginning of fiscal 2023. Based on the carrying value of our servers as of May 31, 2022, this change in accounting estimate decreased our total operating expenses by $434 million during fiscal 2023.",
+   "pageBreak": false,
+   "report": "ORCL",
+   "period": "2023-05-31",
+   "filed": "2023-06-20",
+   "section": "Item 15. Exhibits and Financial Statement Schedules",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017023028914/orcl-20230531.htm"
+  }
+ },
+ {
+  "id": "ORCL-2024",
+  "company": "Oracle",
+  "chart": {
+   "year": 2025,
+   "value": 6,
+   "label": "5 → 6"
+  },
+  "source": {
+   "quote": "During the first quarter of fiscal 2025, we completed an assessment of the useful lives of our servers and networking equipment and increased the estimate of the useful lives from five years to six years, effective at the beginning of fiscal 2025. Based on the carrying value of our servers and networking equipment as of May 31, 2024, this change in accounting estimate decreased our total operating expenses by $733 million and increased our net income by $573 million, or $0.21 per basic and $0.20 per diluted share, during fiscal 2025.",
+   "pageBreak": false,
+   "report": "ORCL",
+   "period": "2025-05-31",
+   "filed": "2025-06-18",
+   "section": "Item 15. Exhibits and Financial Statement Schedules",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/orcl-20250531.htm"
+  }
+ },
+ {
+  "id": "CRWV-2023",
+  "company": "CoreWeave",
+  "chart": {
+   "year": 2023,
+   "value": 6,
+   "label": "5 → 6"
+  },
+  "source": {
+   "quote": "Effective January 1, 2023, the Company changed its estimate of the useful life for its computing equipment utilized in data centers from five to six years, reflecting continuous advancements in hardware performance, software optimization, and data center design improvements. The effects of this change in estimate for the year ended December 31, 2023 on computing equipment that was included in property and equipment, net on the consolidated balance sheets as of December 31, 2023 was a reduction in total expenses of $20 million. The per share impact of the change in estimate was a $0.10 increase for the year ended December 31, 2023.",
+   "pageBreak": false,
+   "report": "CRWV",
+   "period": "2025-12-31",
+   "filed": "2026-03-02",
+   "section": "Item 8. Financial Statements and Supplementary Data",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm"
+  }
+ }
+]
