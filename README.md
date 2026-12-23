@@ -3,7 +3,7 @@ How six tech companies changed how long they expect their servers to last, and w
 
 Site: https://guntasss.github.io/server-life/
 
-An AI model read 59 public company reports. On the three test companies I could score, it got 70 of 74 facts right. The AI test page explains what it got wrong and why.
+A simple piece of code picked out the relevant paragraphs from 59 public company reports, and an AI model read them. On the three test companies I could score, it got 70 of 74 facts right. The AI test page explains what it got wrong and why.
 
 - pipeline: downloads the reports, asks the AI, and scores the answers
 - reference: the correct answers used for scoring

@@ -17,7 +17,7 @@ const byGroup = ["test", "build"].flatMap((g) => byCompany.filter((c) => c.group
 ---
 <Page title="The AI test · Server Life" description="This site shows how six tech companies changed how long they expect their servers to last, and what that did to their profits." here="/ai-test/">
   <section><div class="wrap stack">
-    <h1>Did the AI read the reports correctly?</h1>
+    <h1>Did the AI get the answers right?</h1>
     <p><strong>It found all 8 changes at the three companies I scored: Meta, Alphabet and Oracle.</strong></p>
     <p>It got 70 of 74 facts right, or 95%. Facts are dates, server lives and amounts. All 4 misses are the missing Meta number explained below.</p>
     <h2>What went wrong</h2>
@@ -25,18 +25,21 @@ const byGroup = ["test", "build"].flatMap((g) => byCompany.filter((c) => c.group
     <p><strong>The amount it repeated.</strong> In 2022, Meta raised server life twice: from 4 to 4.5 years, then to 5. It gave one total for both changes, $693 million more profit. The AI wrote $693 million beside each change, which would add up to double the real amount. Checking the answers caught this, so this site shows it once.</p>
     <p><strong>The extra answer it gave.</strong> Asked how long Oracle's servers last, the AI gave the right answer, 6 years. It also gave 1 to 6 years, which is Oracle's figure for a wider group of equipment. I counted this as wrong.</p>
     <h2>How I tested it</h2>
-    <p>The AI read 59 annual and quarterly reports from six companies. The method was developed on Amazon and Microsoft, then frozen and run once on Meta, Alphabet, Oracle and CoreWeave. Nothing was changed after that.</p>
+    <p>I used 59 reports from six companies: 53 annual reports, called 10-Ks, and 6 quarterly reports, called 10-Qs. US companies listed on the stock market must file these with the regulator, the SEC.</p>
+    <p>A 10-K contains the income statement, balance sheet and cash flow statement, plus many pages of text explaining them. Changes to server life are explained in that text.</p>
+    <p>First, a simple piece of code with no AI in it searched each report for phrases such as "useful life", the accounting term for how long equipment is expected to last. It kept the paragraphs containing them and a few lines around each, about 5% of the text. The AI read only those. This kept the cost low, but if the code skips a paragraph, the AI never sees it.</p>
+    <p>The method was developed on Amazon and Microsoft, then frozen and run once on Meta, Alphabet, Oracle and CoreWeave. Nothing was changed after that.</p>
     <h2>How I scored it</h2>
     <p>I counted a report only if I had something to check the AI's answer against, such as the labels companies attach to their numbers so computers can read them. That was 15 of the 36 test reports. I left out the other 21 instead of assuming the AI was right. Both CoreWeave reports are among them.</p>
     <h2>How the answers were checked</h2>
     <p>These companies are well known, so the AI may have seen some of the numbers before. It had to give the exact sentence behind every answer, and a program checked that the sentence was in the report. I then read all 15 changes on this site against those sentences.</p>
     <h2>Comparison with a simple word search</h2>
-    <p>The word search found both changes at Oracle but missed all six at Meta and Alphabet. It was developed on Amazon's and Microsoft's reports, and Meta and Alphabet describe their changes in different words.</p>
+    <p>The word search was given the same paragraphs as the AI. The word search found both changes at Oracle but missed all six at Meta and Alphabet. It was developed on Amazon's and Microsoft's reports, and Meta and Alphabet describe their changes in different words.</p>
     <h2>Where a person is still needed</h2>
     <ul>
       <li><strong>When a figure is missing.</strong> It may be somewhere else in the report.</li>
       <li><strong>When one amount covers two changes.</strong> Adding them up would count it twice.</li>
-      <li><strong>When the AI finds nothing.</strong> It was right on all 5 scored reports with no new change, but 5 is a small number.</li>
+      <li><strong>When the AI finds nothing.</strong> The code may have skipped the right paragraph. The AI was right on all 5 scored reports with no new change, but 5 is a small number.</li>
       <li><strong>To judge the choice itself.</strong> The AI can find what a company assumed. It can't say whether that was sensible.</li>
     </ul>
     <p><strong>Cost:</strong> $1.64 for the 36 test reports, about 5 cents each.</p>
@@ -50,10 +53,12 @@ const byGroup = ["test", "build"].flatMap((g) => byCompany.filter((c) => c.group
           <thead><tr><th scope="col">What was checked</th><th scope="col">AI</th><th scope="col">Word search</th></tr></thead>
           <tbody>{rows.map((r) => <tr><th scope="row">{r[0]}</th><td data-label="AI">{r[1]}</td><td data-label="Word search">{r[2]}</td></tr>)}</tbody>
         </table>)}
+        <p>I used each company's annual reports since 2016, plus its latest quarterly report. Microsoft and Oracle have already published their 2026 annual reports, so they have one more. CoreWeave has published only one.</p>
+        <p>A report was scored only if I had something to check the AI's answer against, because without that I would just be assuming the AI was right.</p>
         <table class="cards">
           <caption>Results for each company</caption>
-          <thead><tr><th scope="col">Company</th><th scope="col">Used for</th><th scope="col">Reports read</th><th scope="col">Reports scored</th><th scope="col">Facts right</th></tr></thead>
-          <tbody>{byGroup.map((c) => <tr><th scope="row">{c.name}</th><td data-label="Used for">{c.group === "test" ? "Test" : "Practice"}</td><td data-label="Reports read">{c.reports}</td><td data-label="Reports scored">{c.checked}</td><td data-label="Facts right">{c.details.of ? n(c.details) : "Not scored"}</td></tr>)}</tbody>
+          <thead><tr><th scope="col">Company</th><th scope="col">Used for</th><th scope="col">Reports used</th><th scope="col">Reports scored</th><th scope="col">Facts right</th></tr></thead>
+          <tbody>{byGroup.map((c) => <tr><th scope="row">{c.name}</th><td data-label="Used for">{c.group === "test" ? "Test" : "Practice"}</td><td data-label="Reports used">{c.reports}</td><td data-label="Reports scored">{c.checked}</td><td data-label="Facts right">{c.details.of ? n(c.details) : "Not scored"}</td></tr>)}</tbody>
         </table>
         <p><strong>What the word search got wrong.</strong> It missed changes whose wording didn't match its phrases, and each missed change also cost it every fact inside that change. The table also shows 2 changes that weren't in the correct answers. Those were real Meta changes that it noticed but could not date, so they count as missed too.</p>
         <p><strong>Where the correct answers came from.</strong> Companies' own labels were the main source. Where a label was missing, I used the report's own sentence for Amazon and Microsoft, or articles by CIOPages and American Compute for Oracle. Counting only answers backed by labels, the AI found 9 of 9 changes, counting each report, and got 60 of 64 facts right.</p>
@@ -61,7 +66,7 @@ const byGroup = ["test", "build"].flatMap((g) => byCompany.filter((c) => c.group
         <p><strong>What I knew before the test.</strong> The correct answers for the test companies were collected before the method was frozen. Their reports were not opened until after.</p>
         <p><strong>Why CoreWeave was not scored.</strong> It has published one annual report so far, and I had no second source on whether that report contained a new change.</p>
         <p><strong>What the AI was not asked for.</strong> Oracle and CoreWeave gave the effect on their total costs, not on yearly equipment cost. The AI was not asked for that, so those figures were taken from the reports separately and are not in the scores.</p>
-        <p><strong>How it was built.</strong> Claude Opus 5.6 read the reports. Claude Code wrote the code. All runs together cost $3.80.</p>
+        <p><strong>How it was built.</strong> Claude Opus 5.6 read the paragraphs. Claude Code wrote the code. All runs together cost $3.80.</p>
       </div>
     </details>
   </div></section>
